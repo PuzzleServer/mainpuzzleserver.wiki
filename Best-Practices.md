@@ -1,0 +1,3 @@
+- Use xml comments on public objects (they allow for mouse-over Intellisense details)
+- When you write a function, write a unit test to go with it
+- Keep in mind that this project will have a lot of people working on it. Everything needs to be clearly commented and documented, including changes to setup and deployment.
