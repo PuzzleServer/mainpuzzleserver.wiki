@@ -1,3 +1,6 @@
+500 error when running the project:
+On the toolbar, change "IIS Express" to ServerCore". Once you succeed you can switch back to "IIS Express", which is generally faster.
+
 "'CreateModel' does not contain a definition for X" error when loading a page that was created with scaffolding  (basically the template is wrong):
 https://stackoverflow.com/questions/46349821/asp-net-core-and-scaffold
 
