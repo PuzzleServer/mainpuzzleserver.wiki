@@ -10,6 +10,8 @@ For more details instructions, please see: [Installing EF Core](https://docs.mic
 
 Open the Package Manager Console and run Update-Database
 
- (Ignore for right now) Special instructions for this project - when running "Update-Database" you may need to change the default project to "Data" You can find the connection string in ServerCore/appsettings.json if you don't want to use the default database installed by VS17.
+If Update-Database fails - look directly above the command line in Package Manager Console, you may need to change the default project to "Data" 
+
+Advanced: You can find the connection string in ServerCore/appsettings.json if you don't want to use the default database installed by VS17.
 
 For more detailed instructions: Set up guide for deploying the database for the first time: https://docs.microsoft.com/en-us/ef/core/get-started/aspnetcore/new-db
