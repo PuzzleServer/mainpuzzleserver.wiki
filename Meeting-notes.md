@@ -4,7 +4,7 @@ First meeting!
 
 ### Next steps for the team
 1. Set up environment
-2. Edit the sign-in sheet
+2. Edit the sign-in sheet ([found here](https://github.com/PuzzleServer/mainpuzzleserver/blob/master/hi.md))
 3. Select an issue (or create a new one)
 4. Fix that issue!
 5. Repeat steps 3 and 4 whenever possible :)
