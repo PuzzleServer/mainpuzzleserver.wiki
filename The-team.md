@@ -51,7 +51,7 @@ _Pretty epic team, tbh_
   </tr>
   <tr>
     <td>Lambert</td>
-    <td>ORM but not specifically EF, frontend stack (html, javascript, css)</td> 
+    <td>ORM, Full stack web dev (Typescript + C#), html/css</td> 
     <td>Anything :)</td>
   </tr>
   <tr>
