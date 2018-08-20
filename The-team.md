@@ -69,4 +69,9 @@ _Pretty epic team, tbh_
     <td>PM who pretends to code :)</td> 
     <td>Make things pretty & useable for humans</td>
   </tr>
+  <tr>
+    <td>Jeremy</td>
+    <td>Hackathon level experience in SQL, web frontent, and web hosting. Jack of all trades master of none</td>
+    <td>Anywhere I'm needed!</td>
+  </tr>
 </table>`
