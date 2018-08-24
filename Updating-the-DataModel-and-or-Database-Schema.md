@@ -1,6 +1,10 @@
 The server uses Entity Framework Core 2, which depends on "Migrations" to update the database.
 For more details see this page: https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/ 
 
+Migrations are automatically deployed at startup if the site is running in debug, so in most cases only the person making the schema changes needs to take any action.
+
+Please avoid breaking changes whenever possible - breaking changes happen in development but they can be a huge hassle in production, so follow best practices for changes that affect the database schema.
+
 If you make changes to any of the classes in the DataModel and do not want the changes to be reflected in the database you need to use the [NotMapped] attribute. Any properties marked with that attribute are not added as columns in the table.
 
 If you make changes to any of the classes in the DataModel and DO want the changes to be reflected in the database you need to complete the following steps:
