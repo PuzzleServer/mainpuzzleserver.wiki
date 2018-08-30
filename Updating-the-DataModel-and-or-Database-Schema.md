@@ -5,6 +5,8 @@ Migrations are automatically deployed at startup if the site is running in debug
 
 Please avoid breaking changes whenever possible - breaking changes happen in development but they can be a huge hassle in production, so follow best practices for changes that affect the database schema.
 
+If you add a new property to any data model class and the property is a custom/complex object type, you must make it virtual so that it can be loaded indirectly (look up Loading Related Data Lazy Loading for more information).
+
 If you make changes to any of the classes in the DataModel and do not want the changes to be reflected in the database you need to use the [NotMapped] attribute. Any properties marked with that attribute are not added as columns in the table.
 
 If you make changes to any of the classes in the DataModel and DO want the changes to be reflected in the database you need to complete the following steps:
