@@ -4,8 +4,8 @@ Most of our pages need some kind of Event awareness in order to be workable, if 
 
 The `@page` attribute needs to have the route template modified to include the `eventId` first. See any page in the Puzzles section for examples - for example:
 
-* Puzzles/Index.cshtml has `@page "{eventId}/Puzzles"`
-* Puzzles/Details.cshtml has `@page "{eventId}/Puzzles/Details"`
+* Puzzles/Index.cshtml has `@page "/{eventId}/Puzzles"`
+* Puzzles/Details.cshtml has `@page "/{eventId}/Puzzles/Details"`
 
 **2. Derive your model class from `EventSpecificPageModel `in your .cshtml.cs file**
 
