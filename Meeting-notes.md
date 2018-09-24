@@ -1,4 +1,130 @@
-# 9/6/2018
+# 9/12/2018
+
+### State of the union
+_Done_
+
+Philip
+* Said hi!!
+
+Jeremy
+* Said hi!!
+
+Megan
+* Made it so that objects don't have to worry about referencing other objects
+    * Ex. if a team references an event, it will just work
+    * IF the classes are custom they need to be labeled virtual and then it will just work
+* Also updated to .NET core 2.1
+
+Kenny
+* Fixed database table names (inconsistency with pluralization)
+* Blocked out menus
+    * Including notes on when things should be hidden
+* Routing and event awareness cleanup
+    * Clicking on puzzles actually brings you into an event! :D The menus update to show menus accordingly
+    * Event id shows up in URL
+    * "Making a page Event aware" added to Wiki
+* Added teams pages
+    * Is event aware :)
+    * Can add / edit / delete & view details
+    * Used pre-generated pages + event aware - only about 10 minutes
+
+_In progress_
+
+Kenny
+* Get puzzle status of teams and team status of puzzles!
+    * View status of each puzzle for that team
+    * Can also unlock / lock puzzle for team and solve puzzle for team
+    * Unlocking shows time in UTC
+    * Can unlock all puzzles and lock all puzzles
+    * Puzzle names link to the view of which teams have solved puzzle where you can also lock / unlock
+Jessica (in PR)
+* Answer submissions & responses!
+    * Can add answers & responses & partials / answers for cake is a lie
+    * Answer submission shows incorrect / correct
+    * Still todo:
+        * Answers are not yet per-team / team aware - that will come later :)
+        * Right now symbols are removed, which matches previous cases :)
+        * Responses should not allow empty (discussion around UI - possibly grey out add button until something is entered)
+        * Responses are missing - currently uses notes
+
+Morgan
+* Focused on adding puzzle files - mostly focused on backend instead of UI
+* Internally, files are called ContentFiles to avoid naming collision with built-in types
+    * Currently Puzzles have a collection of contents
+        * Adding separate columns caused the database to be confused (multiple references out and one reference back was confusing)
+    * Includes way to map back to specific ContentFiles + code-side safeguard against multiple puzzle / answer files (server-side safeguard wasn't possible)
+* FileController has placeholders for auth
+* Puzzle PDF shows on edit puzzle page (although it can be any file)
+    * ASP.NET has a built-in upload control
+    * Throws error if it's the same name (can ensure uniqueness by convention - ex. prefix with author name for module or use puzzle name for puzzleday)
+        * Could also add in module name, although we can do it by convention so it's ok for now
+    * Includes a link from puzzle name to PDF!!! (currently uses dev storage emulator)
+    * Note: edge and IE show entire drive path, but firefox / chrome will just show the file name in the URL
+    * URL includes storage, event, obfuscation per file, then URL file name
+        * Is a backing URL - players won't have to use it (actually goes to event/Files/filename)
+        * Nice URL will be able to check if you have the file
+        * Will probably need to have a way to view obfuscation just in case things break and we need to manually go through the storage account
+        * Note that file name isn't required in obfuscated url, but nice if I download things to machine
+* Also added FileManager class for interfacing with Azure storage (includes obfuscation)
+* Only need to be using Azure Storage Emulator if you're trying this part out
+    * Also must be a recent version
+* Still todo:
+    * Can have one answer and one puzzle PDF (linked from UI)
+    * Can have additional files & 'solve tokens' (things that unlock on puzzle solve)
+    * Obfuscated URL still shows up in link - shouldn't do that
+    * Zip files / need to reference files outside of the website
+    * Suggestion: Add puzzle number to nice URL
+        * Advantage - doesn't require uniqueness
+        * Disadvantage - makes URLs harder to remember, now need to contact the server to get puzzle id
+        * Undecided
+    * Suggestion: Add URL-friendly version of puzzle name to make it easier to find / print
+
+_Notes_
+* We should be validating the model when arriving on a page
+    * If you go to a puzzle page, you need to know which puzzle you're viewing
+* Should formatted submission be in the database only or also on the model?
+    * If it's something we're going to use every time we look at a submission, then it should be on the model
+    * We can keep an eye out for similar cases to make sure we're making the right call each time
+    * If you wrap a property around a backing field and they think it's the name you'll use, they sometimes use one and sometimes use the other :/
+        * We're going to double check this - to stay safe, add a 'not mapped' attribute on the backing field
+* How do we test model methods?
+    * We can just make another test project
+* Puzzle notes?
+    * Can be used if things changed between betas
+    * Can explain how to get partials
+
+_Non-code_
+
+Asia + Phil + Jenna
+* Requirements & priorities
+* Basic goals
+* Basic scenarios
+
+### Meetings
+We're going to set the meeting for Wednesday every other week instead of sending out a poll each week. Jenna will send out the invite and watch out for any issues.
+
+### Priorities and timelines
+The scenarios / priorities can be found *HERE - TODO ADD LINK*.
+
+Discussion points:
+* Impersonation was added from the draft as an important scenario, although the mechanism may still be under discussion. Previous impersonation implementations were a bit buggy.
+* Deployment is still an important open question and P0.
+* Architecting the system such that a user can be forgotten without having to dismantle the database was discussed (register answers by team instead of player, etc.). This is especially important with GDPR concerns.
+
+Timelines were discussed:
+* There was agreement to target all P0s by the start of January with a hard cutoff at the end of the month. That should get things ready in time for PuzzleDay Alpha. 
+* P1s will likely be targeted by March for PuzzleHunt beta, but that call will be made in Jan and the target may be re-evaluated at that time.
+
+### What's happening next
+* Jessica - will just pick an issue
+* Phil / Asia - Site map (for next meeting)
+* Jenna - teams w/ players & e-mails, PM things (what's done checklist & velocity)
+* Morgan - more file UI, maybe puzzle dependencies
+* Jeremy - feedback / puzzle-specific feedback
+* Kenny - player puzzle page
+
+
+# 8/29/2018
 
 _Note: Line numbers in PRs are given for the edited file and not the original file unless otherwise noted_
 
