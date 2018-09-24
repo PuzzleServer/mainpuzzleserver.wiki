@@ -1,3 +1,5 @@
+_NOTE: Page buildout still in progress_
+
 # P0
 
 _The site won't work if we don't have these_
@@ -131,6 +133,42 @@ _These would make things easier for everyone but are by no means required_
 
 **Progress: X / X**
 
+### Tech
+
+_Privacy_
+- [ ] 
+
+_Deployment_
+- [ ] 
+
+### Admin & Author
+
+_General_
+- [ ] 
+
+_Event_
+- [ ] 
+
+_Teams_
+- [ ] 
+
+_Puzzles_
+- [ ] 
+
+### Player
+
+_General_
+- [ ] 
+
+_Account_
+- [ ] 
+
+_Teams / Players_
+- [ ] 
+
+_Puzzles_
+- [ ] 
+
 # P3
 
 _These are cool ideas that would be interesting to add in if there's time_
@@ -138,3 +176,39 @@ _These are cool ideas that would be interesting to add in if there's time_
 **Target date: N/A**
 
 **Progress: X / X**
+
+### Tech
+
+_Privacy_
+- [ ] 
+
+_Deployment_
+- [ ] 
+
+### Admin & Author
+
+_General_
+- [ ] 
+
+_Event_
+- [ ] 
+
+_Teams_
+- [ ] 
+
+_Puzzles_
+- [ ] 
+
+### Player
+
+_General_
+- [ ] 
+
+_Account_
+- [ ] 
+
+_Teams / Players_
+- [ ] 
+
+_Puzzles_
+- [ ] 
