@@ -104,7 +104,7 @@ Asia + Phil + Jenna
 We're going to set the meeting for Wednesday every other week instead of sending out a poll each week. Jenna will send out the invite and watch out for any issues.
 
 ### Priorities and timelines
-The scenarios / priorities can be found *HERE - TODO ADD LINK*.
+The scenarios / priorities can be found [here](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Requirements-list).
 
 Discussion points:
 * Impersonation was added from the draft as an important scenario, although the mechanism may still be under discussion. Previous impersonation implementations were a bit buggy.
