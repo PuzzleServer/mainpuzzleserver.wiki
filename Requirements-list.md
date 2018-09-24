@@ -8,14 +8,18 @@ _The site won't work if we don't have these_
 
 ### Tech
 
+_Privacy_
+- [ ] Show cookies policy on site
+- [ ] Ability to remove / export user data
+
 _Deployment_
-- [ ] Can deploy / update site to production
-- [ ] Credentials are managed in a safe way
+- [ ] Can deploy / update site to production [Discussion topic]
+- [ ] Credentials are managed in a safe way [Discussion topic]
 
 ### Admin & Author
 
 _General_
-- [ ] Impersonate player / author
+- [ ] Impersonate player / author [Discussion topic]
 
 _Event_
 - [ ] Create / edit / delete event
@@ -69,6 +73,55 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 **Target date: Possibly March 2019**
 
 **Progress: X / X**
+
+### Tech
+
+_Deployment_
+- [ ] Automated deployments
+- [ ] Staging & production (note: platform dependent)
+
+### Admin & Author
+
+_General_
+- [ ] Add / edit / remove authors and admins (note: might be free)
+- [ ] Define non-puzzle states (ex. pizza, live events, etc)
+
+_Teams_
+- [ ] Have special test teams that are hidden & don't count against team count
+- [ ] Edit the sort order for team standings
+- [ ] Contact all / specific teams via notification
+- [ ] View player to team map
+- [ ] View / edit team non-puzzle states (ex. pizza, live events, etc)
+- [ ] View / edit all team schedules
+
+_Puzzles_
+- [ ] Add / edit / remove puzzle errata and hints
+- [ ] Edit puzzle type (t-shirt, live event / scheduled, pre-event)
+- [ ] Define puzzle waves
+- [ ] Automatic puzzle wave release
+- [ ] Puzzle state map filtered to team / author puzzles
+- [ ] Define puzzle wave unlock conditions (besides event start)
+
+### Player
+
+_General_
+- [ ] Ask questions by e-mailing organizers
+- [ ] View notifications
+- [ ] Request help (general or puzzle-specific)
+
+_Teams / Players_
+- [ ] Advanced team management (add / edit team captains or other general measures to avoid team drama)
+- [ ] Team sign-up via direct link (code in address bar, no need for copy / paste)
+- [ ] View list of all teams (possibly only if signed in)
+- [ ] View team standings
+- [ ] View my team's schedule
+- [ ] Show list of all players (may not be allowed / may need players to mark profile as public)
+
+_Puzzles_
+- [ ] Give puzzle feedback (especially for betas)
+- [ ] View fastest puzzle solves
+- [ ] View puzzle solve counts (to find commonly solved puzzles)
+- [ ] Show puzzle notes (errata, hints - both for individual puzzles and for puzzle list view)
 
 # P2
 
