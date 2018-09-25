@@ -6,7 +6,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: X / X**
+**Progress: X / 34**
 
 ### Tech
 
@@ -74,7 +74,7 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 **Target date: Possibly March 2019**
 
-**Progress: X / X**
+**Progress: X / 30**
 
 ### Tech
 
@@ -134,7 +134,7 @@ _These would make things easier for everyone but are by no means required_
 
 **Target date: N/A**
 
-**Progress: X / X**
+**Progress: X / 19**
 
 ### Tech
 
@@ -183,7 +183,7 @@ _These are cool ideas that would be interesting to add in if there's time_
 
 **Target date: N/A**
 
-**Progress: X / X**
+**Progress: X / 9**
 
 ### Tech
 
