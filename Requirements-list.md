@@ -78,6 +78,9 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 ### Tech
 
+_General_
+- [ ] Key usability improvements
+
 _Deployment_
 - [ ] Automated deployments
 - [ ] Staging & production (note: platform dependent)
@@ -94,7 +97,7 @@ _Teams_
 - [ ] Contact all / specific teams via notification
 - [ ] View player to team map
 - [ ] View / edit team non-puzzle states (ex. pizza, live events, etc)
-- [ ] View / edit all team schedules
+- [ ] View all team schedules
 
 _Puzzles_
 - [ ] Add / edit / remove puzzle errata and hints
@@ -135,39 +138,44 @@ _These would make things easier for everyone but are by no means required_
 
 ### Tech
 
-_Privacy_
-- [ ] 
-
-_Deployment_
-- [ ] 
+_General_
+- [ ] General UX polish
 
 ### Admin & Author
 
 _General_
-- [ ] 
+- [ ] Impersonate an author / view site as test author [Discussion topic]
 
 _Event_
-- [ ] 
+- [ ] Define site themes per event (ex. banner color, icons, etc)
+- [ ] Edit FAQ pages via website instead of via code changes
+- [ ] Show / hide switch for event standings (can be turned on / off even during event)
 
 _Teams_
-- [ ] 
+- [ ] Contact sets of teams
+- [ ] Edit team schedules
 
 _Puzzles_
-- [ ] 
+- [ ] Website support for meta tokens / set-up
+- [ ] Add auto-hints for puzzles
+- [ ] Automatic puzzle validation (no conflicting names, etc.)
 
 ### Player
 
-_General_
-- [ ] 
-
 _Account_
-- [ ] 
+- [ ] Associate / change / remove the Microsoft Account associated with the player account (including e-mail verification, account expires every event)
 
 _Teams / Players_
-- [ ] 
+- [ ] Find players for your team (mark team as accepting players, view players looking for a team, approve / reject team requests, etc.)
+- [ ] Find a team (mark player as looking for a team, view teams accepting players (and possibly team captains), apply for team, approve / reject team offers, etc.)
+- [ ] Remind signed-in player if they are not on a team
+- [ ] Recover code by entering e-mail on site (if one is not available, show that message instead)
+- [ ] Show 'notification read' status based on player instead of based on team
 
 _Puzzles_
-- [ ] 
+- [ ] View puzzle schedule on the puzzle page / list pages
+- [ ] Request a hint for a specific puzzle
+- [ ] Include 'in progress' and 'new' as puzzle states (based on submissions)
 
 # P3
 
@@ -179,36 +187,25 @@ _These are cool ideas that would be interesting to add in if there's time_
 
 ### Tech
 
-_Privacy_
-- [ ] 
-
-_Deployment_
-- [ ] 
+_General_
+- [ ] Mobile-responsive site
 
 ### Admin & Author
 
-_General_
-- [ ] 
-
-_Event_
-- [ ] 
-
-_Teams_
-- [ ] 
-
 _Puzzles_
-- [ ] 
+- [ ] Import puzzles from previous events
 
 ### Player
 
-_General_
-- [ ] 
-
 _Account_
-- [ ] 
+- [ ] Add / remove additional e-mails at which the player should be notified
 
 _Teams / Players_
-- [ ] 
+- [ ] Allow teams to invite more players than can be added to the team & provide a way to deal with conflicts (either by blocking players at the limit or having the team captain deal with it)
+- [ ] Notify player of pending invites if they log in with an e-mail that has a pending invitation
+- [ ] View team notes (freeform text customized by each team)
+- [ ] Mark player state (asleep, eating, working on X puzzle)
 
 _Puzzles_
-- [ ] 
+- [ ] Add / edit / mark additional puzzle states (printed, current player, custom checkbox columns)
+- [ ] User-based puzzle states (seen / new)
