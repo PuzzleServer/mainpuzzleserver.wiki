@@ -1,5 +1,3 @@
-_NOTE: Page buildout still in progress_
-
 # P0
 
 _The site won't work if we don't have these_
@@ -8,7 +6,7 @@ _The site won't work if we don't have these_
 
 **Progress: 5\* / 36**
 
-\* Pending hiding admin pages from players
+_\* Pending hiding admin pages from players_
 
 ### Tech
 
