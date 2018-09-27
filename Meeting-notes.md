@@ -1,3 +1,109 @@
+# 9/26/2018
+
+### Demos
+
+Morgan ([PR71](https://github.com/PuzzleServer/mainpuzzleserver/pull/71))
+* Finishing out file upload mechanics (new File Management page)
+    * Can specify puzzle pdf, answer pdf, materials (things that are available after solving the puzzle, such as music files), and solve token files (things that are available after solving the puzzle)
+    * Can multi-upload for materials & tokens and can delete
+    * There's some bonus refreshing - sometimes not all of the files were showing up for multi-files
+* Puzzle name now links to the PDF :D (only if you have a puzzle pdf)
+* Adding a new puzzle / answer pdf replaces the old one
+* Kenny politely requests a <br> tag to separate headers :) (just to keep himself from going crazy)
+
+Jeremy ([PR74](https://github.com/PuzzleServer/mainpuzzleserver/pull/74))
+* Feedback button now shows up for each puzzle!
+    * Shows author view with list of all feedback, including time, text, difficulty, and fun
+    * Includes page for adding feedback that auto-grabs time (we should check UTC)
+* Suggestions:
+    * Have feedback per user instead of per team (not started, but coming up)
+    * Have a separate view for author / player
+        * Note: This got done during the meeting :D
+
+Kenny ([PR70](https://github.com/PuzzleServer/mainpuzzleserver/pull/70), [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76))
+* Join between puzzle & team tables to get the page to show by a default :D
+    * Still separate when writing to the two tables (check that the record exists before writing)
+    * Slight bug with single unlock, but he'll fix it :)
+* State map!!!
+    * Also using sparse information
+    * Includes links to status by team and status by puzzle
+    * Colors work!!
+    * Exact match for what we used to have (including style sheet)
+    * Bit of a ragged border at the top column
+
+Lambert ([PR77](https://github.com/PuzzleServer/mainpuzzleserver/pull/77))
+* Set contact e-mail of an event, which is used in the footer link
+* Added footers! :D
+
+### State of the union
+
+In the last 6 weeks, 6 P0s were completed (2 P0s per 2 weeks).
+
+There are about 10 weeks and 30 P0s left (6 P0s per 2 weeks).
+
+At that rate, we would finish in March 2019.
+
+**We are not on track.**
+
+**:(**
+
+_What do we need to do?_
+
+In order to finish on time, we need everyone to complete about one P0 requirement per person per week. We think we can make that happen.
+
+_What's blocking us from doing that and how can we unblock ourselves?_
+* Authentication - we don't currently have the ability to distinguish between players / admins / authors nor can we determine which player we are
+    * Workaround - we can work on the different admin / player pages, and as long as they're separate pages we can add the auth pieces in later
+    * Morgan & Jenna offered to be available to help Megan with any blocking auth things
+* Documentation / incomplete knowledge (C#, Razr, etc.)
+    * Jenna is going to update the getting started documentation to fill out the gaps
+    * Morgan is going to update the documentation with how to run the storage emulator so files will work
+    * Hackathon! (time to ask the experts)
+* Finding time / setting aside time / busy time of year
+    * Hackathon! (set time to focus on puzzletech work)
+* Things being stuck in review (no reviewers, things being close but not quite done)
+    * Hackathon! (collaboration time for reviews)
+    * Tracking the rate of progress to make sure we're motivated to keep moving
+
+The main idea we came away with was to have mini-hackathons on off-weeks. This would be time specifically dedicated to coding and getting things done without any of the usual meeting overhead. Suggestions were made both for usual weekday times and for potentially longer weekend sessions. @Jenna will send out a poll to find a good time and we'll try it out next week.
+
+### Open questions
+
+What copyright should we be using for the website?
+
+### What's happening next
+
+Morgan
+* Puzzle files
+* Puzzle waves
+
+Megan
+* Auth
+* Deployments
+
+Lambert
+* Show cookies policy on site
+
+Jessica
+* Add puzzles submissions / responses
+* Player submitted responses (from 'Play' page)
+
+Kenny
+* Team standings
+* Most / least solved
+
+Jenna
+* Admin player management
+
+Jeremy
+* Submit feedback
+* View feedback
+* Homepage / some link consolidation
+
+Phil / Asia
+* Continuing to work on site wireframes (draft can be found [here](https://microsoft.sharepoint-df.com/teams/puzztech/_layouts/15/WopiFrame.aspx?sourcedoc={11d65a7c-5e12-4456-b2b0-b218a4f384c5}&action=edit&wd=target%28Wireframe%20re-org.one%7C477e9b7d-1520-47f0-b3cf-0f66e9ef89a6%2FAccept%20an%20Invitation%20%5BPublic%5D%7C741c0f27-f73d-4f28-93ff-421bf13b571f%2F%29))
+
+
 # 9/12/2018
 
 ### State of the union
