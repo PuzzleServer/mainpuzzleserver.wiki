@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 5\* / 36**
+**Progress: 6\* / 36**
 
 _\* Pending hiding admin pages from players_
 
@@ -15,7 +15,7 @@ _Privacy_
 - [ ] Ability to remove / export user data
 
 _Deployment_
-- [ ] Can deploy / update site to production [Discussion topic]
+- [ ] [Megan, planned] Can deploy / update site to production [Discussion topic]
 - [ ] Credentials are managed in a safe way [Discussion topic]
 
 ### Admin & Author
@@ -30,18 +30,18 @@ _Event_
 _Teams_
 - [ ] Open / close team registration
 - [x] [Kenny, [PR58]( https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Add / view / edit / delete teams (including manual small team combination)
-- [ ] Add / view / remove players within teams (including manual small team combination)
+- [ ] [Jenna, planned] Add / view / remove players within teams (including manual small team combination)
 - [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Contact specific teams via e-mail (can just show team e-mails to admins on website)
 - [ ] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
-- [ ] View team standings
+- [ ] [Kenny, planned] View team standings
 
 _Puzzles_
 - [x] [Kenny, [PR38](https://github.com/PuzzleServer/mainpuzzleserver/pull/38)] Add / edit / remove puzzles
 - [ ] [Morgan, in progress] Add puzzle files
 - [ ] [Jessica, in progress] Add puzzle solutions / responses
-- [ ] View puzzle states per puzzle (including most / least solved)
-- [ ] Manually release puzzle waves
+- [ ] [Kenny, planned] View puzzle states per puzzle (including most / least solved)
+- [ ] [Morgan, planned] Manually release puzzle waves
 - [ ] Edit puzzle dependencies
 
 ### Player
@@ -50,7 +50,7 @@ _General_
 - [ ] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
 
 _Account_
-- [ ] Log in to an existing account
+- [ ] [Megan, planned] Log in to an existing account
 - [ ] Sign out of existing account
 - [ ] Create a new account (with e-mail verification)
 - [ ] Delete account (and forget user in database)
@@ -66,7 +66,7 @@ _Teams / Players_
 
 _Puzzles_
 - [ ] View all unlocked puzzles + team solve state
-- [ ] Submit puzzle answer
+- [ ] [Jessica, in progress] Submit puzzle answer
 - [ ] View past puzzle submissions and responses
 - [ ] View lockout notice on puzzle page
 
@@ -76,7 +76,7 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 **Target date: Possibly March 2019**
 
-**Progress: X / 30**
+**Progress: X / 31**
 
 ### Tech
 
@@ -108,6 +108,7 @@ _Puzzles_
 - [ ] Automatic puzzle wave release
 - [ ] Puzzle state map filtered to team / author puzzles
 - [ ] Define puzzle wave unlock conditions (besides event start)
+- [ ] [Jeremy, in progress] View puzzle feedback
 
 ### Player
 
@@ -125,7 +126,7 @@ _Teams / Players_
 - [ ] Show list of all players (may not be allowed / may need players to mark profile as public)
 
 _Puzzles_
-- [ ] Give puzzle feedback (especially for betas)
+- [ ] [Jeremy, in progress] Give puzzle feedback (especially for betas)
 - [ ] View fastest puzzle solves
 - [ ] View puzzle solve counts (to find commonly solved puzzles)
 - [ ] Show puzzle notes (errata, hints - both for individual puzzles and for puzzle list view)
