@@ -6,7 +6,9 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: X / 34**
+**Progress: 5\* / 36**
+
+\* Pending hiding admin pages from players
 
 ### Tech
 
@@ -24,20 +26,22 @@ _General_
 - [ ] Impersonate player / author [Discussion topic]
 
 _Event_
-- [ ] Create / edit / delete event
+- [x] [Kenny, [PR44](https://github.com/PuzzleServer/mainpuzzleserver/pull/44)] Create / edit / delete event
 - [ ] Stop / start event
 
 _Teams_
 - [ ] Open / close team registration
-- [ ] Add / view / edit / delete teams (including manual small team combination)
-- [ ] Add / view / remove players within teams
-- [ ] View / edit team puzzle states (including lockouts)
-- [ ] Contact specific teams via e-mail (can just show team e-mails to admins on website)
+- [x] [Kenny, [PR58]( https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Add / view / edit / delete teams (including manual small team combination)
+- [ ] Add / view / remove players within teams (including manual small team combination)
+- [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
+- [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Contact specific teams via e-mail (can just show team e-mails to admins on website)
 - [ ] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
 - [ ] View team standings
 
 _Puzzles_
-- [ ] Add / edit / remove puzzles (including files, solutions, and responses)
+- [x] [Kenny, [PR38](https://github.com/PuzzleServer/mainpuzzleserver/pull/38)] Add / edit / remove puzzles
+- [ ] [Morgan, in progress] Add puzzle files
+- [ ] [Jessica, in progress] Add puzzle solutions / responses
 - [ ] View puzzle states per puzzle (including most / least solved)
 - [ ] Manually release puzzle waves
 - [ ] Edit puzzle dependencies
