@@ -2,7 +2,7 @@
 * Visual Studio 2017 most recent version
   * During the visual studio install process, make sure you have the following workflow(s)
   * ASP.Net and Web Development (under **Web & Cloud**)
-  * Optional: Install Azure SDK (not currently required)
+  * Optional: Install Azure SDK (not currently required, but needed for file uploads)
 * [.NetCore 2.1 SDK](https://www.microsoft.com/net/download/core)  
   * Needs to be downloaded separately  
 
@@ -15,3 +15,5 @@ If Update-Database fails - look directly above the command line in Package Manag
 Advanced: You can find the connection string in ServerCore/appsettings.json if you don't want to use the default database installed by VS17.
 
 For more detailed instructions: Set up guide for deploying the database for the first time: https://docs.microsoft.com/en-us/ef/core/get-started/aspnetcore/new-db
+
+If you will be working with file uploads, ensure the Azure Storage Emulator is started. This can be launched by running "Microsoft Azure Storage Emulator" from the start menu.
