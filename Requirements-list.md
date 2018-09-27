@@ -11,7 +11,7 @@ _\* Pending hiding admin pages from players_
 ### Tech
 
 _Privacy_
-- [ ] Show cookies policy on site
+- [x] [Lambert, [PR77](https://github.com/PuzzleServer/mainpuzzleserver/pull/77)] Show cookies policy on site
 - [ ] Ability to remove / export user data
 
 _Deployment_
