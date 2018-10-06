@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 8\* / 36**
+**Progress: 9\* / 36**
 
 _\* Pending hiding admin pages from players_
 
@@ -38,7 +38,7 @@ _Teams_
 
 _Puzzles_
 - [x] [Kenny, [PR38](https://github.com/PuzzleServer/mainpuzzleserver/pull/38)] Add / edit / remove puzzles
-- [ ] [Morgan, in progress] Add puzzle files
+- [x] [Morgan, [PR71](https://github.com/PuzzleServer/mainpuzzleserver/pull/71)] Add puzzle files
 - [ ] [Jessica, in progress] Add puzzle solutions / responses
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle states per puzzle (including most / least solved)
 - [ ] [Morgan, planned] Manually release puzzle waves
