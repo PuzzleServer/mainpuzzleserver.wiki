@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 6\* / 36**
+**Progress: 8\* / 36**
 
 _\* Pending hiding admin pages from players_
 
@@ -34,13 +34,13 @@ _Teams_
 - [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Contact specific teams via e-mail (can just show team e-mails to admins on website)
 - [ ] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
-- [ ] [Kenny, planned] View team standings
+- [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View team standings
 
 _Puzzles_
 - [x] [Kenny, [PR38](https://github.com/PuzzleServer/mainpuzzleserver/pull/38)] Add / edit / remove puzzles
 - [ ] [Morgan, in progress] Add puzzle files
 - [ ] [Jessica, in progress] Add puzzle solutions / responses
-- [ ] [Kenny, planned] View puzzle states per puzzle (including most / least solved)
+- [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle states per puzzle (including most / least solved)
 - [ ] [Morgan, planned] Manually release puzzle waves
 - [ ] Edit puzzle dependencies
 
@@ -76,7 +76,7 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 **Target date: Possibly March 2019**
 
-**Progress: X / 31**
+**Progress: 1 / 32**
 
 ### Tech
 
@@ -106,7 +106,8 @@ _Puzzles_
 - [ ] Edit puzzle type (t-shirt, live event / scheduled, pre-event)
 - [ ] Define puzzle waves
 - [ ] Automatic puzzle wave release
-- [ ] Puzzle state map filtered to team / author puzzles
+- [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)]Puzzle state map filtered to team / author puzzles
+- [ ] Puzzle state map includes team filter
 - [ ] Define puzzle wave unlock conditions (besides event start)
 - [ ] [Jeremy, in progress] View puzzle feedback
 
