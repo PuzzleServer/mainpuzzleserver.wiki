@@ -62,7 +62,7 @@ _Teams / Players_
 - [ ] [Blocked on users] Remove players from team (note: should not remove player's account, just their team membership)
 - [ ] [Blocked on users] Leave team (note: should not remove player's account, just their team membership)
 - [ ] [Jenna, in progress] View _all_ players within the player's team
-- [ ] View team details
+- [ ] [Lambert, planned] View team details
 
 _Puzzles_
 - [ ] [Done] View all unlocked puzzles + team solve state
