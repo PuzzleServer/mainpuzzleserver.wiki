@@ -51,8 +51,8 @@ _Pretty epic team, tbh_
   </tr>
   <tr>
     <td>Lambert</td>
-    <td>ORM, Full stack web dev (Typescript + C#), html/css</td> 
-    <td>Anything :)</td>
+    <td>ORM, Full stack web dev (Typescript + C#), html/css, Git wizard</td> 
+    <td>Anything :) (Feel free to ask for Git Help)</td>
   </tr>
   <tr>
     <td>Megan</td>
