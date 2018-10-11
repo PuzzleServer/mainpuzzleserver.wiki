@@ -12,7 +12,7 @@ _\* Pending hiding admin pages from players_
 
 _Privacy_
 - [x] [Lambert, [PR77](https://github.com/PuzzleServer/mainpuzzleserver/pull/77)] Show cookies policy on site
-- [ ] Ability to remove / export user data
+- [ ] [Blocked on users] Ability to remove / export user data
 
 _Deployment_
 - [ ] [Megan, planned] Can deploy / update site to production [Discussion topic]
@@ -21,19 +21,19 @@ _Deployment_
 ### Admin & Author
 
 _General_
-- [ ] Impersonate player / author [Discussion topic]
+- [ ] [Blocked on users] Impersonate player / author [Discussion topic]
 
 _Event_
 - [x] [Kenny, [PR44](https://github.com/PuzzleServer/mainpuzzleserver/pull/44)] Create / edit / delete event
-- [ ] Stop / start event
+- [ ] [Jessica, planned] Stop / start event
 
 _Teams_
-- [ ] Open / close team registration
+- [ ] [Blocked on users] Open / close team registration
 - [x] [Kenny, [PR58]( https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Add / view / edit / delete teams (including manual small team combination)
-- [ ] [Jenna, planned] Add / view / remove players within teams (including manual small team combination)
+- [ ] [Jenna, in-progress] Add / view / remove players within teams (including manual small team combination)
 - [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Contact specific teams via e-mail (can just show team e-mails to admins on website)
-- [ ] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
+- [ ] [Jenna, planned] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View team standings
 
 _Puzzles_
@@ -42,7 +42,7 @@ _Puzzles_
 - [ ] [Jessica, in progress] Add puzzle solutions / responses
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle states per puzzle (including most / least solved)
 - [ ] [Morgan, planned] Manually release puzzle waves
-- [ ] Edit puzzle dependencies
+- [ ] [Kenny, planned (secondary)] Edit puzzle dependencies
 
 ### Player
 
@@ -50,25 +50,25 @@ _General_
 - [ ] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
 
 _Account_
-- [ ] [Megan, planned] Log in to an existing account
-- [ ] Sign out of existing account
-- [ ] Create a new account (with e-mail verification)
-- [ ] Delete account (and forget user in database)
+- [ ] [Megan, in progress] Log in to an existing account
+- [ ] [Blocked on users] Sign out of existing account
+- [ ] [Megan, in progress] Create a new account (with e-mail verification)
+- [ ] [Blocked on users] Delete account (and forget user in database)
 
 _Teams / Players_
-- [ ] Create a new team
-- [ ] Invite / re-invite players via access code (send access code to e-mail account OR generate access code to share manually)
-- [ ] Join team via access code (receive e-mail & put code in site)
-- [ ] Remove players from team (note: should not remove player's account, just their team membership)
-- [ ] Leave team (note: should not remove player's account, just their team membership)
-- [ ] View _all_ players within the player's team
-- [ ] View team status
+- [ ] [Blocked on users] Create a new team
+- [ ] [Blocked on users] Invite / re-invite players via access code (send access code to e-mail account OR generate access code to share manually)
+- [ ] [Blocked on users] Join team via access code (receive e-mail & put code in site)
+- [ ] [Blocked on users] Remove players from team (note: should not remove player's account, just their team membership)
+- [ ] [Blocked on users] Leave team (note: should not remove player's account, just their team membership)
+- [ ] [Jenna, in progress] View _all_ players within the player's team
+- [ ] View team details
 
 _Puzzles_
-- [ ] View all unlocked puzzles + team solve state
+- [ ] [Done] View all unlocked puzzles + team solve state
 - [ ] [Jessica, in progress] Submit puzzle answer
-- [ ] View past puzzle submissions and responses
-- [ ] View lockout notice on puzzle page
+- [ ] [Jessica, in progress] View past puzzle submissions and responses
+- [ ] [Lambert, planned] View lockout notice on puzzle page
 
 # P1
 
