@@ -12,37 +12,37 @@ _\* Pending hiding admin pages from players_
 
 _Privacy_
 - [x] [Lambert, [PR77](https://github.com/PuzzleServer/mainpuzzleserver/pull/77)] Show cookies policy on site
-- [ ] [Blocked on users] Ability to remove / export user data
+- [ ] [Blocked on users [#88](../issues/88)] Ability to remove / export user data
 
 _Deployment_
-- [ ] [Megan, planned] Can deploy / update site to production [Discussion topic]
+- [ ] [Megan, planned [#15](../issues/15)] Can deploy / update site to production [Discussion topic]
 - [ ] Credentials are managed in a safe way [Discussion topic]
 
 ### Admin & Author
 
 _General_
-- [ ] [Blocked on users] Impersonate player / author [Discussion topic]
+- [ ] [Blocked on users [#24](../issues/24)] Impersonate player / author [Discussion topic]
 
 _Event_
 - [x] [Kenny, [PR44](https://github.com/PuzzleServer/mainpuzzleserver/pull/44)] Create / edit / delete event
-- [ ] [Jessica, planned] Stop / start event
+- [ ] [Jessica, planned [#89](../issues/89)] Stop / start event
 
 _Teams_
-- [ ] [Blocked on users] Open / close team registration
+- [ ] [Blocked on users [#90](../issues/90)] Open / close team registration
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Add / view / edit / delete teams (including manual small team combination)
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] Add / view / remove players within teams (including manual small team combination)
 - [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Contact specific teams via e-mail (can just show team e-mails to admins on website)
-- [ ] [Jenna, planned] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
+- [ ] [Jenna, planned [#91](../issues/91)] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View team standings
 
 _Puzzles_
 - [x] [Kenny, [PR38](https://github.com/PuzzleServer/mainpuzzleserver/pull/38)] Add / edit / remove puzzles
 - [x] [Morgan, [PR71](https://github.com/PuzzleServer/mainpuzzleserver/pull/71)] Add puzzle files
-- [ ] [Jessica, in progress] Add puzzle solutions / responses
+- [x] [Jessica, [PR60]] Add puzzle solutions / responses
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle states per puzzle (including most / least solved)
-- [ ] [Morgan, planned] Manually release puzzle waves
-- [ ] [Kenny, planned (secondary)] Edit puzzle dependencies
+- [ ] [Morgan, planned [#87](../issues/87)] Manually release puzzle waves
+- [ ] [Kenny, planned [#92](../issues/92)] Edit puzzle dependencies
 
 ### Player
 
@@ -66,8 +66,8 @@ _Teams / Players_
 
 _Puzzles_
 - [x] [Kenny, [PR66](https://github.com/PuzzleServer/mainpuzzleserver/pull/66)] View all unlocked puzzles + team solve state
-- [ ] [Jessica, in progress] Submit puzzle answer
-- [ ] [Jessica, in progress] View past puzzle submissions and responses
+- [x] [Jessica [PR60]] Submit puzzle answer
+- [x] [Jessica [PR60]] View past puzzle submissions and responses
 - [ ] [Lambert, planned] View lockout notice on puzzle page
 
 # P1
