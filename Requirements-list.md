@@ -82,6 +82,7 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 _General_
 - [ ] Key usability improvements
+- [ ] Custom 404 Page
 
 _Deployment_
 - [ ] Automated deployments
