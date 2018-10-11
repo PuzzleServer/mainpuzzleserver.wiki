@@ -39,7 +39,7 @@ _Teams_
 _Puzzles_
 - [x] [Kenny, [PR38](https://github.com/PuzzleServer/mainpuzzleserver/pull/38)] Add / edit / remove puzzles
 - [x] [Morgan, [PR71](https://github.com/PuzzleServer/mainpuzzleserver/pull/71)] Add puzzle files
-- [x] [Jessica, [PR60]] Add puzzle solutions / responses
+- [x] [Jessica, [PR60](../pull/60)] Add puzzle solutions / responses
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle states per puzzle (including most / least solved)
 - [ ] [Morgan, planned [#87](../issues/87)] Manually release puzzle waves
 - [ ] [Kenny, planned [#92](../issues/92)] Edit puzzle dependencies
@@ -66,8 +66,8 @@ _Teams / Players_
 
 _Puzzles_
 - [x] [Kenny, [PR66](https://github.com/PuzzleServer/mainpuzzleserver/pull/66)] View all unlocked puzzles + team solve state
-- [x] [Jessica [PR60]] Submit puzzle answer
-- [x] [Jessica [PR60]] View past puzzle submissions and responses
+- [x] [Jessica [PR60](../pull/60)] Submit puzzle answer
+- [x] [Jessica [PR60](../pull/60)] View past puzzle submissions and responses
 - [ ] [Lambert, planned] View lockout notice on puzzle page
 
 # P1
