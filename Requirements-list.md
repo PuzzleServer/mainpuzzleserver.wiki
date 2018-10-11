@@ -56,7 +56,7 @@ _Account_
 - [ ] [Blocked on users] Delete account (and forget user in database)
 
 _Teams / Players_
-- [ ] [Blocked on users] Create a new team
+- [ ] [Blocked on users [#7](../issues/7)] Create a new team
 - [ ] [Blocked on users] Invite / re-invite players via access code (send access code to e-mail account OR generate access code to share manually)
 - [ ] [Blocked on users] Join team via access code (receive e-mail & put code in site)
 - [ ] [Blocked on users] Remove players from team (note: should not remove player's account, just their team membership)
@@ -68,7 +68,7 @@ _Puzzles_
 - [x] [Kenny, [PR66](https://github.com/PuzzleServer/mainpuzzleserver/pull/66)] View all unlocked puzzles + team solve state
 - [x] [Jessica [PR60](../pull/60)] Submit puzzle answer
 - [x] [Jessica [PR60](../pull/60)] View past puzzle submissions and responses
-- [ ] [Lambert, planned] View lockout notice on puzzle page
+- [ ] [Lambert, planned [#52](../issues/52)] View lockout notice on puzzle page
 
 # P1
 
@@ -92,7 +92,7 @@ _Deployment_
 
 _General_
 - [ ] Add / edit / remove authors and admins (note: might be free)
-- [ ] Define non-puzzle states (ex. pizza, live events, etc)
+- [ ] [[#11](../issues/11)] Define non-puzzle states (ex. pizza, live events, etc)
 
 _Teams_
 - [ ] Have special test teams that are hidden & don't count against team count
@@ -109,8 +109,8 @@ _Puzzles_
 - [ ] Automatic puzzle wave release
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)]Puzzle state map filtered to team / author puzzles
 - [ ] Puzzle state map includes team filter
-- [ ] Define puzzle wave unlock conditions (besides event start)
-- [ ] [Jeremy, in progress] View puzzle feedback
+- [ ] [[#17](../issues/17)] Define puzzle wave unlock conditions (besides event start)
+- [ ] [Jeremy, in progress [#9](../issues/9) [#12](../issues/12)] View puzzle feedback
 
 ### Player
 
@@ -161,14 +161,14 @@ _Teams_
 - [ ] Edit team schedules
 
 _Puzzles_
-- [ ] Website support for meta tokens / set-up
+- [ ] [[#20](../issues/20)] Website support for meta tokens / set-up
 - [ ] Add auto-hints for puzzles
 - [ ] Automatic puzzle validation (no conflicting names, etc.)
 
 ### Player
 
 _Account_
-- [ ] Associate / change / remove the Microsoft Account associated with the player account (including e-mail verification, account expires every event)
+- [ ] [[#22](../issues/22)] Associate / change / remove the Microsoft Account associated with the player account (including e-mail verification, account expires every event)
 
 _Teams / Players_
 - [ ] Find players for your team (mark team as accepting players, view players looking for a team, approve / reject team requests, etc.)
