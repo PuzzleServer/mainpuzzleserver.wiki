@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 9\* / 36**
+**Progress: 12\* / 36**
 
 _\* Pending hiding admin pages from players_
 
@@ -29,8 +29,8 @@ _Event_
 
 _Teams_
 - [ ] [Blocked on users] Open / close team registration
-- [x] [Kenny, [PR58]( https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Add / view / edit / delete teams (including manual small team combination)
-- [ ] [Jenna, in-progress] Add / view / remove players within teams (including manual small team combination)
+- [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Add / view / edit / delete teams (including manual small team combination)
+- [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] Add / view / remove players within teams (including manual small team combination)
 - [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Contact specific teams via e-mail (can just show team e-mails to admins on website)
 - [ ] [Jenna, planned] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
@@ -61,11 +61,11 @@ _Teams / Players_
 - [ ] [Blocked on users] Join team via access code (receive e-mail & put code in site)
 - [ ] [Blocked on users] Remove players from team (note: should not remove player's account, just their team membership)
 - [ ] [Blocked on users] Leave team (note: should not remove player's account, just their team membership)
-- [ ] [Jenna, in progress] View _all_ players within the player's team
+- [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] View _all_ players within the player's team
 - [ ] [Lambert, planned] View team details
 
 _Puzzles_
-- [ ] [Done] View all unlocked puzzles + team solve state
+- [x] [Kenny, [PR66](https://github.com/PuzzleServer/mainpuzzleserver/pull/66)] View all unlocked puzzles + team solve state
 - [ ] [Jessica, in progress] Submit puzzle answer
 - [ ] [Jessica, in progress] View past puzzle submissions and responses
 - [ ] [Lambert, planned] View lockout notice on puzzle page
