@@ -1,3 +1,73 @@
+# 10/10/2018
+
+### Demos
+
+Megan ([PR82](https://github.com/PuzzleServer/mainpuzzleserver/pull/82))
+* Login! :D
+    * Can click login
+    * Can login via microsoft
+    * Can go to register page
+    * Yay!
+* User update pages!
+    * Edit
+    * Not yet delete
+
+Kenny ([PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76), [PR78](https://github.com/PuzzleServer/mainpuzzleserver/pull/78))
+* State map resolves ties! :D
+* Standings (team view showing team ranks)
+* Fastest! (both solve count and times)
+* Discussion - show teams with no solves in standings? Old site doesn't :)
+
+Jessica ([PR60](https://github.com/PuzzleServer/mainpuzzleserver/pull/60))
+* Can add responses! :D
+* Can submit answer & view previous sumissions
+* Locks submissions after corrrect
+* Text changes to 'see answers' instead of 'submit answer'
+* Shows solve time!
+* Shows as solved on author site!
+
+Jenna ([PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84))
+* Can view team members!
+* Can add team members
+
+Lambert ([PR83](https://github.com/PuzzleServer/mainpuzzleserver/pull/83), [PR64](https://github.com/PuzzleServer/mainpuzzleserver/pull/64))
+* Events w/ main page!
+* Teams & puzzle links in the top bar work!
+
+### State of the union
+
+By the end of the day of the meeting, we had 15 / 36 P0s completed! This is 9 more than we had at the last meeting.
+
+That means we're back on track! :D
+
+There's definitely still more to get done but that is a very good sign :) Let's keep it up!
+
+### Open questions
+
+No new open questions :)
+
+### What's happening next
+
+Jessica
+* Start / stop event
+
+Kenny
+* Top level menus
+* Edit puzzle dependencies
+
+Lambert
+* Lockout notice on puzzles page
+
+Morgan
+* Hints / user things
+
+Megan
+* Auth
+
+Jenna
+* View all users
+
+
 # 9/26/2018
 
 ### Demos
