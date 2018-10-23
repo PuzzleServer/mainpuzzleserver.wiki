@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 15\* / 36**
+**Progress: 16\* / 36**
 
 _\* Pending hiding admin pages from players_
 
@@ -33,7 +33,7 @@ _Teams_
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] Add / view / remove players within teams (including manual small team combination)
 - [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Contact specific teams via e-mail (can just show team e-mails to admins on website)
-- [ ] [Jenna, planned [#91](../issues/91)] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
+- [x] [Jenna, [PR98](https://github.com/PuzzleServer/mainpuzzleserver/pull/98)] Contact specific / all players via e-mail (can just show player e-mails to admins on website)
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View team standings
 
 _Puzzles_
