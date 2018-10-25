@@ -28,7 +28,7 @@ _Event_
 - [ ] [Jessica, planned [#89](../issues/89)] Stop / start event
 
 _Teams_
-- [ ] [Blocked on users [#90](../issues/90)] Open / close team registration
+- [ ] [Jeremy, planned [#90](../issues/90)] Open / close team registration
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Add / view / edit / delete teams (including manual small team combination)
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] Add / view / remove players within teams (including manual small team combination)
 - [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
@@ -42,7 +42,7 @@ _Puzzles_
 - [x] [Jessica, [PR60](../pull/60)] Add puzzle solutions / responses
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle states per puzzle (including most / least solved)
 - [ ] [Morgan, planned [#87](../issues/87)] Manually release puzzle waves
-- [ ] [Kenny, planned [#92](../issues/92)] Edit puzzle dependencies
+- [ ] [Kenny, in PR [#92](../issues/92)] Edit puzzle dependencies
 
 ### Player
 
@@ -68,7 +68,7 @@ _Puzzles_
 - [x] [Kenny, [PR66](https://github.com/PuzzleServer/mainpuzzleserver/pull/66)] View all unlocked puzzles + team solve state
 - [x] [Jessica [PR60](../pull/60)] Submit puzzle answer
 - [x] [Jessica [PR60](../pull/60)] View past puzzle submissions and responses
-- [ ] [Lambert, planned [#52](../issues/52)] View lockout notice on puzzle page
+- [ ] [Lambert, in progress [#52](../issues/52)] View lockout notice on puzzle page
 
 # P1
 
