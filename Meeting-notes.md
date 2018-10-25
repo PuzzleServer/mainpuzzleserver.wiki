@@ -2,6 +2,66 @@
 
 ### Demos
 
+Kenny ([PR93](https://github.com/PuzzleServer/mainpuzzleserver/pull/93))
+* Prerequisites! Add / remove!
+* Dependencies! Add / remove!
+* Can jump between them!
+* MinPrerequisiteCount = minimum! You can have 3 prerequisites but if MinPrrequisiteCount is 2 only 2 of the 3 are needed to unlock the puzzle
+* Solve all for !!!StartEvent!!! Starts the event!
+* You can play the event and things unlock!!! :D :D :D
+
+Jenna ([PR98](https://github.com/PuzzleServer/mainpuzzleserver/pull/98))
+* Can now view a list of all users on teams in an event!
+* Includes copy-able list of e-mails!
+* Team member lists also include copy-able list of e-mails!
+
+Lambert ([PR101](https://github.com/PuzzleServer/mainpuzzleserver/pull/101))
+* Defaults for events and puzzles!!! :D :D :D
+* Can set lockout policies for events
+    * Putting explanations in will be a later error
+* Shows lockout timeout!
+* Locks you out for realsies if you fail too many times!
+* Can start an e-mail to 'the admins'
+    * In future will need to be puzzle specific to account for module authors
+* Can't reset timeout yet
+* Defaults in master, timeouts still in PR
+
+Jessica ([PR105](https://github.com/PuzzleServer/mainpuzzleserver/pull/105))
+* Blocks submissions after the event! :D
+* Allows submissions during the event! :D
+* Changes link text to say 'view past events' & adds text to the top of the page!
+* Even if the page was previously loaded then it will validate and block you!
+
+### State of the union
+
+We're getting pretty blocked on users and the current navigation is getting frustrating. We're working on both of those.
+
+### Open questions
+
+New issue where deleting submissions or deleting teams with submissions crashes. Investigating.
+
+### What's happening next
+
+Jeremy
+* Open / close team registration
+
+Kenny
+* Test event quick create (so we don't have to keep re-making everything whenever we reset the database)
+
+Lambert
+* Ability to undo a team lockout for a puzzle
+
+Jessica
+* View all puzzle submissions from all teams for a specific puzzle
+
+Jenna
+* Layout things / improved page navigation / improved titles & headings
+
+
+# 10/10/2018
+
+### Demos
+
 Megan ([PR82](https://github.com/PuzzleServer/mainpuzzleserver/pull/82))
 * Login! :D
     * Can click login
