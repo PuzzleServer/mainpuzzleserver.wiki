@@ -103,7 +103,7 @@ _Teams_
 - [ ] View all team schedules
 
 _Puzzles_
-- [ ] Add / edit / remove puzzle errata and hints
+- [ ] [Morgan, in progress] Add / edit / remove puzzle errata and hints
 - [ ] Edit puzzle type (t-shirt, live event / scheduled, pre-event)
 - [ ] Define puzzle waves
 - [ ] Automatic puzzle wave release
