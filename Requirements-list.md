@@ -115,7 +115,7 @@ _Puzzles_
 ### Player
 
 _General_
-- [ ] Ask questions by e-mailing organizers
+- [ ] [Jessica, in Progress] Ask questions by e-mailing organizers
 - [ ] View notifications
 - [ ] Request help (general or puzzle-specific)
 
