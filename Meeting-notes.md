@@ -1,4 +1,99 @@
-# 10/10/2018
+# 12/6/2018
+
+### Demos
+
+Morgan (coming soon)
+* Hints! With hint costs! And unlocks! And sorting! :D
+
+Megan ([PR111](https://github.com/PuzzleServer/mainpuzzleserver/pull/111), [PR118](https://github.com/PuzzleServer/mainpuzzleserver/pull/118))
+* Auth things <3
+* The app has been deployed!
+
+### State of the union
+
+Happy late Thanksgiving! :D
+
+Our go/no-go for PuzzleHunt is going to be in January. We should be ready to make a call once we get back from break. Jenna will send out a poll early January so we can pick a meeting time.
+
+We think we'll be close to finishing our P0 list after we make all pages user and role aware with a few exceptions (team invitations being one). In order to make that work happen, we're going to have a hackathon specifically focused on making all existing pages auth-aware. We'll come with examples so that we can hit the ground running :)
+
+### Open questions
+
+We'll need to look into getting a nice URL for the page - worst case we use an aka link for a while. We think we own some of the domain names for puzzles.
+
+### What's happening next
+
+Megan
+* Deployment stuff (KeyVault & app settings)
+* Authorization things (possibly page policies for the hackathon)
+
+Morgan
+* Puzzle wave releases (manual at least)
+
+Jeremy
+* Finishing things up & splitting the feedback view
+
+Jenna
+* Headers & roles & titles (oh my!) (for the hackathon)
+* Sending out hackathon poll
+* Sending out next meeting poll after holidays
+
+Kenny
+* Import / export
+* Possibly menu team things
+
+
+# 11/7/2018
+
+### Demos
+
+Kenny ([PR108](https://github.com/PuzzleServer/mainpuzzleserver/pull/108))
+* You can now set up a demo event with the click of a button!
+* Demo events can be improved by anyone!
+* BUNNIES!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Megan ([PR111](https://github.com/PuzzleServer/mainpuzzleserver/pull/111))
+* AUTH IS A THING!
+* IsAdmin / IsAuthor methods
+
+### State of the union
+
+We estimate that deployment costs will be less than $200 so we're not worrying about securing funding yet
+
+### Open questions
+
+Impersonation
+* We would like to be able to validate a team view
+* We would like to be able to check that things are not viewable by real players
+* Hopefully this would also make it easier to do development (nice to have)
+
+Import / Export
+* Module based?
+* History based?
+* Kenny is thinking about a proposal
+
+### What's happening next
+
+Jessica
+* Submissions - admin aware
+
+Kenny
+* Import / export
+
+Lambert
+* Other pages - admin aware
+
+Jenna
+* Still doing headers
+
+Morgan
+* Hints
+
+Megan
+* Auth
+
+
+# 10/24/2018
 
 ### Demos
 
