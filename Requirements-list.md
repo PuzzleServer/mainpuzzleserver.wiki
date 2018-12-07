@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 17\* / 36**
+**Progress: 20\* / 36**
 
 _\* Pending hiding admin pages from players_
 
