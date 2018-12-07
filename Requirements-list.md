@@ -12,7 +12,7 @@ _\* Pending hiding admin pages from players_
 
 _Privacy_
 - [x] [Lambert, [PR77](https://github.com/PuzzleServer/mainpuzzleserver/pull/77)] Show cookies policy on site
-- [ ] [Blocked on users [#88](../issues/88)] Ability to remove / export user data
+- [ ] Ability to remove / export user data
 
 _Deployment_
 - [ ] [Megan, planned [#15](../issues/15)] Can deploy / update site to production [Discussion topic]
@@ -50,16 +50,17 @@ _General_
 - [ ] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
 
 _Account_
-- [ ] [Megan, in progress] Log in to an existing account
-- [ ] [Blocked on users] Sign out of existing account
-- [ ] [Megan, in progress] Create a new account (with e-mail verification)
-- [ ] [Blocked on users] Delete account (and forget user in database)
+- [x] [Megan, in progress] Log in to an existing account
+- [x] [Megan] Sign out of existing account
+- [x] [Megan, in progress] Create a new account (with e-mail verification)
+- [ ]  Verification of alias (is this the email verification mentioned above? we don't otherwise have email verification)
+- [ ] Delete account (and forget user in database)
 
 _Teams / Players_
-- [ ] [Blocked on users [#7](../issues/7)] Create a new team
-- [ ] [Blocked on users] Invite / re-invite players via access code (send access code to e-mail account OR generate access code to share manually)
-- [ ] [Blocked on users] Join team via access code (receive e-mail & put code in site)
-- [ ] [Blocked on users] Remove players from team (note: should not remove player's account, just their team membership)
+- [ ] [[#7](../issues/7)] Create a new team
+- [ ] Invite / re-invite players via access code (send access code to e-mail account OR generate access code to share manually)
+- [ ] Join team via access code (receive e-mail & put code in site)
+- [ ] Remove players from team (note: should not remove player's account, just their team membership)
 - [ ] [Blocked on users] Leave team (note: should not remove player's account, just their team membership)
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] View _all_ players within the player's team
 - [ ] [Lambert, planned] View team details
@@ -168,7 +169,7 @@ _Puzzles_
 ### Player
 
 _Account_
-- [ ] [[#22](../issues/22)] Associate / change / remove the Microsoft Account associated with the player account (including e-mail verification, account expires every event)
+- [ ] [[#22](../issues/22)] Associate / change / remove the Microsoft Account associated with the player account (including e-mail verification, alias link expires every event)
 
 _Teams / Players_
 - [ ] Find players for your team (mark team as accepting players, view players looking for a team, approve / reject team requests, etc.)
