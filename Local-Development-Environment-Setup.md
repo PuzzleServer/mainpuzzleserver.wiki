@@ -1,6 +1,8 @@
-Make sure you're using the most recent version of Visual Studio 2017.  During the Visual Studio install process, make sure you have the following workflow(s):
+If you don't have Visual Studio 2017 installed, install it, making sure to include the following items during the install process:
   * ASP.Net and Web Development (under **Web & Cloud**)
   * Optional: Install Azure SDK (not currently required, but needed for file uploads)
+
+If you already have Visual Studio installed, upgrade it to the latest version by running the Visual Studio Installer.  Then, use that installer to "Modify" Visual Studio to make sure it includes the items above.
 
 Install [.NetCore 2.1 SDK](https://dotnet.microsoft.com/download/dotnet-core/2.1).  Note that this needs to be downloaded separately from Visual Studio.
 
