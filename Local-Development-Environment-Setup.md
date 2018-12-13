@@ -1,11 +1,8 @@
-# Things to install with/in Visual Studio:
-* Visual Studio 2017 most recent version
-  * During the visual studio install process, make sure you have the following workflow(s)
+Make sure you're using the Visual Studio 2017 most recent version.  During the Visual Studio install process, make sure you have the following workflow(s):
   * ASP.Net and Web Development (under **Web & Cloud**)
   * Optional: Install Azure SDK (not currently required, but needed for file uploads)
-* [.NetCore 2.1 SDK](https://www.microsoft.com/net/download/core)  
-  * Needs to be downloaded separately
-  * Note that the above link takes you to the latest version, which is not 2.1.  So you have to find 2.1 manually.
+
+Install [.NetCore 2.1 SDK](https://www.microsoft.com/net/download/core).  Note that this needs to be downloaded separately from Visual Studio.  Also, note that the link at the beginning of this paragraph takes you to the latest version, which is not 2.1.  So you have to find 2.1 manually.
 
 Next, install EF Core by doing the following.  (For more detailed instructions, please see: [Installing EF Core](https://docs.microsoft.com/en-us/ef/core/get-started/install/)
 * Open Visual Studio
