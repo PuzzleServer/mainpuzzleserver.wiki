@@ -4,11 +4,16 @@
   * ASP.Net and Web Development (under **Web & Cloud**)
   * Optional: Install Azure SDK (not currently required, but needed for file uploads)
 * [.NetCore 2.1 SDK](https://www.microsoft.com/net/download/core)  
-  * Needs to be downloaded separately  
+  * Needs to be downloaded separately
+  * Note that the above link takes you to the latest version, which is not 2.1.  So you have to find 2.1 manually.
 
-For more details instructions, please see: [Installing EF Core](https://docs.microsoft.com/en-us/ef/core/get-started/install/)
+Next, install EF Core by doing the following.  (For more detailed instructions, please see: [Installing EF Core](https://docs.microsoft.com/en-us/ef/core/get-started/install/)
+* Open Visual Studio
+* Open the package manager console with Tools->NuGet Package Manager->Package Manager Console
+* Enter the command "Install-Package Microsoft.EntityFrameworkCore.SqlServer"
+* Enter the command "Install-Package Microsoft.EntityFrameworkCore.Tools"
 
-Open the Package Manager Console and run Update-Database
+Next, open the Package Manager Console and run Update-Database.
 
 If Update-Database fails - look directly above the command line in Package Manager Console, you may need to change the default project to "Data" 
 
