@@ -19,6 +19,8 @@ If Update-Database fails - look directly above the command line in Package Manag
 
 Advanced: You can find the connection string in ServerCore/appsettings.json if you don't want to use the default database installed by VS17.
 
+Next, set up external authentication using the instructions at the [External Authentication Setup wiki page] (https://github.com/PuzzleServer/mainpuzzleserver/wiki/External-Authentication-Setup)
+
 For more detailed instructions: Set up guide for deploying the database for the first time: https://docs.microsoft.com/en-us/ef/core/get-started/aspnetcore/new-db
 
 If you will be working with file uploads, ensure the Azure Storage Emulator is started. This can be launched by running "Microsoft Azure Storage Emulator" from the start menu.
