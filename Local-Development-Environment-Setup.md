@@ -13,9 +13,7 @@ Next, install EF Core by doing the following.  (For more detailed instructions, 
 * Enter the command "Install-Package Microsoft.EntityFrameworkCore.SqlServer"
 * Enter the command "Install-Package Microsoft.EntityFrameworkCore.Tools"
 
-Next, open the Package Manager Console and run Update-Database.
-
-If Update-Database fails - look directly above the command line in Package Manager Console, you may need to change the default project to "Data" 
+Next, open the Package Manager Console and run Update-Database.  (If Update-Database fails, look directly above the command line in Package Manager Console; you may need to change the default project to "Data".)
 
 Advanced: You can find the connection string in ServerCore/appsettings.json if you don't want to use the default database installed by VS17.
 
