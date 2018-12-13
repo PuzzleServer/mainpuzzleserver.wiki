@@ -1,0 +1,1 @@
+There is a variable in EventSpecificPageModel LoggedInUser. But, this variable only works if your page uses the non-default constructor for EventSpecificPageModel.
