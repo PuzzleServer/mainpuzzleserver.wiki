@@ -9,14 +9,17 @@ There are a few issues inherent in having a website split across multiple projec
 https://www.blinkingcaret.com/2016/03/16/split-your-web-application-into-smaller-web-applications/
 
 If you are trying to access the database, and your cs code is not loading foreign key relations, you might need a .Include() in addition to you where. Example:
+
 `
 Feedbacks = _context.Feedback.Where((f) => f.Puzzle.ID == id).ToList();
 Debug.WriteLine(Feedbacks[0].Submitter.Name);
 // This will print an empty string, even if the piece of feedback has a submitter.
 `
+
 My understanding is that this is because we lazy-load secondary tables in relations. Something like this is required to actually get the PuzzleUser info.
+
 `
-Feedbacks = _context.Feedback.Where((f) => f.Puzzle.ID == id)**.Include("Submitter")**.ToList();
+Feedbacks = _context.Feedback.Where((f) => f.Puzzle.ID == id).Include("Submitter").ToList();
 Debug.WriteLine(Feedbacks[0].Submitter.Name);
 // This will properly display the name of the user
 `
