@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 20\* / 36**
+**Progress: 22\* / 37**
 
 _\* Pending hiding admin pages from players_
 
@@ -15,20 +15,20 @@ _Privacy_
 - [ ] Ability to remove / export user data
 
 _Deployment_
-- [ ] [Megan, planned [#15](../issues/15)] Can deploy / update site to production [Discussion topic]
-- [ ] Credentials are managed in a safe way [Discussion topic]
+- [ ] [Megan, planned [#15](../issues/15)] Can deploy / update site to production
+- [ ] [Megan, planned] Credentials are managed in a safe way
 
 ### Admin & Author
 
 _General_
-- [ ] [Blocked on users [#24](../issues/24)] Impersonate player / author [Discussion topic]
+- [ ] [Partially complete - can act as any role] Impersonate player / author [Discussion topic]
 
 _Event_
 - [x] [Kenny, [PR44](https://github.com/PuzzleServer/mainpuzzleserver/pull/44)] Create / edit / delete event
-- [ ] [Jessica, planned [#89](../issues/89)] Stop / start event
+- [x] [Jessica, [PR105](https://github.com/PuzzleServer/mainpuzzleserver/pull/105)] Stop / start event
 
 _Teams_
-- [ ] [Jeremy, planned [#90](../issues/90)] Open / close team registration
+- [x] [Jeremy, [PR109](https://github.com/PuzzleServer/mainpuzzleserver/pull/109)] Open / close team registration
 - [x] [Kenny, [PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/58)] Add / view / edit / delete teams (including manual small team combination)
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] Add / view / remove players within teams (including manual small team combination)
 - [x] [Kenny, [PR61](https://github.com/PuzzleServer/mainpuzzleserver/pull/61)] View / edit team puzzle states (including lockouts)
@@ -53,23 +53,23 @@ _Account_
 - [x] [Megan, in progress] Log in to an existing account
 - [x] [Megan] Sign out of existing account
 - [x] [Megan, in progress] Create a new account (with e-mail verification)
-- [ ]  Verification of alias (is this the email verification mentioned above? we don't otherwise have email verification)
+- [ ] Verification of alias (is this the email verification mentioned above? we don't otherwise have email verification)
 - [ ] Delete account (and forget user in database)
 
 _Teams / Players_
-- [ ] [[#7](../issues/7)] Create a new team
-- [ ] Invite / re-invite players via access code (send access code to e-mail account OR generate access code to share manually)
-- [ ] Join team via access code (receive e-mail & put code in site)
-- [ ] Remove players from team (note: should not remove player's account, just their team membership)
+- [ ] [Jenna, planned] Create a new team (should add player to the team)
+- [ ] [Morgan, planned] Team members can invite new players to a team
+- [ ] [Morgan, planned] Players can join teams
+- [ ] [Jenna, in progress] Remove players from team (note: should not remove player's account, just their team membership)
 - [ ] [Blocked on users] Leave team (note: should not remove player's account, just their team membership)
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] View _all_ players within the player's team
-- [ ] [Lambert, planned] View team details
+- [ ] [Jenna, in progress] View team details
 
 _Puzzles_
 - [x] [Kenny, [PR66](https://github.com/PuzzleServer/mainpuzzleserver/pull/66)] View all unlocked puzzles + team solve state
-- [x] [Jessica [PR60](../pull/60)] Submit puzzle answer
-- [x] [Jessica [PR60](../pull/60)] View past puzzle submissions and responses
-- [ ] [Lambert, in progress [#52](../issues/52)] View lockout notice on puzzle page
+- [x] [Jessica [PR60](https://github.com/PuzzleServer/mainpuzzleserver/pull/60)] Submit puzzle answer
+- [x] [Jessica [PR60](https://github.com/PuzzleServer/mainpuzzleserver/pull/60)] View past puzzle submissions and responses
+- [ ] [Lambert, in progress [PR101](https://github.com/PuzzleServer/mainpuzzleserver/pull/101)] View lockout notice on puzzle page
 
 # P1
 
