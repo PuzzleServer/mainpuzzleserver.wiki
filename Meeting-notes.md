@@ -1,3 +1,81 @@
+# 1/10/2018
+
+### Demos
+
+Kenny ([PR148](https://github.com/PuzzleServer/mainpuzzleserver/pull/148), [PR150](https://github.com/PuzzleServer/mainpuzzleserver/pull/150))
+* Demo 1 - Puzzle auth filtering (admin / author)
+    * Demo event now makes the creator author of most but not all puzzles
+    * Puzzle state map & puzzles list will filter if you're acting as an author! :D
+    * Prerequisites can show up even for non-authors if they have the IsGloballyVisiblePrerequisite
+        * As things that you can add as prerequisite
+        * They won't be available for you to set your puzzle as a prerequisite
+    * Open question on how it works with waves - P1? They had been on the P0 list (currently no equivalent to timed unlocks)
+    * Can still set min prerequisites (same functionality as the old system)
+* Demo 2 - Bulk response add
+    * Instead of having to add responses one at a time, you can now add them in bulk!
+    * Supports copying over from Excel!
+    * Can include empty lines & they're handled nicely (don't have to finish out each row)
+
+Jenna (coming soon)
+* Role-aware team pages
+* List of all teams for admins / authors, just team details for players
+* Clicking on "Team" as a player will take them specifically to their team
+* Members + Details + Status options for admins, just Status for authors
+
+Jay
+* Demo - custom site for his own module / meta setup for PuzzleHunt
+* Ask for integration with full site - unlocking clues (clues + annotations - two tables)
+
+Megan ([PR151](https://github.com/PuzzleServer/mainpuzzleserver/pull/151))
+* Page-wide authorization! (not for content on the page - filter that separately)
+* [Authorize(Policy = IsRegisteredForEvent")] < added to the class right before the class declaration to enforce a policy (example at the top of the EventSpecificPageModel, which checks that you are registered for the event)
+* Info is taken from the route (so make sure to match other routes so we're using the same format)
+* Can use "And" by listing multiple (but can't use 'or' - need to use separate policies)
+* Can be overridden using 'allow anonymous' for FAQ pages
+* List of policies are under Areas/Identity/UserAuthorizationPolicy (Megan can add more if needed)AuthorizationPolicy
+* Can also use OnPageHnadlerExecutionAsync example in EventSpecificPageModel to see how to check for something specific within the page
+
+### State of the union
+
+Happy New Year!
+
+We have a few key dates coming up:
+* Jan. 15th: PuzzleHunt go / no-go call on using the new website
+* Mid-feb: PuzzleDay Alpha
+* March: PuzzleHunt Beta
+
+We are planning on having a recommendation for PuzzleHunt to help them with their decision. There was a larger discussion of gaps and pros/cons that will be included in that doc. It will be linked **HERE  [TODO]** once it's completed.
+
+At a high level, the main missing components and our plans to address them are:
+* **Deployment** - Megan believes we are very close and is going to attempt deployment over the weekend to her own subscription. We'll have the conversations with UR about funding ideally next month to find a more permanent home
+* **Authorization** - A lot of pieces of the site don't include proper auth checks. With Megan's updates to policy we expect these to be quick to add
+* **Usability** - Jenna is already working on this one and we believe that for PuzzleHunt at least players may be willing to put up with a sub-par UI as long as they enjoy the puzzles themselves
+* **Team registration** - Morgan will be working on this next
+* **Development velocity** - We fell off over the holidays, making it questionable that we'll be able to finish in time. To address this, Kenny, Megan, Morgan, and Jenna all re-confirmed their commitment to development with the understanding that we're about to enter a crucial crunch time. We'll also be having weekly meetings much more heavily focused on working and we'll have a hackathon Sunday afternoon.
+
+### Open questions
+
+**Team registration**: We can use invite codes or we can build functionality into the site to make it possible for users to join teams directly. Morgan will be investigating a solution here.
+
+### What's happening next
+
+Jenna
+* Recommendation doc for PuzzleHunt
+* Team navigation + auth
+* Unbreak login button? (login / register)
+
+Morgan
+* Team registration
+
+Kenny
+* Auth cleanup for puzzles
+* Event routing by name instead of integer (URL cleanup)
+
+Megan
+* Auth policies
+* Deployment
+
+
 # 12/6/2018
 
 ### Demos
