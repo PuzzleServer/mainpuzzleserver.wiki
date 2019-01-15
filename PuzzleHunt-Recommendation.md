@@ -15,6 +15,11 @@ There is currently no way for users to automatically delete information about th
 
 Given the PuzzleHunt historical participants, we do not anticipate this to be an issue.
 
+### Usability
+There site controls are usable but not optimal and are not polished. Recent navigation improvements have made progress, but site usability and navigation discovery are also still not polished.
+
+The consistent navigation style solves the most glaring issues, and with small styling updates we believe we can make significant progress in this area before the event. For PuzzleHunt in particular, we anticipate that users will be willing to put up with sub-optimal UI as long as it is functional and the puzzles are good.
+
 ### Impersonation
 While the website does allow a user to switch between Admin, Author, and User roles, impersonating a different user is not currently possible through the platform.
 
