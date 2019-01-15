@@ -4,15 +4,15 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 22\* / 37**
+**Progress: 26\* / 37**
 
-_\* Pending hiding admin pages from players_
+_\* Pending hiding admin pages from players (in progress)_
 
 ### Tech
 
 _Privacy_
 - [x] [Lambert, [PR77](https://github.com/PuzzleServer/mainpuzzleserver/pull/77)] Show cookies policy on site
-- [ ] Ability to remove / export user data
+- [ ] [Manual for now] Ability to remove / export user data
 
 _Deployment_
 - [ ] [Megan, planned [#15](../issues/15)] Can deploy / update site to production
@@ -47,29 +47,29 @@ _Puzzles_
 ### Player
 
 _General_
-- [ ] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
+- [ ] [Jenna, in progress] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
 
 _Account_
 - [x] [Megan, in progress] Log in to an existing account
 - [x] [Megan] Sign out of existing account
-- [x] [Megan, in progress] Create a new account (with e-mail verification)
-- [ ] Verification of alias (is this the email verification mentioned above? we don't otherwise have email verification)
+- [x] [Megan, in progress] Create a new account
+- [ ] Verification of employee alias
 - [ ] Delete account (and forget user in database)
 
 _Teams / Players_
-- [ ] [Jenna, planned] Create a new team (should add player to the team)
-- [ ] [Morgan, planned] Team members can invite new players to a team
-- [ ] [Morgan, planned] Players can join teams
-- [ ] [Jenna, in progress] Remove players from team (note: should not remove player's account, just their team membership)
-- [ ] [Blocked on users] Leave team (note: should not remove player's account, just their team membership)
+- [ ] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Create a new team (should add player to the team)
+- [ ] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Team members can invite new players to a team
+- [ ] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Players can join teams
+- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)]] Remove players from team (note: should not remove player's account, just their team membership)
+- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)]] Leave team (note: should not remove player's account, just their team membership)
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] View _all_ players within the player's team
-- [ ] [Jenna, in progress] View team details
+- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)]] View team details
 
 _Puzzles_
 - [x] [Kenny, [PR66](https://github.com/PuzzleServer/mainpuzzleserver/pull/66)] View all unlocked puzzles + team solve state
 - [x] [Jessica [PR60](https://github.com/PuzzleServer/mainpuzzleserver/pull/60)] Submit puzzle answer
 - [x] [Jessica [PR60](https://github.com/PuzzleServer/mainpuzzleserver/pull/60)] View past puzzle submissions and responses
-- [ ] [Lambert, in progress [PR101](https://github.com/PuzzleServer/mainpuzzleserver/pull/101)] View lockout notice on puzzle page
+- [x] [Lambert, [PR101](https://github.com/PuzzleServer/mainpuzzleserver/pull/101)] View lockout notice on puzzle page
 
 # P1
 
@@ -77,7 +77,7 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 **Target date: Possibly March 2019**
 
-**Progress: 1 / 32**
+**Progress: 6 / 32**
 
 ### Tech
 
@@ -99,19 +99,19 @@ _Teams_
 - [ ] Have special test teams that are hidden & don't count against team count
 - [ ] Edit the sort order for team standings
 - [ ] Contact all / specific teams via notification
-- [ ] View player to team map
+- [x] [Jenna, [PR98](https://github.com/PuzzleServer/mainpuzzleserver/pull/98)] View player to team map
 - [ ] View / edit team non-puzzle states (ex. pizza, live events, etc)
 - [ ] View all team schedules
 
 _Puzzles_
 - [ ] [Morgan, in progress] Add / edit / remove puzzle errata and hints
 - [ ] Edit puzzle type (t-shirt, live event / scheduled, pre-event)
-- [ ] Define puzzle waves
-- [ ] Automatic puzzle wave release
-- [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)]Puzzle state map filtered to team / author puzzles
+- [ ] [Morgan, in progress] Define puzzle waves
+- [ ] [Morgan, in progress] Automatic puzzle wave release
+- [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] Puzzle state map filtered to team / author puzzles
 - [ ] Puzzle state map includes team filter
-- [ ] [[#17](../issues/17)] Define puzzle wave unlock conditions (besides event start)
-- [ ] [Jeremy, in progress [#9](../issues/9) [#12](../issues/12)] View puzzle feedback
+- [ ] [Morgan, in progress, [#17](../issues/17)] Define puzzle wave unlock conditions (besides event start)
+- [x] [Jeremy, [PR74](https://github.com/PuzzleServer/mainpuzzleserver/pull/74)] View puzzle feedback
 
 ### Player
 
@@ -124,13 +124,13 @@ _Teams / Players_
 - [ ] Advanced team management (add / edit team captains or other general measures to avoid team drama)
 - [ ] Team sign-up via direct link (code in address bar, no need for copy / paste)
 - [ ] View list of all teams (possibly only if signed in)
-- [ ] View team standings
+- [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View team standings
 - [ ] View my team's schedule
 - [ ] Show list of all players (may not be allowed / may need players to mark profile as public)
 
 _Puzzles_
-- [ ] [Jeremy, in progress] Give puzzle feedback (especially for betas)
-- [ ] View fastest puzzle solves
+- [x] [Jeremy, [PR74](https://github.com/PuzzleServer/mainpuzzleserver/pull/74)] Give puzzle feedback (especially for betas)
+- [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View fastest puzzle solves
 - [ ] View puzzle solve counts (to find commonly solved puzzles)
 - [ ] Show puzzle notes (errata, hints - both for individual puzzles and for puzzle list view)
 
