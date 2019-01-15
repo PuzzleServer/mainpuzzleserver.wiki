@@ -6,7 +6,7 @@ _The site won't work if we don't have these_
 
 **Progress: 26\* / 37**
 
-_\* Pending hiding admin pages from players (in progress)_
+_\* Pending auth updates / checks for all pages (in progress)_
 
 ### Tech
 
