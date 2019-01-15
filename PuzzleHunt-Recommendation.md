@@ -20,6 +20,11 @@ There site controls are usable but not optimal and are not polished. Recent navi
 
 The consistent navigation style solves the most glaring issues, and with small styling updates we believe we can make significant progress in this area before the event. For PuzzleHunt in particular, we anticipate that users will be willing to put up with sub-optimal UI as long as it is functional and the puzzles are good.
 
+### Accessibility
+No accessibility testing has been done on the new site yet. While we are generally using standard web controls that should cooperate with screen readers and other assistive technologies, it is likely that we still have significant work to do to make the site accessible.
+
+We will be working on this along with other usability updates. The increased availability of automated tools for testing will make it easier to find common issues and address them.
+
 ### Impersonation
 While the website does allow a user to switch between Admin, Author, and User roles, impersonating a different user is not currently possible through the platform.
 
