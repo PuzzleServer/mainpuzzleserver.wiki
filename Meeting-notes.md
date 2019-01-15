@@ -16,7 +16,7 @@ Kenny ([PR148](https://github.com/PuzzleServer/mainpuzzleserver/pull/148), [PR15
     * Supports copying over from Excel!
     * Can include empty lines & they're handled nicely (don't have to finish out each row)
 
-Jenna (coming soon)
+Jenna ([PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155))
 * Role-aware team pages
 * List of all teams for admins / authors, just team details for players
 * Clicking on "Team" as a player will take them specifically to their team
@@ -44,7 +44,7 @@ We have a few key dates coming up:
 * Mid-feb: PuzzleDay Alpha
 * March: PuzzleHunt Beta
 
-We are planning on having a recommendation for PuzzleHunt to help them with their decision. There was a larger discussion of gaps and pros/cons that will be included in that doc. It will be linked **HERE  [TODO]** once it's completed.
+We are planning on having a recommendation for PuzzleHunt to help them with their decision. There was a larger discussion of gaps and pros/cons that will be included in that doc. It can be found [here](https://github.com/PuzzleServer/mainpuzzleserver/wiki/PuzzleHunt-Recommendation).
 
 At a high level, the main missing components and our plans to address them are:
 * **Deployment** - Megan believes we are very close and is going to attempt deployment over the weekend to her own subscription. We'll have the conversations with UR about funding ideally next month to find a more permanent home
