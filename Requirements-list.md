@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 26\* / 37**
+**Progress: 29\* / 37**
 
 _\* Pending auth updates / checks for all pages (in progress)_
 
@@ -47,7 +47,7 @@ _Puzzles_
 ### Player
 
 _General_
-- [ ] [Jenna, in progress] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
+- [ ] [Jenna, in progress [PR163](https://github.com/PuzzleServer/mainpuzzleserver/pull/163)]] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
 
 _Account_
 - [x] [Megan, in progress] Log in to an existing account
@@ -57,9 +57,9 @@ _Account_
 - [ ] Delete account (and forget user in database)
 
 _Teams / Players_
-- [ ] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Create a new team (should add player to the team)
-- [ ] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Team members can invite new players to a team
-- [ ] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Players can join teams
+- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Create a new team (should add player to the team)
+- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Team members can invite new players to a team
+- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Players can join teams
 - [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)]] Remove players from team (note: should not remove player's account, just their team membership)
 - [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)]] Leave team (note: should not remove player's account, just their team membership)
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] View _all_ players within the player's team
