@@ -47,7 +47,7 @@ _Puzzles_
 ### Player
 
 _General_
-- [x] [Jenna, [PR163](https://github.com/PuzzleServer/mainpuzzleserver/pull/163)]] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
+- [x] [Jenna, [PR163](https://github.com/PuzzleServer/mainpuzzleserver/pull/163)] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
 
 _Account_
 - [x] [Megan, in progress] Log in to an existing account
