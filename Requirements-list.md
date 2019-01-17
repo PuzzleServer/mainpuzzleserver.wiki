@@ -4,7 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 29\* / 37**
+**Progress: 30\* / 37**
 
 _\* Pending auth updates / checks for all pages (in progress)_
 
@@ -12,16 +12,16 @@ _\* Pending auth updates / checks for all pages (in progress)_
 
 _Privacy_
 - [x] [Lambert, [PR77](https://github.com/PuzzleServer/mainpuzzleserver/pull/77)] Show cookies policy on site
-- [ ] [Manual for now] Ability to remove / export user data
+- [ ] [Manual for now, [#88](https://github.com/PuzzleServer/mainpuzzleserver/issues/88)] Ability to remove / export user data
 
 _Deployment_
-- [ ] [Megan, planned [#15](../issues/15)] Can deploy / update site to production
-- [ ] [Megan, planned] Credentials are managed in a safe way
+- [ ] [Megan, planned [#120](https://github.com/PuzzleServer/mainpuzzleserver/issues/120), [#121](https://github.com/PuzzleServer/mainpuzzleserver/issues/121)] Can deploy / update site to production
+- [ ] [Megan, planned [#121](https://github.com/PuzzleServer/mainpuzzleserver/issues/120)] Credentials are managed in a safe way
 
 ### Admin & Author
 
 _General_
-- [ ] [Partially complete - can act as any role] Impersonate player / author [Discussion topic]
+- [ ] [Partially complete - can act as any role. Remaining [#24](https://github.com/PuzzleServer/mainpuzzleserver/issues/24)] Impersonate player / author [Discussion topic]
 
 _Event_
 - [x] [Kenny, [PR44](https://github.com/PuzzleServer/mainpuzzleserver/pull/44)] Create / edit / delete event
@@ -47,14 +47,14 @@ _Puzzles_
 ### Player
 
 _General_
-- [ ] [Jenna, in progress [PR163](https://github.com/PuzzleServer/mainpuzzleserver/pull/163)]] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
+- [x] [Jenna, [PR163](https://github.com/PuzzleServer/mainpuzzleserver/pull/163)]] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
 
 _Account_
 - [x] [Megan, in progress] Log in to an existing account
 - [x] [Megan] Sign out of existing account
 - [x] [Megan, in progress] Create a new account
-- [ ] Verification of employee alias
-- [ ] Delete account (and forget user in database)
+- [ ] [[#22](https://github.com/PuzzleServer/mainpuzzleserver/issues/22)] Verification of employee alias
+- [ ] [[#88](https://github.com/PuzzleServer/mainpuzzleserver/issues/88)] Delete account (and forget user in database)
 
 _Teams / Players_
 - [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Create a new team (should add player to the team)
