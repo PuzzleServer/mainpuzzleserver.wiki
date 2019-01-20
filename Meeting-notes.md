@@ -21,7 +21,7 @@ Morgan ([PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158))
 
 ### State of the union
 
-**Accessibility**: We added a P1 for accessibility :) Thanks to Jeremy for reminding everyone about this! 🗡 
+**Accessibility**: We added a P1 for accessibility :) Thanks to Jeremy for reminding everyone about this! :D
 
 **GitHub issues**: Issues were cleaned-up & added. The "Recommended" tag now highlights issues that have descriptions, should be easy to pick up with little to no context, and would be good to get done soon. Feel free to pick one that's not already assigned!
 
