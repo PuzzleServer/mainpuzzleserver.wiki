@@ -1,3 +1,74 @@
+# 1/16/2018
+
+### Demos
+
+Kenny ([PR160](https://github.com/PuzzleServer/mainpuzzleserver/pull/160))
+* Timed unlocks!
+* You can set a duration after which a puzzle will automatically solve
+* You can use this + pre-requisites to automatically unlock puzzle waves
+
+Jenna ([PR161](https://github.com/PuzzleServer/mainpuzzleserver/pull/161), [PR163](https://github.com/PuzzleServer/mainpuzzleserver/pull/163))
+* Navigation improvements!
+* Can now role-switch from any page and it will try to put you on the corresponding page for the target role using ViewData (puzzle index page is a good example - look at the top of the cshtml file)
+* General linking clean up - hopefully navigation no longer breaks
+* Unregistered users now get a different nav bar with a register button
+* Which leads us to...
+
+Morgan ([PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158))
+* You can now register for teams!!!
+* Players not on teams can see teams and request to join them or create a new team
+* Players already on teams can accept requests to add players to a team
+
+### State of the union
+
+**Accessibility**: We added a P1 for accessibility :) Thanks to Jeremy for reminding everyone about this! 🗡 
+
+**GitHub issues**: Issues were cleaned-up & added. The "Recommended" tag now highlights issues that have descriptions, should be easy to pick up with little to no context, and would be good to get done soon. Feel free to pick one that's not already assigned!
+
+**PuzzleHunt meeting**: It went well! :D Kenny and Morgan did an awesome job demoing the website, and they passed along complements and excitement from the PuzzleHunt team :)
+
+They did of course also had requests :P Small fixes / enhancements:
+* [small] Stronger warning for solve all / unlock all - too powerful
+* [small] Better guidance around team registration
+* [small] Make it easy to mail join link to your team (with instructions)
+* [medium] ^ have the above auto-approve
+* [medium] Show answers for puzzles for players (sometimes answers are used in metas) (maybe also responses)
+* [small] Standings page doesn't filter out puzzles that are not puzzles in the count
+
+Feature requests:
+* Put links in hints
+* Timed delivery of hint tokens (already have the ones off of the puzzle) (can be faked with invisible puzzles)
+* Release hint tokens based on teams completing the events (definitely a request)
+* Notify teams if we modify the text of the hint (same as responses) (also if you add a hint)
+* [discussion] Hints have timed unlocks
+* [discussion] Unlock a puzzle based on a valid partial
+* Hints become available after partial progress (some become free so you don't waste tokens on things you already know) (puzzle needs to encourage / tell you to do this)
+* Higher value hints can make lower cost hints free (refunds? Reduced costs for higher hints? Hints might overlap)
+
+Jenna TODO: Add issues for the above with appropriate priorities
+
+### Open questions
+
+None today :)
+
+### What's happening next
+
+Jenna
+* Organizing / cleaning up issues
+* Editing permissions for event admins and authors
+
+Jeremy
+* Feedback improvements
+* Timezone things
+
+Kenny
+* Additional sort orders for standings
+* Author dashboard
+
+Roy
+* Sending e-mails
+
+
 # 1/10/2018
 
 ### Demos
