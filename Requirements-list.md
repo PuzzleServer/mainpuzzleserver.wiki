@@ -50,20 +50,20 @@ _General_
 - [x] [Jenna, [PR163](https://github.com/PuzzleServer/mainpuzzleserver/pull/163)] View event info with or without an account (logistics, what to expect / what type of puzzles will be in the event, how scoring works, how winning works / what you win, rules & FAQ)
 
 _Account_
-- [x] [Megan, in progress] Log in to an existing account
-- [x] [Megan] Sign out of existing account
-- [x] [Megan, in progress] Create a new account
+- [x] [Megan, [PR82](https://github.com/PuzzleServer/mainpuzzleserver/pull/82)] Log in to an existing account
+- [x] [Megan, [PR82](https://github.com/PuzzleServer/mainpuzzleserver/pull/82)] Sign out of existing account
+- [x] [Megan, [PR82](https://github.com/PuzzleServer/mainpuzzleserver/pull/82)] Create a new account
 - [ ] [[#22](https://github.com/PuzzleServer/mainpuzzleserver/issues/22)] Verification of employee alias
 - [ ] [[#88](https://github.com/PuzzleServer/mainpuzzleserver/issues/88)] Delete account (and forget user in database)
 
 _Teams / Players_
-- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Create a new team (should add player to the team)
-- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Team members can invite new players to a team
-- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)]] Players can join teams
-- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)]] Remove players from team (note: should not remove player's account, just their team membership)
-- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)]] Leave team (note: should not remove player's account, just their team membership)
+- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)] Create a new team (should add player to the team)
+- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)] Team members can invite new players to a team
+- [x] [Morgan, [PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158)] Players can join teams
+- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)] Remove players from team (note: should not remove player's account, just their team membership)
+- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)] Leave team (note: should not remove player's account, just their team membership)
 - [x] [Jenna, [PR84](https://github.com/PuzzleServer/mainpuzzleserver/pull/84)] View _all_ players within the player's team
-- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)]] View team details
+- [x] [Jenna, [PR155](https://github.com/PuzzleServer/mainpuzzleserver/pull/155)] View team details
 
 _Puzzles_
 - [x] [Kenny, [PR66](https://github.com/PuzzleServer/mainpuzzleserver/pull/66)] View all unlocked puzzles + team solve state
@@ -77,62 +77,63 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 **Target date: Possibly March 2019**
 
-**Progress: 6 / 32**
+**Progress: 7 / 34**
 
 ### Tech
 
 _General_
-- [ ] Key usability improvements
-- [ ] Custom 404 Page
+- [ ] [[#191](https://github.com/PuzzleServer/mainpuzzleserver/issues/191), [#185](https://github.com/PuzzleServer/mainpuzzleserver/issues/185)] Key usability improvements
+- [ ] [[#190](https://github.com/PuzzleServer/mainpuzzleserver/issues/190)] Accessibility (player-focused)
+- [ ] [[#175](https://github.com/PuzzleServer/mainpuzzleserver/issues/175)] Custom 404 / unauthorized page
 
 _Deployment_
-- [ ] Automated deployments
-- [ ] Staging & production (note: platform dependent)
+- [ ] [[#15](https://github.com/PuzzleServer/mainpuzzleserver/issues/15)] Automated deployments
+- [ ] [[#176](https://github.com/PuzzleServer/mainpuzzleserver/issues/176)] Staging & production (note: platform dependent)
 
 ### Admin & Author
 
 _General_
-- [ ] Add / edit / remove authors and admins (note: might be free)
-- [ ] [[#11](../issues/11)] Define non-puzzle states (ex. pizza, live events, etc)
+- [ ] [[#186](https://github.com/PuzzleServer/mainpuzzleserver/issues/186)] Add / edit / remove authors and admins
+- [ ] [[#11](https://github.com/PuzzleServer/mainpuzzleserver/issues/11)] Define non-puzzle states (ex. pizza, live events, etc)
 
 _Teams_
-- [ ] Have special test teams that are hidden & don't count against team count
-- [ ] Edit the sort order for team standings
-- [ ] Contact all / specific teams via notification
+- [ ] [[#164](https://github.com/PuzzleServer/mainpuzzleserver/issues/164)] Have special test teams that are hidden & don't count against team count
+- [ ] [Kenny, in progress [#165](https://github.com/PuzzleServer/mainpuzzleserver/issues/165)] Edit the sort order for team standings
+- [ ] [[#166](https://github.com/PuzzleServer/mainpuzzleserver/issues/166)] Contact all / specific teams via notification
 - [x] [Jenna, [PR98](https://github.com/PuzzleServer/mainpuzzleserver/pull/98)] View player to team map
-- [ ] View / edit team non-puzzle states (ex. pizza, live events, etc)
-- [ ] View all team schedules
+- [ ] [[#193](https://github.com/PuzzleServer/mainpuzzleserver/issues/193)] View / edit team non-puzzle states (ex. pizza, live events, etc)
+- [ ] [[#167](https://github.com/PuzzleServer/mainpuzzleserver/issues/167)] View all team schedules
 
 _Puzzles_
-- [ ] [Morgan, in progress] Add / edit / remove puzzle errata and hints
-- [ ] Edit puzzle type (t-shirt, live event / scheduled, pre-event)
-- [ ] [Morgan, in progress] Define puzzle waves
-- [ ] [Morgan, in progress] Automatic puzzle wave release
+- [ ] [Morgan, in progress [[#169](https://github.com/PuzzleServer/mainpuzzleserver/issues/169)]] Add / edit / remove puzzle errata and hints
+- [ ] [[#170](https://github.com/PuzzleServer/mainpuzzleserver/issues/170)] Edit puzzle type (t-shirt, live event / scheduled, pre-event)
+- [ ] [Morgan, in progress [#87](https://github.com/PuzzleServer/mainpuzzleserver/issues/87)] Define puzzle waves
+- [ ] [Morgan, in progress [#87](https://github.com/PuzzleServer/mainpuzzleserver/issues/87)] Automatic puzzle wave release
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] Puzzle state map filtered to team / author puzzles
-- [ ] Puzzle state map includes team filter
-- [ ] [Morgan, in progress, [#17](../issues/17)] Define puzzle wave unlock conditions (besides event start)
+- [x] [Kenny, [PR148](https://github.com/PuzzleServer/mainpuzzleserver/pull/148)] Puzzle state map includes team filter
+- [ ] [Morgan, in progress, [#17](https://github.com/PuzzleServer/mainpuzzleserver/issues/17)] Define puzzle wave unlock conditions (besides event start)
 - [x] [Jeremy, [PR74](https://github.com/PuzzleServer/mainpuzzleserver/pull/74)] View puzzle feedback
 
 ### Player
 
 _General_
-- [ ] [Jessica, in Progress] Ask questions by e-mailing organizers
-- [ ] View notifications
-- [ ] Request help (general or puzzle-specific)
+- [ ] [Jessica, in progress [#172](https://github.com/PuzzleServer/mainpuzzleserver/issues/172)] Ask questions by e-mailing organizers
+- [ ] [[#166](https://github.com/PuzzleServer/mainpuzzleserver/issues/166)] View notifications
+- [ ] [[#172](https://github.com/PuzzleServer/mainpuzzleserver/issues/172)] Request help (general or puzzle-specific)
 
 _Teams / Players_
-- [ ] Advanced team management (add / edit team captains or other general measures to avoid team drama)
-- [ ] Team sign-up via direct link (code in address bar, no need for copy / paste)
-- [ ] View list of all teams (possibly only if signed in)
+- [ ] [[#173](https://github.com/PuzzleServer/mainpuzzleserver/issues/173)] Advanced team management (add / edit team captains or other general measures to avoid team drama)
+- [ ] [[#193](https://github.com/PuzzleServer/mainpuzzleserver/issues/193)] Send direct sign-up link to team
+- [ ] [Discussion] View list of all teams (possibly only if signed in)
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View team standings
-- [ ] View my team's schedule
-- [ ] Show list of all players (may not be allowed / may need players to mark profile as public)
+- [ ] [[#167](https://github.com/PuzzleServer/mainpuzzleserver/issues/167)] View my team's schedule
+- [ ] [Discussion] Show list of all players (may not be allowed / may need players to mark profile as public)
 
 _Puzzles_
 - [x] [Jeremy, [PR74](https://github.com/PuzzleServer/mainpuzzleserver/pull/74)] Give puzzle feedback (especially for betas)
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View fastest puzzle solves
-- [ ] View puzzle solve counts (to find commonly solved puzzles)
-- [ ] Show puzzle notes (errata, hints - both for individual puzzles and for puzzle list view)
+- [ ] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle solve counts (to find commonly solved puzzles)
+- [ ] [[#169](https://github.com/PuzzleServer/mainpuzzleserver/issues/169)] Show puzzle notes (errata, hints - both for individual puzzles and for puzzle list view)
 
 # P2
 
