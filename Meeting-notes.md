@@ -28,24 +28,22 @@ Morgan ([PR158](https://github.com/PuzzleServer/mainpuzzleserver/pull/158))
 **PuzzleHunt meeting**: It went well! :D Kenny and Morgan did an awesome job demoing the website, and they passed along complements and excitement from the PuzzleHunt team :)
 
 They did of course also had requests :P Small fixes / enhancements:
-* [small] Stronger warning for solve all / unlock all - too powerful
-* [small] Better guidance around team registration
-* [small] Make it easy to mail join link to your team (with instructions)
-* [medium] ^ have the above auto-approve
-* [medium] Show answers for puzzles for players (sometimes answers are used in metas) (maybe also responses)
-* [small] Standings page doesn't filter out puzzles that are not puzzles in the count
+* [[#194](https://github.com/PuzzleServer/mainpuzzleserver/issues/194)] [small] Stronger warning for solve all / unlock all - too powerful
+* [[#195](https://github.com/PuzzleServer/mainpuzzleserver/issues/195)] [small] Better guidance around team registration
+* [[#196](https://github.com/PuzzleServer/mainpuzzleserver/issues/196)] [small] Make it easy to mail join link to your team (with instructions)
+* [[#197](https://github.com/PuzzleServer/mainpuzzleserver/issues/197)] [medium] ^ have the above auto-approve
+* [[#198](https://github.com/PuzzleServer/mainpuzzleserver/issues/198)] [medium] Show answers for puzzles for players (sometimes answers are used in metas) (maybe also responses)
+* [[#199](https://github.com/PuzzleServer/mainpuzzleserver/issues/199)] [small] Standings page doesn't filter out puzzles that are not puzzles in the count
 
 Feature requests:
-* Put links in hints
-* Timed delivery of hint tokens (already have the ones off of the puzzle) (can be faked with invisible puzzles)
-* Release hint tokens based on teams completing the events (definitely a request)
-* Notify teams if we modify the text of the hint (same as responses) (also if you add a hint)
+* [[#200](https://github.com/PuzzleServer/mainpuzzleserver/issues/200)] Put links in hints
+* [[#200](https://github.com/PuzzleServer/mainpuzzleserver/issues/200)] Timed delivery of hint tokens (already have the ones off of the puzzle) (can be faked with invisible puzzles)
+* [[#201](https://github.com/PuzzleServer/mainpuzzleserver/issues/201)] Release hint tokens based on teams completing the events (definitely a request)
+* [[#202](https://github.com/PuzzleServer/mainpuzzleserver/issues/202)] Notify teams if we modify the text of the hint (same as responses) (also if you add a hint)
 * [discussion] Hints have timed unlocks
 * [discussion] Unlock a puzzle based on a valid partial
-* Hints become available after partial progress (some become free so you don't waste tokens on things you already know) (puzzle needs to encourage / tell you to do this)
-* Higher value hints can make lower cost hints free (refunds? Reduced costs for higher hints? Hints might overlap)
-
-Jenna TODO: Add issues for the above with appropriate priorities
+* [[#203](https://github.com/PuzzleServer/mainpuzzleserver/issues/203)] Hints become available after partial progress (some become free so you don't waste tokens on things you already know) (puzzle needs to encourage / tell you to do this)
+* [[#204](https://github.com/PuzzleServer/mainpuzzleserver/issues/204)] Higher value hints can make lower cost hints free (refunds? Reduced costs for higher hints? Hints might overlap)
 
 ### Open questions
 
