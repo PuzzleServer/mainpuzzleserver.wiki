@@ -24,7 +24,7 @@ Kenny ([PR165](https://github.com/PuzzleServer/mainpuzzleserver/pull/165))
 * Can sort by submission text, time
 * Can also switch to see all submissions by a team!! :D - is team-specific page so that you can see team details
 
-Jessica (in progress)
+Jessica ([PR219](https://github.com/PuzzleServer/mainpuzzleserver/pull/219))
 * Overall menu includes resources for encodings & things!! :D
 * Also shows up for players!! :D
 
