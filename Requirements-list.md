@@ -77,7 +77,7 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 **Target date: Possibly March 2019**
 
-**Progress: 7 / 34**
+**Progress: 8 / 34**
 
 ### Tech
 
@@ -98,7 +98,7 @@ _General_
 
 _Teams_
 - [ ] [[#164](https://github.com/PuzzleServer/mainpuzzleserver/issues/164)] Have special test teams that are hidden & don't count against team count
-- [ ] [Kenny, in progress [#165](https://github.com/PuzzleServer/mainpuzzleserver/issues/165)] Edit the sort order for team standings
+- [x] [Kenny, [#165](https://github.com/PuzzleServer/mainpuzzleserver/issues/165)] Edit the sort order for team standings
 - [ ] [[#166](https://github.com/PuzzleServer/mainpuzzleserver/issues/166)] Contact all / specific teams via notification
 - [x] [Jenna, [PR98](https://github.com/PuzzleServer/mainpuzzleserver/pull/98)] View player to team map
 - [ ] [[#193](https://github.com/PuzzleServer/mainpuzzleserver/issues/193)] View / edit team non-puzzle states (ex. pizza, live events, etc)
