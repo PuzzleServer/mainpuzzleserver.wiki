@@ -1,3 +1,93 @@
+# 1/23/2018
+
+### Demos
+
+Jenna ([PR212](https://github.com/PuzzleServer/mainpuzzleserver/pull/212))
+* Add admin / author user view!
+* Can now add / remove admins and authors from the event
+* Slight problem - database only allows one of each, so it replaces right now (Morgan will help look into that)
+
+Jeremy ([PR183](https://github.com/PuzzleServer/mainpuzzleserver/pull/183))
+* Loads previous feedback per user!
+* User can update their feedback
+* Shows average & individual ratings
+* Change to index from 1 because non-developers :) (also matches NPS standards)
+* Note that feedback is not anonymous, but only authors and admins can see it
+* Discussion - decided not to offer anonymous option since it's used for betas & we might need follow-up (included as possible P2 issue)
+
+Kenny ([PR165](https://github.com/PuzzleServer/mainpuzzleserver/pull/165))
+* Non-puzzles don't count in the event! :D (demo showed the score ignoring GetHopping)
+* Standings - small fix so that rank matches up with score (update - already fixed [PR213](https://github.com/PuzzleServer/mainpuzzleserver/pull/213))
+* From puzzle submissions view, clear puzzle filter to see all submissions for all puzzles!!
+* Clicking the puzzle name re-adds the filter!
+* Respects puzzle authors! :D (admins can see everything)
+* Can sort by submission text, time
+* Can also switch to see all submissions by a team!! :D - is team-specific page so that you can see team details
+
+Jessica (in progress)
+* Overall menu includes resources for encodings & things!! :D
+* Also shows up for players!! :D
+
+Lambert ([PR214](https://github.com/PuzzleServer/mainpuzzleserver/pull/214))
+* Can now release teams from e-mail only mode!!!
+* Puzzle state map shows an 'E' if a team is in e-mail only mode
+* Team status page has a column for e-mail only mode with lock and release actions!
+* Also from the puzzle view
+* Includes a confirmation dialogue!!
+
+### State of the union
+
+Things are going well :) Let's keep doing them :)
+
+### Open questions
+
+**Deployment**
+
+We discussed deployment. We had two main options that each had pros and cons:
+* Deploy on a subscription owned by UR
+    * Advantages: They pay for it & we'd get a Microsoft URL
+    * Disadvantages: They could delete it without warning & we'll definitely have to worry about GDPR / open endpoints
+* Deploy on a subscription owned by us
+    * Advantages: We control access & it won't get deleted
+    * Disadvantages: Less official and reimbursement is not guaranteed
+
+The result of the discussion was in favor of having our own subscription due to the agreement that having full control over the subscription and deployment was the most important attribute, with the understanding that PuzzleHunt could potentially cover the costs of the deployment if necessary. It was then decided that the subscription would need to be shared so that multiple people could have access, protecting the site and deployments in case someone is not available to administer the site when needed. We also decided not to user personal Azure credits on MSDN accounts for the same reason. There are still some open questions:
+* Will UR agree to reimburse us? (Jenna & Josh working on that request)
+* Should we use a personal card or corporate Amex? (might depend on reimbursement)
+* Will we still be able to get a Microsoft domain / cert (which might require GDPR & other compliance)? Should we use puzzleday.org (which we might own)?
+* Who / what will own the subscription? (we might be able to use our GitHub organization)
+
+The next piece is to see when we can get a test deployment up so we can hopefully try out the site for PuzzleDay alpha. Hopefully we can do that as soon as things work :)
+
+
+### What's happening next
+
+Jenna
+* Authorization pass
+
+Lambert
+* Ability to unlock teams if they're in e-mail only mode (demoed during meeting!)
+* Maybe some CSS magic?
+
+Jessica
+* Resources finishing
+* Errata
+
+Jeremy
+* Timezone conversions
+
+Morgan
+* Bug on puzzles you don't have unlocked
+* DB issues with deletion / table keys
+
+Megan
+* Fixing auth bugs
+* Working on deployment
+
+Kenny
+* Event specific resources / home page
+
+
 # 1/16/2018
 
 ### Demos
