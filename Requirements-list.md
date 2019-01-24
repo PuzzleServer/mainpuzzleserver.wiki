@@ -77,7 +77,7 @@ _We're going to get a lot of 'feedback' (complaints) if we don't have these, but
 
 **Target date: Possibly March 2019**
 
-**Progress: 8 / 34**
+**Progress: 9 / 34**
 
 ### Tech
 
@@ -93,7 +93,7 @@ _Deployment_
 ### Admin & Author
 
 _General_
-- [ ] [[#186](https://github.com/PuzzleServer/mainpuzzleserver/issues/186)] Add / edit / remove authors and admins
+- [ ] [Jenna, in progress [#186](https://github.com/PuzzleServer/mainpuzzleserver/issues/186)] Add / edit / remove authors and admins
 - [ ] [[#11](https://github.com/PuzzleServer/mainpuzzleserver/issues/11)] Define non-puzzle states (ex. pizza, live events, etc)
 
 _Teams_
@@ -132,7 +132,7 @@ _Teams / Players_
 _Puzzles_
 - [x] [Jeremy, [PR74](https://github.com/PuzzleServer/mainpuzzleserver/pull/74)] Give puzzle feedback (especially for betas)
 - [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View fastest puzzle solves
-- [ ] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle solve counts (to find commonly solved puzzles)
+- [x] [Kenny, [PR76](https://github.com/PuzzleServer/mainpuzzleserver/pull/76)] View puzzle solve counts (to find commonly solved puzzles)
 - [ ] [[#169](https://github.com/PuzzleServer/mainpuzzleserver/issues/169)] Show puzzle notes (errata, hints - both for individual puzzles and for puzzle list view)
 
 # P2
