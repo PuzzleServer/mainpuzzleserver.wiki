@@ -1,0 +1,26 @@
+### [Home](https://github.com/PuzzleServer/mainpuzzleserver/wiki)
+
+### Project
+* [Requirements list](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Requirements-list)
+* [Meeting notes](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Meeting-notes)
+
+### Developer set-up
+* [Local Development Environment Setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Local-Development-Environment-Setup)
+* [External Authentication Setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/External-Authentication-Setup)
+
+### Dev tips
+* [Best practices](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Best-Practices)
+* [Common Errors](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Common-Errors)
+* [Making a page Event aware](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Making-a-page-Event-aware)
+* [Making your page aware of the current user](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Making-your-page-aware-of-the-current-user)
+* [PageFilter and on page authorization check example](https://github.com/PuzzleServer/mainpuzzleserver/wiki/PageFilter-and-on-page-authorization-check-example)
+* [Updating the DataModel and or Database Schema](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Updating-the-DataModel-and-or-Database-Schema)
+
+### Resources
+* [ASP.Net Core with Razor Pages Tech References](https://github.com/PuzzleServer/mainpuzzleserver/wiki/ASP.Net-Core-with-Razor-Pages-Tech-References)
+* [Authentication resources](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authentication-Resources)
+
+### Other pages
+* [The team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/The-team)
+* [Wireframes]()
+* [PuzzleHunt Recommendation](https://github.com/PuzzleServer/mainpuzzleserver/wiki/PuzzleHunt-Recommendation)
