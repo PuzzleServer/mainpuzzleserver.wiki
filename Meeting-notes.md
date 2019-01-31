@@ -1,3 +1,49 @@
+# 1/30/2019
+
+### Demos
+
+Kenny ([PR223](https://github.com/PuzzleServer/mainpuzzleserver/pull/223))
+* Can now refer to resource files for specific events!
+* Event Home / FAQ / Rules all look at a property on the Event to determine which folder to use for the pages per event
+* PuzzleHunt 20 already has content :D
+* Kenny also showed a picture of what was left of building 24 which was pretty cool
+
+### State of the union
+
+Kenny demoed the site to PuzzleDay :)
+
+The old site is dying. RIP :(
+
+### Open questions
+
+None today :)
+
+### What's happening next
+
+Jenna
+* [[#14](https://github.com/PuzzleServer/mainpuzzleserver/issues/14)]  Authorization pass
+* [[#99](https://github.com/PuzzleServer/mainpuzzleserver/issues/99)] Cleaning up grids & removing ids
+
+Megan
+* [[#120](https://github.com/PuzzleServer/mainpuzzleserver/issues/120)]  Deployment
+* [[#24](https://github.com/PuzzleServer/mainpuzzleserver/issues/24)] Impersonation
+
+Morgan
+* [[#177](https://github.com/PuzzleServer/mainpuzzleserver/issues/177), [#104](https://github.com/PuzzleServer/mainpuzzleserver/issues/104), [#59](https://github.com/PuzzleServer/mainpuzzleserver/issues/59)] Database things (allowing deletes, allowing multiple admins)
+
+Kenny
+* [[#145](https://github.com/PuzzleServer/mainpuzzleserver/issues/145)] Auth for event imports
+* [[#128](https://github.com/PuzzleServer/mainpuzzleserver/issues/128)] Hints in scoring
+* [[#178](https://github.com/PuzzleServer/mainpuzzleserver/issues/178)] Showing current team application to user on registration page
+* [[#192](https://github.com/PuzzleServer/mainpuzzleserver/issues/192)] Sending signup link to teammates
+
+Jessica
+* [[#169](https://github.com/PuzzleServer/mainpuzzleserver/issues/169)] Errata
+
+Lambert
+* Fixing visuals (get well soon!)
+
+
 # 1/23/2019
 
 ### Demos
