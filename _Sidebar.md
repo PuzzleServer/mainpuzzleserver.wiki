@@ -15,6 +15,7 @@
 * [Making your page aware of the current user](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Making-your-page-aware-of-the-current-user)
 * [PageFilter and on page authorization check example](https://github.com/PuzzleServer/mainpuzzleserver/wiki/PageFilter-and-on-page-authorization-check-example)
 * [Updating the DataModel and or Database Schema](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Updating-the-DataModel-and-or-Database-Schema)
+* [Debugging the database locally](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Debugging-the-database)
 
 ### Resources
 * [ASP.Net Core with Razor Pages Tech References](https://github.com/PuzzleServer/mainpuzzleserver/wiki/ASP.Net-Core-with-Razor-Pages-Tech-References)
