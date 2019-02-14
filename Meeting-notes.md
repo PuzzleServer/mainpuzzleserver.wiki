@@ -1,3 +1,74 @@
+# 2/19/2019
+
+### Demos
+
+Kenny ([PR229](https://github.com/PuzzleServer/mainpuzzleserver/pull/229), [PR231](https://github.com/PuzzleServer/mainpuzzleserver/pull/231), [PR232](https://github.com/PuzzleServer/mainpuzzleserver/pull/232), [PR233](https://github.com/PuzzleServer/mainpuzzleserver/pull/233), [PR234](https://github.com/PuzzleServer/mainpuzzleserver/pull/234), [PR235](https://github.com/PuzzleServer/mainpuzzleserver/pull/235), [PR236](https://github.com/PuzzleServer/mainpuzzleserver/pull/236), [PR237](https://github.com/PuzzleServer/mainpuzzleserver/pull/237))
+* ALL THE THINGS
+* Demo event update - lone wolf team!
+    * You can now add yourself to a special lone wolf team during demo event creation so that you don't have to register for a team before you can check on player views :)
+* Edit user properties
+    * Users or global admins can now edit their settings such as t-shirt size!
+    * Accessible via the names on the team members page or via the names on the users page
+    * For any properties that teammates should be able to see we'll put them in the team members grid
+* Role updates
+    * Clicking 'remove author' now pops up a confirmation so you don't delete yourself by accident!
+    * If you aren't an author for the event, you will no longer have the 'Author' option in the role switcher!
+        * Note: You will always have the 'Play' role in the role switcher if you're an author or admin because you can always register for the event
+* Hint updates!
+    * Hints with a 0 cost are now displayed as FREE
+    * Hints now show up in the standings page as a sortable column
+* Team registration limits!
+    * Counts for registered teams & limits and registered players & limits are now shown at the top of the teams page!
+    * There are now checks when adding players to make sure that:
+        * No more than 12 of them are on a team
+        * No more than the max non-Microsoft players are on a team (based on how many players used the 'alias' field)
+
+Jenna (via screenshots b/c teams) ([PR241](https://github.com/PuzzleServer/mainpuzzleserver/pull/241))
+* New grid layout
+    * Includes a shortcut menu that collapses all of the links into one place
+    * Replaces html checkboxes with larger checkmarks for readability
+
+### State of the union
+
+We met on Teams because of the snow - stay warm everyone!
+
+### Open questions
+
+**Fast forwards and whistlestops**
+* Fast fowards - skips that give you progress but prevent you from winning the event. Discussion revolved around whether or not to have them as a separate object or a boolean on a puzzle. The decision was to have them as a boolean on puzzles because many puzzle-like capabilities were needed, such as the ability to unlock other things and submit responses (to unlock the fast forward). The alternate name 'Cheat codes' was proposed and approved as fast forwards was theme-specific.
+* Whistlestops - puzzles that when unlocked prevent any other puzzles from being solved until the whistlestop puzzles are completed or a time limit has elapsed. This will also be implemented as a puzzle boolean. When a whistlestop is active, the play page will convert into a whistlestop specific page (or will redirect to one) and no answer submissions will be accepted. For PuzzleHunt, Morgan may want a fancier page than the default to allow for certain interactions.
+* Kenny will work on both of these :)
+
+**Deployments**
+* Megan is working on our deployments and feels that we're getting close. She is planning on setting up a PuzzleTech Azure subscription using her card for the official deployments. Other PuzzleTech admins will be added as owners on the subscription.
+* Deployments to staging will happen automatically on checkin. Deployments to production will happen with a manual button click and come from a special prod branch. This will help avoid issues and enable hotfixes.
+* We can use the free tier application for staging since it will only be for the PuzzleTech team to verify changes before they hit production.
+* Jenna will learn how to deploy the application as well to provide redundancy.
+* We're aiming for the 25th to have the deployment ready for PuzzleDay alpha to start using the site.
+
+**Next week: How will we do event-specific tech?**
+* Jay has some requirements for his module
+* Morgan possibly has some for the whistlestops
+* Are we going to use the separate projects?
+
+### What's happening next
+
+Megan
+* [[#120](https://github.com/PuzzleServer/mainpuzzleserver/issues/120)]  Deployment
+
+Morgan
+* [[#177](https://github.com/PuzzleServer/mainpuzzleserver/issues/177), [#104](https://github.com/PuzzleServer/mainpuzzleserver/issues/104), [#59](https://github.com/PuzzleServer/mainpuzzleserver/issues/59)] Database things (allowing deletes, allowing multiple admins)
+
+Kenny
+* Fast forwards & Whistlestops
+
+Jay
+* Custom tech for his PuzzleHunt module
+
+Jenna
+* [[#14](https://github.com/PuzzleServer/mainpuzzleserver/issues/14)]  Authorization pass
+
+
 # 1/30/2019
 
 ### Demos
