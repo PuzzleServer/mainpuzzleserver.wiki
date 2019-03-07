@@ -1,3 +1,41 @@
+# 2/27/2019
+
+### Demos
+
+Jenna ([PR256](https://github.com/PuzzleServer/mainpuzzleserver/pull/256))
+* Combined team details + members page!
+    * Admins and team members can now view their team details, current members, and member applications all on one page!
+    * Removed the members page since the functionality was now present in the team details page
+
+Lambert ([PR257](https://github.com/PuzzleServer/mainpuzzleserver/pull/257))
+* No duplicate responses! :D
+    * Added validations to ensure that puzzle authors couldn't have the same response text for the same puzzle
+
+### State of the union
+
+We had a deployment at PuzzleDay!!! :D We were able to do some testing and get feedback. You can see all of the suggestions using the "puzzleday ask" tag.
+
+### Open questions
+
+None this week :)
+
+### What's happening next
+
+Megan
+* [[#120](https://github.com/PuzzleServer/mainpuzzleserver/issues/120)]  Deployment
+
+Morgan
+* Whistlestops page for his PuzzleHunt module
+
+Jenna
+* [[#14](https://github.com/PuzzleServer/mainpuzzleserver/issues/14)]  Authorization pass
+
+Jessica
+* [[#169](https://github.com/PuzzleServer/mainpuzzleserver/issues/169)] Errata
+
+Lambert
+* [[#255](https://github.com/PuzzleServer/mainpuzzleserver/issues/255)] Duplicate puzzle submissions (done!)
+
 # 2/20/2019
 
 ### Demos
