@@ -1,3 +1,47 @@
+# 3/6/2019
+
+### Demos
+
+Megan ([PR251](https://github.com/PuzzleServer/mainpuzzleserver/pull/251))
+* WE HAVE A DEPLOYMENT
+* Also it works which is good
+
+Kenny ([PR276](https://github.com/PuzzleServer/mainpuzzleserver/pull/276))
+* Easy puzzle creation & editing clean-up!
+    * Only 4 inputs to create a puzzle, making it super fast and super easy
+    * The puzzle edit page now has clearer organization with a clearly-separated 'basic' and 'advanced' section
+
+Jenna ([PR278](https://github.com/PuzzleServer/mainpuzzleserver/pull/278))
+* Not really a demo, but updated auth and did a full test pass across ~50 pages with multiple user roles
+
+### State of the union
+
+We. Have. A. Website.   yay :D
+
+We still have a lot of risks with how little testing has been done, but we're going to work hard to support that so that PuzzleHunt authors can get their puzzles out for beta. Kenny will be sending them instructions on how to use the website.
+
+Many Azure adventures were had with the set-up but there are multiple Azure admins with access to all of the resources running the site. We'll work to add redundancy on the deployment side so we have backups for that process as well.
+
+### Open questions
+
+None this week :)
+
+### What's happening next
+
+Megan
+* More deployment and auth things (there's always more)
+
+Morgan
+* Whistlestops page for his PuzzleHunt module, including custom puzzle URLs
+
+Jenna
+* NOT AUTH BECAUSE IT'S ACTUALLY DONE THIS TIME :D
+* Updating meeting notes / tagging issues
+* Navigation improvements (Routing fixes and link checks)
+
+Kenny
+* Simplified puzzle author experience for creating and editing puzzles (done during the meeting!)
+
 # 2/27/2019
 
 ### Demos
