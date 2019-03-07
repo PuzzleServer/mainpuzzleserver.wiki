@@ -4,9 +4,7 @@ _The site won't work if we don't have these_
 
 **Target date: Early January 2019**
 
-**Progress: 30\* / 37**
-
-_\* Pending auth updates / checks for all pages (in progress)_
+**Progress: 30 / 37**
 
 ### Tech
 
