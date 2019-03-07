@@ -1,4 +1,60 @@
-# 2/19/2019
+# 2/20/2019
+
+### Demos
+
+Kenny ([PR244](https://github.com/PuzzleServer/mainpuzzleserver/pull/244))
+* Cheat code puzzle
+    * Puzzles now have an IsCheatCode property (solve value optional)
+    * Usage of cheat codes is reflected in the standings / state map (teams that used cheat codes rank below those who haven't in the standings)
+* Whistlestops!
+    * When one is active, it becomes the only puzzle on the play page
+    * You can specify how long the lockout will occur (and the puzzles did re-appear on the page after that amount of time!)
+
+Jenna ([PR241](https://github.com/PuzzleServer/mainpuzzleserver/pull/241))
+* Demoed the new grid layout for real this week :P
+
+Morgan ([PR243](https://github.com/PuzzleServer/mainpuzzleserver/pull/243))
+* Database super-clean! :O
+    * Added "required" attribute to things that were required, which will cause edit forms to reject non-valid changes
+    * Changed foreign keys so that things that are required own you (ex. Puzzles own Hints) which fixes cascading deletion
+    * EXCEPTION: In the case of dual ownership (ex. PuzzleStatePerTeam is owned by both the Team and the Puzzle) a special helper function has to be written. Talk to Morgan if you think you're going to run into that problem
+
+### State of the union
+
+We're targeting a full site deployment on the test server for Monday's PuzzleDay meeting.
+
+Helpful hint: If your deployment is slow, use Ctrl+F5 (possibly Ctrl+Fn+F5) to run the code. It skips the performance debugger which makes things ironically move much, much faster.
+
+Due to Morgan's changes, you may need to delete your database. Good thing we have demo event buttons ;)
+
+### Open questions
+
+We closed on folders being the way to add pages with event-specific functionality, but we still haven't quite solved how to hide answer-type information given that this is an open-source project. A few ideas were thrown around, including:
+* Changing to a private GitHub server (not possible given the number of contributors unfortunately)
+* Reading code pages from a storage account (risky, sets off security bad-practice alarm bells)
+* Obfuscate things in the plaintext code (still possible to break)
+
+At this point this is still an open question.
+
+### What's happening next
+
+Megan
+* [[#120](https://github.com/PuzzleServer/mainpuzzleserver/issues/120)]  Deployment
+
+Morgan
+* Whistlestops page for his PuzzleHunt module
+
+Kenny
+* [[#24](https://github.com/PuzzleServer/mainpuzzleserver/issues/24)]  Impersonation
+
+Jay
+* Custom tech for his PuzzleHunt module
+
+Jenna
+* [[#14](https://github.com/PuzzleServer/mainpuzzleserver/issues/14)]  Authorization pass
+
+
+# 2/13/2019
 
 ### Demos
 
