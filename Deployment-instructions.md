@@ -1,5 +1,7 @@
 **Note: Only admins have the right access to be able to perform this action. Please contact one of them if you need to perform a deployment.**
 
+**Note: These instructions are intended for Visual Studio 2017**
+
 **Not covered: How to deploy changes that include database updates**
 
 ## 1. Check that your current branch reflects what you intend to deploy
