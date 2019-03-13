@@ -3,6 +3,7 @@
 ### Project
 * [Requirements list](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Requirements-list)
 * [Meeting notes](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Meeting-notes)
+* [Deployment instructions](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Deployment-instructions)
 
 ### Developer set-up
 * [Local Development Environment Setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Local-Development-Environment-Setup)
