@@ -22,3 +22,5 @@ These can be found in the Azure Portal by going to the puzzlehunt App Service ->
 ![image](https://user-images.githubusercontent.com/22335375/54259223-3f9d7880-4522-11e9-86ce-607f4eddf362.png)
 
 ## 6. Once the deployment has completed, check the live site to verify that changes are in place and that there are no major breaking issues
+
+Congratulations - you've deployed a website! :D
