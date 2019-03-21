@@ -1,3 +1,70 @@
+# 3/20/2019
+
+### Demos
+
+Jenna ([PR317](https://github.com/PuzzleServer/mainpuzzleserver/pull/317), [PR323](https://github.com/PuzzleServer/mainpuzzleserver/pull/323))
+* Team registration improvements
+    * Added more help text to everything
+    * Added a property for whether or not teams want to allow anonymous applications
+    * Only teams that allow anonymous applications show up on the Register page
+
+Jessica ([PR316](https://github.com/PuzzleServer/mainpuzzleserver/pull/316))
+* Puzzle errata!
+    * Now shows up on the puzzle submission page :)
+
+### State of the union
+
+*Key milestones:*
+
+**PuzzleHunt website announcement**
+
+Sent during the meeting today! :D People can now view the homepage / rules / FAQ. We did a hotfix to update the overall homepage to just link to the PH20 event (since all of the links didn't work for anyone who wasn't a global admin which was basically everyone). We also scaled the website.
+
+**PuzzleHunt team registration open**
+
+Planned for Monday so PuzzleDay can help test. Key things missing were scaling the website and making team registration easier. Both of those were being worked on during the meeting today and will be re-validated on Monday.
+
+**PuzzleHunt beta**
+
+No blocking issues (although file improvements like opening in new tabs would be nice). Note: It would be a good idea to send out an e-mail reminding authors of file name requirements (no special characters, must be unique so they should probably pre-pend them with something unique).
+
+### Open questions
+
+**Puzzle Safari**
+
+Representatives from the Puzzle Safari team stopped by. They are hoping to user our website for team registration. It already works for their scenarios so no new requests. Their event would open registration in June so we'll check in with them again in May.
+
+**CSRF**
+
+Brought up as a possible issue ([#315](https://github.com/PuzzleServer/mainpuzzleserver/issues/315)). It turns out there's a lot of protection built-in and the only issues found in a scan would be cheating scenarios and not hack the site scenarios, so we don't expect issues for PuzzleHunt (although we'll continue to investigate).
+
+**Meta updates without a deployment**
+
+Jay brought a plan to be able to update the meta without requiring a full deployment so that it could be quickly edited if needed during the beta. It involved updates to the Sync system including a table for version tracking. He's going to work on those.
+
+### What's happening next
+
+Megan
+* Scaling
+* Non-manual deployments
+
+Morgan
+* File fixes (open in new tab, open instead of download, upload zip file)
+
+Jenna
+* Team registration improvements
+* Navigation improvements (Routing fixes and link checks)
+
+Kenny
+* Whatever needs to happen
+
+Jay
+* Meta syncing
+
+Jessica
+* Errata
+* Possibly a puzzle checklist page
+
 # 3/6/2019
 
 ### Demos
