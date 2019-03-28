@@ -1,3 +1,56 @@
+# 3/27/2019
+
+### Demos
+
+Lambert ([PR346](https://github.com/PuzzleServer/mainpuzzleserver/pull/346))
+* Show feedback submitter e-mail for authors :)
+    * Now authors / admins can see who submitted feedback so they can reach out for more information
+
+Megan
+* Performance!!! Monitoring!!!
+    * We have lots of cool numbers on how well our site is doing :)
+    * For people with access to the Azure resources, the information can be found on the Application Insights resource
+
+### State of the union
+
+We updated our milestones to reflect the upcoming events we have. The new ones are:
+* PuzzleHunt Beta (Now)
+* PuzzleHunt Event (May)
+* PuzzleDay Registration (May)
+* PuzzleDay Event (July)
+
+Everything not tracking toward one of those events is in "Nice to have". We reviewed the [PuzzleHunt Beta](https://github.com/PuzzleServer/mainpuzzleserver/milestone/8) one during the meeting today and assigned all of the open issues to people to work on (listed below).
+
+### Open questions
+
+None today :)
+
+### What's happening next
+
+Megan ([#327](https://github.com/PuzzleServer/mainpuzzleserver/pull/327), [#279](https://github.com/PuzzleServer/mainpuzzleserver/pull/279))
+* Auth bugs
+
+Morgan ([#340](https://github.com/PuzzleServer/mainpuzzleserver/pull/340))
+* Perf things
+
+Jenna ([#298](https://github.com/PuzzleServer/mainpuzzleserver/pull/298))
+* Feedback submission error page
+* Routing improvements
+
+Jessica ([#272](https://github.com/PuzzleServer/mainpuzzleserver/pull/272))
+* Show list of all puzzle answers
+
+Lambert ([#300](https://github.com/PuzzleServer/mainpuzzleserver/pull/300), [#300](https://github.com/PuzzleServer/mainpuzzleserver/pull/344))
+* Show feedback submitter
+* Adjust puzzle lockouts
+
+Kenny ([#139](https://github.com/PuzzleServer/mainpuzzleserver/pull/139), [#331](https://github.com/PuzzleServer/mainpuzzleserver/pull/331))
+* Import content files
+* Team specific page exception
+
+Jay
+* Meta things
+
 # 3/20/2019
 
 ### Demos
