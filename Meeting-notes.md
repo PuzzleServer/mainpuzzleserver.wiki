@@ -1,3 +1,38 @@
+# 4/10/2019
+
+### Demos
+
+Jenna ([PR388](https://github.com/PuzzleServer/mainpuzzleserver/pull/388))
+* Puzzle checklist page!
+    * Makes it easier for authors / admins to check that everything's good to go before an event
+    * Shows counts for things like responses, hints, and prerequisites and more!
+
+### State of the union
+
+We're still working on some auth / perf things for PuzzleHunt betas but we're doing well on features.
+
+There was a small demo around the Azure side of managing the website and how to restart the app service if needed.
+
+### Open questions
+
+We're keeping an eye on progress velocity - next week we can look at if we need to have a bonus work party meeting to get things done.
+
+### What's happening next
+
+Morgan
+* [[383](https://github.com/PuzzleServer/mainpuzzleserver/issues/383)] Perf!
+* Tech for his module
+
+Jenna
+* [[271](https://github.com/PuzzleServer/mainpuzzleserver/issues/271)] Puzzle checklist page
+* Routing cleanup
+
+Kenny
+* Mail hookups
+
+Lambert
+* PuzzleDay registration things :)
+
 # 3/27/2019
 
 ### Demos
