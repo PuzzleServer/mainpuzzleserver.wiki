@@ -1,3 +1,41 @@
+# 4/17/2019
+
+### Demos
+
+Kenny ([PR387](https://github.com/PuzzleServer/mainpuzzleserver/pull/387))
+* E-MAILS ARE WORKING!!!
+    * E-mails are sent for team registration events and when responses are updated
+    * Yay!!!
+
+### State of the union
+
+We have e-mails!!! :D :D :D
+
+Perf got better!!! :D :D :D 
+
+Things are looking pretty good, although we'll have a lot left for PuzzleDay especially. Some key ares remaining are in player properties (such as food and vehicle registrations) and team registration (such as having auto-registering sign-up links and team blurbs).
+
+### Open questions
+
+None this week :)
+
+### What's happening next
+
+Morgan
+* Perf! (specifically the heap of calls that are made on every page regardless of content)
+* Tech for his module
+
+Jenna
+* User properties
+
+Kenny
+* Mail hookups
+* Perf
+
+Jessica
+* Errata!
+* Show responses for auto-solved / author-solved puzzles in the 'all responses' page
+
 # 4/10/2019
 
 ### Demos
