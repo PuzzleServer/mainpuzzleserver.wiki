@@ -1,7 +1,6 @@
 ### [Home](https://github.com/PuzzleServer/mainpuzzleserver/wiki)
 
 ### Project
-* [Requirements list](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Requirements-list)
 * [Meeting notes](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Meeting-notes)
 * [Deployment instructions](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Deployment-instructions)
 
@@ -24,5 +23,6 @@
 
 ### Other pages
 * [The team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/The-team)
-* [Wireframes]()
+* [Original requirements list](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Requirements-list)
+* [Wireframes](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Wireframes)
 * [PuzzleHunt Recommendation](https://github.com/PuzzleServer/mainpuzzleserver/wiki/PuzzleHunt-Recommendation)
