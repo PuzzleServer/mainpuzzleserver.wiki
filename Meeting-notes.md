@@ -1,3 +1,69 @@
+# 4/24/2019
+
+### Demos
+
+Kenny ([PR403](https://github.com/PuzzleServer/mainpuzzleserver/pull/403))
+* Time show up in local time!!!
+    * Times are now human readable :D 
+    * Except for event properties, but there's a warning on those pages for that
+
+### State of the union
+
+Puzzlehunt is almost upon us and the good news is that we're in good shape. There are a number of things we're working on during today's meeting to get us the rest of the way:
+* [[#102](https://github.com/PuzzleServer/mainpuzzleserver/issues/102)] Timezone aware time displays
+* [[#377](https://github.com/PuzzleServer/mainpuzzleserver/issues/377)] Team list sorting (alphabetical)
+* [[#169](https://github.com/PuzzleServer/mainpuzzleserver/issues/169)] Errata
+* [[#409](https://github.com/PuzzleServer/mainpuzzleserver/issues/409)] Simplified answer links
+* [[#384](https://github.com/PuzzleServer/mainpuzzleserver/issues/384)] Removing sync controller exceptions
+* SQL call reductions (role check short circuits and possibly event caching)
+* All submissions fix for non-player-unlocked puzzles (pending SQL query evaluation)
+* Load testing
+
+There are a few things we'll look at next week listed in "Open questions" below. Almost there everyone! :D
+
+### Open questions
+
+**Feedback page**
+
+Need to determine whether to hide it during the PH20 event
+
+**Double-submissions bug**
+
+If teams hit 'submit' while a submission is pending, then they can 'solve' the puzzle twice which could unlock bonus hint tokens. To fix this we might just disable the submit button once it's clicked.
+
+**Event-day plan**
+
+How do we plan to handle issues the day of the event?
+
+### What's happening next
+
+Morgan
+* [[PR400](https://github.com/PuzzleServer/mainpuzzleserver/pull/400)] Perf! (specifically the heap of calls that are made on every page regardless of content)
+* Tech for whistlestops
+
+Jenna
+* [[PR411](https://github.com/PuzzleServer/mainpuzzleserver/pull/411)] Simplify answer links
+* [[PR414](https://github.com/PuzzleServer/mainpuzzleserver/pull/414)] Hack teams shortcuts for chrome
+
+Kenny
+* [[PR403](https://github.com/PuzzleServer/mainpuzzleserver/pull/403)] Time zone awareness
+* [[PR406](https://github.com/PuzzleServer/mainpuzzleserver/pull/406)] Bulk mailer
+* [[PR397](https://github.com/PuzzleServer/mainpuzzleserver/pull/397), [PR399](https://github.com/PuzzleServer/mainpuzzleserver/pull/399)] Event cache
+
+Jessica
+* [[PR396](https://github.com/PuzzleServer/mainpuzzleserver/pull/396)] Errata!
+* [[PR401](https://github.com/PuzzleServer/mainpuzzleserver/pull/401)] Show responses for auto-solved / author-solved puzzles in the 'all responses' page
+
+Jay
+* [[PR377](https://github.com/PuzzleServer/mainpuzzleserver/pull/377)] Team list sort fix
+* [[PR412](https://github.com/PuzzleServer/mainpuzzleserver/pull/412)] Remove exceptions from sync controller
+
+Lambert
+* Mail if errata is added
+
+Megan
+* Load testing
+
 # 4/17/2019
 
 ### Demos
