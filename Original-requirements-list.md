@@ -1,3 +1,7 @@
+***
+_Note: we switched to using issues to track work - this list is no longer kept up to date._
+***
+
 # P0
 
 _The site won't work if we don't have these_
