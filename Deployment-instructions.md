@@ -25,4 +25,9 @@ These can be found in the Azure Portal by going to the puzzlehunt App Service ->
 
 ## 6. Once the deployment has completed, check the live site to verify that changes are in place and that there are no major breaking issues
 
-Congratulations - you've deployed a website! :D
+Congratulations - you've deployed a website! :D 
+
+## Bonus: Troubleshooting
+
+If you get errors while deploying, the most common fix is to restart the app service and then try the deployment again. The app service can be restarted by going to the puzzlehunt App Service in the Azure Portal and clicking the 'Restart' button at the top of the overview (the first page that loads). After the restart completes (usually very fast) then re-try the deployment from visual studio.
+![image](https://user-images.githubusercontent.com/22335375/56939153-8b4cb700-6abb-11e9-883c-dbc10e923f8e.png)
