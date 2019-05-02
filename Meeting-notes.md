@@ -1,3 +1,71 @@
+# 5/1/2019 : PuzzleHunt edition!
+
+Today's meeting was a bit of a special one where everything was focused toward being ready for the PuzzleHunt event this coming weekend. Here's what we discussed and did:
+
+### From last week
+
+* Feedback PR already in
+* Double submissions fix wasn't ready and will be skipped
+
+### PRs: 13 open PRs
+
+Only 2 PRs made it in tonight:
+* [[PR434](https://github.com/PuzzleServer/mainpuzzleserver/pull/434)] Add a tech contact link to the website footer
+* [[PR421](https://github.com/PuzzleServer/mainpuzzleserver/pull/421)] Add an errata indication to puzzles on the play page
+
+There was some discussion about a few of them:
+* 433 - add raw links to files
+    * Proposal for alternate (tabs)
+    * Small risk but no player benefit
+    * Decided against
+* 421 - Errata
+    * Significant player benefit
+    * No other auto-update
+    * Decided for
+* 430 / 432 - mail improvements
+    * Discussed in more detail during mail discussion - decided we don't need them
+
+### Mail system
+
+Three approaches for mail have been under discussion:
+* 1 big mail
+* 25 batch mails in parallel (current)
+* 25 batch mails sequentially
+
+We decided to test out the second one as it's the one we currently have. We sent out a bunch of mails to a service, a bunch of mails to one account, and then a full e-mail to the PuzzleHunt participants.
+
+### Perf
+
+We're looking good on the perf front
+* Load tests came back with a peak much higher than beta
+* We think we can solve things with money / infra scaling
+* Still some things on admin author pages, specifically hints and queries
+
+### Event logistics
+
+Scaling
+* Start Friday night to same scale as test (50 DTUs, auto-scale for frontend with min 2 and max 10 and expected 3 <- at least autoscale just for scale up)
+
+Contact
+* For site emergencies only
+* On the site and not on the site
+* Added puzzletech alias to website footer & a slide to the opening so people know who to contact
+
+Backup plans for scale - event caches
+* 397, 399
+* Only if scaling doesn't work
+
+Last deployments
+* Tonight
+
+After
+* Scale down (Sunday night / Monday)
+* Feedback
+
+### Upcoming
+
+We will meet next week since there's still a lot to do for PuzzleDay registration :)
+
 # 4/24/2019
 
 ### Demos
