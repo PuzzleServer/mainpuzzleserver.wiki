@@ -1,3 +1,93 @@
+# 5/8/2019
+
+### Demos
+
+Kenny ([PR407](https://github.com/PuzzleServer/mainpuzzleserver/pull/407))
+* Super-smooth team registration!
+    * You can now send a link that will auto-register anyone who clicks it! Yay for not having to wait for your teammates to approve you for the team they invited you to!
+    * You can now set a team bio that will show up on the register page so players know something about the team they're applying to!
+
+Morgan ([PR446](https://github.com/PuzzleServer/mainpuzzleserver/pull/446))
+* Team name checks!
+    * No empty-name teams! Teams have to be non-whitespace
+
+Jenna ([PR448](https://github.com/PuzzleServer/mainpuzzleserver/pull/448))
+* Home page links!
+    * The website homepage now has links for both puzzle hunt and puzzle day!
+    * Due to the change the links are now actually accessible from mobile!
+
+### State of the union
+
+**PuzzleHunt**
+
+_IT WORKED!!!_ :D
+
+The website worked and we didn't have to do a deployment while the event was running!!! (...we did have to do one right after to fix answer links but it was _after_ so it doesn't count). Overall that is super impressive for our first event to *congratulations* to everyone for all of the hard work it took to make that happen.
+
+That being said, there was plenty of feedback we discussed at the meeting:
+* Slow response times, especially for correct puzzle submissions (also the same issue with duplicate submissions)
+* No autoscaling triggering - we had to do 2 manual scaling events instead
+* Puzzle list improvements (filter to unsolved, add a 'new' indicator)
+* Whistlestops (backstage) had issues with people submitting to the wrong puzzle
+* "Go to PH20" button wasn't reachable on mobile
+* Request to be able to mark puzzles as printed / mark who's printing them
+* DC lock times were problematic
+* Parking registration (clean up instructions)
+* Add list of past/present/future events
+* Archiving / metadata tagging for searching past events / puzzles
+
+These aren't things we'll focus on right away (except for the ones that also affect PuzzleDay) but they're good to have so we can work on them for next year.
+
+**PuzzleDay**
+
+Registration needs to open ASAP, so that's the next major focus. The goal is to get as much done as we can today and be able to open registration on Monday with some help from the PuzzleDay team. We discussed what we thought needed to happen for registration to be opened and assigned work.
+
+*Required - happening tonight*
+* Team name validations (no empty team names, check for bobby tables)
+* [[#443](https://github.com/PuzzleServer/mainpuzzleserver/issues/443)] Home page links (link to both PH20 and PD20)
+* [[#154](https://github.com/PuzzleServer/mainpuzzleserver/issues/154), [#11](https://github.com/PuzzleServer/mainpuzzleserver/issues/11)] Team rooms / lunch / tshirts (already in PR)
+* [[#444](https://github.com/PuzzleServer/mainpuzzleserver/issues/444)] Team redirects (if they're on a team and they click the e-mail link take them to their team)
+* [[#367](https://github.com/PuzzleServer/mainpuzzleserver/issues/367)] Team bios (let teams add a short description to help applications know which team to apply for)
+
+*Required - happening on Monday with PuzzleDay*
+* [[#11](https://github.com/PuzzleServer/mainpuzzleserver/issues/11)] Finalized t-shirt sizes / food options
+* Homepage / rules / FAQ updates
+* Scaling for registration
+* Create the event (already done)
+
+*Not required - should do soon*
+* [[#197](https://github.com/PuzzleServer/mainpuzzleserver/issues/197)] Team auto-registration (send an e-mail link that auto-accepts)
+* Application improvements (decline applications, don't allow applications to full teams, auto-decline pending applications when a team is full)
+* Auth redirection bugs
+* Intern vehicle registration instructions
+* Badge printing / guest registration instructions
+
+*Not required - not planned*
+* System support for team merges (we'll do this manually this year)
+* Team captains (decided we'll try without it this year and see if there are issues)
+* Employee alias checks (we can self-verify & possibly add messages to the registration page) (applies to both min Microsoft intern requirement as well as no FTE requirement)
+
+### Open questions
+
+Items for next week:
+* Perf / app insights investigation into event
+* Hunt survey results
+
+### What's happening next
+
+Morgan
+* [[PR446](https://github.com/PuzzleServer/mainpuzzleserver/pull/446)] Team name checks
+* Auth redirection (if time)
+
+Jenna
+* [[PR447](https://github.com/PuzzleServer/mainpuzzleserver/pull/447)] Friendly team redirects
+* [[PR448](https://github.com/PuzzleServer/mainpuzzleserver/pull/448)] Home page links for both events
+
+Kenny 
+* [[PR407](https://github.com/PuzzleServer/mainpuzzleserver/pull/407)] Food/t-shirts/team rooms
+* [[PR407](https://github.com/PuzzleServer/mainpuzzleserver/pull/407)] Team bio
+* [[PR407](https://github.com/PuzzleServer/mainpuzzleserver/pull/407)] Team password / auto-registration
+
 # 5/1/2019 : PuzzleHunt edition!
 
 Today's meeting was a bit of a special one where everything was focused toward being ready for the PuzzleHunt event this coming weekend. Here's what we discussed and did:
