@@ -15,7 +15,8 @@ In the ServerCore project, open the appsettings.Development.json file and replac
 ![image](https://user-images.githubusercontent.com/22335375/58609606-fb865e00-825c-11e9-8fac-a22b79df3cf5.png)
 
 ## 4. Hit F5
-** WARNING - THIS IS THE STEP WHERE THE DATABASE GETS UPDATED **
+**WARNING - THIS IS THE STEP WHERE THE DATABASE GETS UPDATED**
+
 The site should run normally, but it will be using the production database and will update the production database with the local migrations. **Be extremely careful about updating any data on the site - if at all possible, don't**
 
 ## 5. REVERT YOUR CHANGE
