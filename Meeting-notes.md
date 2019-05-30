@@ -24,7 +24,7 @@ _What should we do differently?_
 
 **Database demo**
 
-We reviewed a demo of how to do a database deployment to make sure we have multiple people who can take that action. Instructions are posted here. < TODO: Add link once available - should be soon-ish
+We reviewed a demo of how to do a database deployment to make sure we have multiple people who can take that action. Instructions are posted [here](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Database-deployment-instructions).
 
 **Puzzle Day**
 
