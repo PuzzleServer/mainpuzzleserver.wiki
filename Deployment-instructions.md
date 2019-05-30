@@ -4,7 +4,7 @@
 
 **Not covered: How to deploy changes that include database updates**
 
-Go [here](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Database-deployment) to get to database update instructions. Update the database first before deploying the site.
+Go [here](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Database-deployment-instructions) to get to database update instructions. Update the database first before deploying the site.
 
 ## 1. Check that your current branch reflects what you intend to deploy
 * Make sure that the branch you currently have checked out is the one you intend to deploy
