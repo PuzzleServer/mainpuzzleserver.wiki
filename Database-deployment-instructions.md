@@ -17,7 +17,7 @@ In the ServerCore project, open the appsettings.Development.json file and replac
 ## 4. Hit F5
 **WARNING - THIS IS THE STEP WHERE THE DATABASE GETS UPDATED**
 
-The site should run normally, but it will be using the production database and will update the production database with the local migrations. **Be extremely careful about updating any data on the site - if at all possible, don't**
+The site should run normally, but it will be using the production database and will update the production database with the local migrations. **Be extremely careful about updating any data on the site - if at all possible, don't.**
 
 ## 5. REVERT YOUR CHANGE
 We super duper need to not check this change in and you definitely don't want it to stick around locally. As _soon_ as the local site starts running & things aren't broken _revert the change_.
