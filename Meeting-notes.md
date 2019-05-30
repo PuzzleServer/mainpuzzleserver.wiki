@@ -1,3 +1,74 @@
+# 5/29/2019
+
+### Demos
+
+None live - just lots of work getting done :)
+
+### State of the union
+
+**Last week's site issues (mini post-mortem)**
+
+_What happened?_
+* A DB change went in for a nice-to-have feature
+* A separate urgent change was needed and went in afterward
+* The site was deployed without updating the database to get the urgent change in since that was the change being tracked
+* The website broke - 12:30 am :( - we reverted by checking an older commit and re-deploying that
+* Phil reverted the DB change and redeployed the site with only the urgent change Thursday morning, getting the urgent change out (thanks Phil!!!)
+
+_What should we do differently?_
+* Update wiki with deployment database steps
+* Update wiki with how to 'revert'
+* Have more people on the team learn how to do this
+* At start of meeting, call out urgent changes
+* Start PR changes that have database migrations with "[DB Change]"
+
+**Database demo**
+
+We reviewed a demo of how to do a database deployment to make sure we have multiple people who can take that action. Instructions are posted here. < TODO: Add link once available - should be soon-ish
+
+**Puzzle Day**
+
+It's coming up soon! :D We already have 68 teams and 410 players signed up.
+
+Upcoming dates:
+* June 22nd - Beta
+* July 13th - Event
+
+Remaining work:
+* Listed under the [PuzzleDay Event (July)](https://github.com/PuzzleServer/mainpuzzleserver/milestone/6) milestone
+* Really only the P0s need to happen, but we should get other things done too
+* P0s:
+    * [[#395](https://github.com/PuzzleServer/mainpuzzleserver/issues/395)] Duplicate submissions bug
+    * [[#450](https://github.com/PuzzleServer/mainpuzzleserver/issues/450)] Contact players with no swag choices
+    * [[#453](https://github.com/PuzzleServer/mainpuzzleserver/issues/453)] Adjust lockout times for DC puzzles
+    * [[#20](https://github.com/PuzzleServer/mainpuzzleserver/issues/20)] Metapuzzle token system
+
+### Open questions
+
+We're going to get confirmation on how the meta tokens will work for this year's PuzzleDay (one-to-one with puzzles or certain tokens go with certain puzzle counts).
+
+### What's happening next
+
+Morgan
+* [[PR478](https://github.com/PuzzleServer/mainpuzzleserver/pull/478)] Perf changes to reduce DB queries for headers
+* Maybe duplicate submissions bug
+
+Jenna
+* [[PR480](https://github.com/PuzzleServer/mainpuzzleserver/pull/480)] DC property for puzzles
+
+Kenny 
+* [[PR470](https://github.com/PuzzleServer/mainpuzzleserver/pull/479)] Swag report
+
+Phil
+* Mobile!
+
+Megan
+* Build magic
+
+Jessica
+* [[PR475](https://github.com/PuzzleServer/mainpuzzleserver/pull/475)] Show all puzzles after event completion
+* Valid team member checks (intern/non-intern, etc.)
+
 # 5/8/2019
 
 ### Demos
