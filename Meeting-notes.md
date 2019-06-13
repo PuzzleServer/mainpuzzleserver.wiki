@@ -6,6 +6,43 @@ None live - just lots of work getting done :)
 
 ### State of the union
 
+We're in a good spot :) Only a few key things left, and we're working on them this week.
+
+We can use Azure credits for hosting!! :D We'll likely move over later when things are more chill.
+
+We also talked about how to address the feedback from PuzzleHunt regarding lockout times for DC puzzles. The decision was to have each partial subtract one from the 'strikes' against that team for that puzzle without letting the count go negative. Basically, within the window considered for lockout, we'll step through submissions in order, adding one for every wrong answer and subtracting one for every partial answer (unless the count is already at 0, in which case that partial is ignored).
+
+### Open questions
+
+Things for next week:
+* Should we aim for live event integration before PuzzleDay?
+
+### What's happening next
+
+Morgan
+* [#395](https://github.com/PuzzleServer/mainpuzzleserver/issues/395) Disallow duplicate submissions / clean up database
+
+Jenna
+* [#405](https://github.com/PuzzleServer/mainpuzzleserver/issues/405) DC icon for puzzles on submissions page
+
+Lambert
+* [#452](https://github.com/PuzzleServer/mainpuzzleserver/issues/452): Help teams find puzzles they should work on
+
+Kenny 
+* [#453](https://github.com/PuzzleServer/mainpuzzleserver/issues/453): Data confirmation lockout changes
+* [#485](https://github.com/PuzzleServer/mainpuzzleserver/issues/485): Puzzle sorting on play page
+
+Jessica
+* [#361](https://github.com/PuzzleServer/mainpuzzleserver/issues/361), [#22](https://github.com/PuzzleServer/mainpuzzleserver/issues/22): Team composition validation page (etc.)
+
+# 5/29/2019
+
+### Demos
+
+None live - just lots of work getting done :)
+
+### State of the union
+
 **Last week's site issues (mini post-mortem)**
 
 _What happened?_
