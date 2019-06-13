@@ -20,10 +20,10 @@ Things for next week:
 ### What's happening next
 
 Morgan
-* [#395](https://github.com/PuzzleServer/mainpuzzleserver/issues/395) Disallow duplicate submissions / clean up database
+* [#395](https://github.com/PuzzleServer/mainpuzzleserver/issues/395): Disallow duplicate submissions / clean up database
 
 Jenna
-* [#405](https://github.com/PuzzleServer/mainpuzzleserver/issues/405) DC icon for puzzles on submissions page
+* [#405](https://github.com/PuzzleServer/mainpuzzleserver/issues/405): DC icon for puzzles on submissions page
 
 Lambert
 * [#452](https://github.com/PuzzleServer/mainpuzzleserver/issues/452): Help teams find puzzles they should work on
