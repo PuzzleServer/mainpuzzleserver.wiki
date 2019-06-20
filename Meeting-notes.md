@@ -1,4 +1,48 @@
-# 5/29/2019
+# 6/19/2019
+
+### Demos
+
+Jenna ([PR493](https://github.com/PuzzleServer/mainpuzzleserver/pull/493))
+* Data confirmation icon!
+    * A data confirmation icon now shows up on the answer submissions page for puzzles that support data confirmation
+
+Morgan ([PR354](https://github.com/PuzzleServer/mainpuzzleserver/pull/354))
+* Zip file upload!
+    * You can now check a box that converts uploaded zip files in to a set of files in the same 'folder' in the storage account so you can refer to them using a local reference!!!
+    * He demoed a cool page with a picture and some music on it to prove that the files were being loaded by referenece
+    * Bonus - the list of files is now alphabetized :)
+
+### State of the union
+
+BETA IS SATURDAY!!!
+
+Good thing we're super on track :) The main goal for today is to get the beta site up and running by importing the alpha site. Anything else we manage to add is an awesome bonus.
+
+### Open questions
+
+Things for next week:
+* What is there left to do before the event?
+    * Ex. Are we aiming for live event support?
+* How did the site handle beta?
+
+### What's happening next
+
+Morgan
+* [#65](https://github.com/PuzzleServer/mainpuzzleserver/issues/65): Unpack zipped content files
+
+Jenna
+* [#405](https://github.com/PuzzleServer/mainpuzzleserver/issues/405): DC icon for puzzles on submissions page
+
+Lambert
+* [#452](https://github.com/PuzzleServer/mainpuzzleserver/issues/452): Help teams find puzzles they should work on
+
+Kenny 
+* Get the PuzzleDay beta site up and running! :D
+
+Jessica
+* [#361](https://github.com/PuzzleServer/mainpuzzleserver/issues/361), [#22](https://github.com/PuzzleServer/mainpuzzleserver/issues/22): Team composition validation page (etc.)
+
+# 6/12/2019
 
 ### Demos
 
