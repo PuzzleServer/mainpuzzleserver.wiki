@@ -12,7 +12,7 @@ Morgan ([PR354](https://github.com/PuzzleServer/mainpuzzleserver/pull/354))
     * He demoed a cool page with a picture and some music on it to prove that the files were being loaded by referenece
     * Bonus - the list of files is now alphabetized :)
 
-Jessica
+Jessica ([PR494](https://github.com/PuzzleServer/mainpuzzleserver/pull/494))
 * Team composition page!!!
     * You can see how many team members of each type (full-time employee, intern, external) are on a team as well as the aliases entered for any possible employees (registered with non-microsoft account but entered an alias)
 
@@ -153,6 +153,78 @@ Megan
 Jessica
 * [[PR475](https://github.com/PuzzleServer/mainpuzzleserver/pull/475)] Show all puzzles after event completion
 * Valid team member checks (intern/non-intern, etc.)
+
+# 5/15/2019
+
+### Demos
+
+Kenny ([PR449](https://github.com/PuzzleServer/mainpuzzleserver/pull/449))
+* Swag!!!
+    * There's now a swag link and an order by date in the nav bar!
+    * It shows up in yellow to be attention-grabbing!
+    * There's also a convenient reporting page for admins
+
+Phil ([PR460](https://github.com/PuzzleServer/mainpuzzleserver/pull/460))
+* Homepage!!!
+    * We now have a swanky new homepage for PuzzleDay complete with info and our awesome icon
+    * We also have custom styles for our PuzzleDay event (including green text because _nature_)
+    * We also reviewed the text for the rules and FAQ
+
+Jenna ([PR455](https://github.com/PuzzleServer/mainpuzzleserver/pull/455))
+* Food things!
+    * Food now shows up in radio buttons with descriptions to help people choose food!
+
+Jessica ([PR58](https://github.com/PuzzleServer/mainpuzzleserver/pull/458))
+* Filtering!!!
+    * You can now filter between solved / unsolved puzzles!
+    * Finding puzzles has never been easier ;)
+
+### State of the union
+
+**PuzzleDay registration**
+
+We didn't quite get this done on Monday as planned, so we're going to go for it tonight!
+
+Key things to finish tonight (before registration):
+* Homepage / rules / FAQ polish & review
+* Swag sign-up and food orders
+* Team name violations
+
+We also have some remaining P0 items for the PuzzleDay event:
+* [#450](https://github.com/PuzzleServer/mainpuzzleserver/issues/450): Non-filled swag report page / e-mail
+* [#395](https://github.com/PuzzleServer/mainpuzzleserver/issues/395): Duplicate submissions bug
+* [#382](https://github.com/PuzzleServer/mainpuzzleserver/issues/382), [#379](https://github.com/PuzzleServer/mainpuzzleserver/issues/379), [#375](https://github.com/PuzzleServer/mainpuzzleserver/issues/375): Performance / downtime investigation (small note - only correct submissions were slow)
+* [#451](https://github.com/PuzzleServer/mainpuzzleserver/issues/451): Filter to unsolved puzzles only (play page)
+* [#452](https://github.com/PuzzleServer/mainpuzzleserver/issues/452): Help finding puzzles to solve (filter fastest solved pages)
+* [#453](https://github.com/PuzzleServer/mainpuzzleserver/issues/453): Lockout adjustments for data confirmation puzzles
+* [#454](https://github.com/PuzzleServer/mainpuzzleserver/issues/454): Mobile improvements
+
+### Open questions
+
+We'll check on registration next week and keep working toward being ready for the event!
+
+### What's happening next
+
+Morgan
+* [[PR446](https://github.com/PuzzleServer/mainpuzzleserver/pull/446)] Team name checks
+
+Jenna
+* [[PR455](https://github.com/PuzzleServer/mainpuzzleserver/pull/455)] Friendly food changes
+
+Kenny 
+* [[PR457](https://github.com/PuzzleServer/mainpuzzleserver/pull/457)] Registration rejections
+
+Phil
+* [[PR460](https://github.com/PuzzleServer/mainpuzzleserver/pull/460)] Homepage / rules / FAQ / styling
+
+Jessica
+* [[PR458](https://github.com/PuzzleServer/mainpuzzleserver/pull/458)] Filter to unsolved only
+
+Megan
+* [#279](https://github.com/PuzzleServer/mainpuzzleserver/issues/279), [#327](https://github.com/PuzzleServer/mainpuzzleserver/issues/327): Auth issues
+
+Adam
+* [#275](https://github.com/PuzzleServer/mainpuzzleserver/issues/275): Encodings page
 
 # 5/8/2019
 
