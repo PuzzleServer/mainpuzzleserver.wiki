@@ -12,6 +12,10 @@ Morgan ([PR354](https://github.com/PuzzleServer/mainpuzzleserver/pull/354))
     * He demoed a cool page with a picture and some music on it to prove that the files were being loaded by referenece
     * Bonus - the list of files is now alphabetized :)
 
+Jessica
+* Team composition page!!!
+    * You can see how many team members of each type (full-time employee, intern, external) are on a team as well as the aliases entered for any possible employees (registered with non-microsoft account but entered an alias)
+
 ### State of the union
 
 BETA IS SATURDAY!!!
