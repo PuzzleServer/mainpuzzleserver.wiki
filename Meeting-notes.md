@@ -1,3 +1,76 @@
+# 7/10/2019
+
+### Demos
+
+Kenny ([PR540](https://github.com/PuzzleServer/mainpuzzleserver/pull/540))
+* Mailing non-solvers!!!
+    * There's now an option to mail every team who hasn't solved a particular puzzle!
+    * Super useful for contacting teams that may need help :)
+
+Morgan ([PR543](https://github.com/PuzzleServer/mainpuzzleserver/pull/543))
+* Enable Post-game!!!
+    * Puzzles can now be solved after the event submission ends!
+    * Puzzles solved after submission end will not count toward a team's rankings and won't show up in fastest solves
+    * There are lots of warning/error banners to let teams know that submissions won't count for anything
+    * But you can still check answers now after the event :)
+
+Adam ([PR546](https://github.com/PuzzleServer/mainpuzzleserver/pull/546))
+* Encodings page updates!!!
+    * There's now a table of contents 🎆
+    * There's a lot more useful instruction and many more examples of how do decode things
+    * There's many more complete decoding lists
+    * YAY!!!
+
+### State of the union
+
+PUZZLEDAY IS SATURDAY!!! 😮 
+
+We're doing well, but there are a few things we'd really like to get done tonight:
+* Finish PRs that will be deployed (all demoed)
+* Deployment (also required because there's a rule change for Puzzle Safari that needs to get in)
+* Perf checks / possibly another deployment
+
+We also have some discussion that occurred:
+
+_Team disqualification_
+
+There is an open PR for team disqualification ([PR541](https://github.com/PuzzleServer/mainpuzzleserver/pull/541)). We decided to hold off on checking this one in given that it's a large change that could be quite risky. The plan is to have it ready to go just in case we need to use it at the end of the event (in which case we'll merge and deploy between event submission end and the start of the closing ceremony). If we don't need it during the event we'll still merge it afterward (likely during the post-mortem meeting) since it's a chance we want to have.
+
+_Post-mortem_
+
+We're at the end of what we planned for when we started out :) There's definitely still more to do, but it's about time we took a bit of a break. The plan is to meet back again in 2 weeks for a post-mortem where we can discuss how PuzzleDay went, how the tech team process has been as a whole, and what our plan will be going into the offseason.
+
+_E-mails_
+
+The message limit has already been increased, so we should be good to go :) E-mailing is generally restricted to just admins just in case.
+
+_Support links_
+
+With the addition of a post-game, it's possible that teams will be solving puzzles / asking for help even after the event finishes. However, authors may not be monitoring the inbox to help. We decided to leave the e-mail in for now and we can remove it if it becomes a problem.
+
+_Safari case (no puzzles)_
+
+Puzzle Safari asked about the ability to hide the Puzzles navigation since their event has puzzles hosted elsewhere. Since that could require an additional query to get the Event it's a bigger change than we'd ideally like to make before the events, so instead we suggested a workaround that was to add a single puzzle with a PDF that's just instructions on how to get to the site they're using, which doesn't require any tech work or code changes.
+
+_Scaling plan_
+
+TODO <Jenna>
+
+### Open questions
+
+Puzzle Safari may need a small change to their home page next week when we're not meeting (add a link to their puzzle solving site). We are intending to handle the PR review / deployment over e-mail.
+
+### What's happening next
+
+TODO <Jenna>
+* Scale the website
+
+Jenna
+* Set up post-mortem meeting
+
+Everyone
+* Think about things for post-mortem and enjoy the week off! :D
+
 # 6/19/2019
 
 ### Demos
