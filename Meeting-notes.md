@@ -54,7 +54,14 @@ Puzzle Safari asked about the ability to hide the Puzzles navigation since their
 
 _Scaling plan_
 
-TODO <Jenna>
+We have one :)
+
+We did a scale test today and based on that and the PuzzleHunt data we think that we want to start the event with **5 frontend instances** and **50 DTUs** for the database with the option to scale up to 10 frontend instances during the event. We'll set up the scaling on Thursday (tomorrow) during flying t-shirt night by doing the following:
+* Scale the DB to 50 DTUs
+* Scale **up** the frontend
+* Set up autoscaling for the frontend
+    * Max of 10 instances
+    * Timed scale to 5 instances for Saturday morning (day of the event)
 
 ### Open questions
 
@@ -62,7 +69,7 @@ Puzzle Safari may need a small change to their home page next week when we're no
 
 ### What's happening next
 
-TODO <Jenna>
+Morgan
 * Scale the website
 
 Jenna
