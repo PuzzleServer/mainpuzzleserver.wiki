@@ -27,3 +27,4 @@
 * [Original requirements list](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Requirements-list)
 * [Wireframes](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Wireframes)
 * [PuzzleHunt Recommendation](https://github.com/PuzzleServer/mainpuzzleserver/wiki/PuzzleHunt-Recommendation)
+* [Troubleshooting User Issues](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Troubleshooting-User-Errors)
