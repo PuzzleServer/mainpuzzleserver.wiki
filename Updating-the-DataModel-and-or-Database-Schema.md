@@ -1,4 +1,4 @@
-The server uses Entity Framework Core 2, which depends on "Migrations" to update the database.
+The server uses Entity Framework Core 5, which depends on "Migrations" to update the database.
 For more details see this page: https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/ 
 
 Migrations are automatically deployed at startup if the site is running in debug, so in most cases only the person making the schema changes needs to take any action.
