@@ -5,6 +5,7 @@
 * [Deployment instructions](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Deployment-instructions)
 
 ### Developer set-up
+* [First-time setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/First-time-set-up)
 * [Contributing using git](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Contributing-using-git)
 * [Local Development Environment Setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Local-Development-Environment-Setup)
 * [External Authentication Setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/External-Authentication-Setup)
