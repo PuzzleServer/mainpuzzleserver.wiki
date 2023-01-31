@@ -12,3 +12,5 @@ This page assumes you have already finished following the [First-time setup](htt
 1. Go to `http://localhost:44319/events`
 2. Click `Create New with demo content` <br />
 ![image](https://user-images.githubusercontent.com/4121745/215659113-d58740ff-7ccc-4424-bef0-59a50118821a.png)
+3. You can now test out your code!<br />
+Note that you can switch roles by clicking on the event name on the upper left hand corner and switching between "Admin", "Author", and "Player" mode
