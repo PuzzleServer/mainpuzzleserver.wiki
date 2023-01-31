@@ -9,6 +9,7 @@
 * [Contributing using git](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Contributing-using-git)
 * [Local Development Environment Setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Local-Development-Environment-Setup)
 * [External Authentication Setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/External-Authentication-Setup)
+* [Build  and run locally](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Build-and-run-locally)
 
 ### Development tips and guides
 * [Best practices](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Best-Practices)
