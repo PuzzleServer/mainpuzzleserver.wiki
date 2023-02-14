@@ -20,6 +20,10 @@
 * [Updating the DataModel and or Database Schema](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Updating-the-DataModel-and-or-Database-Schema)
 * [Debugging the database locally](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Debugging-the-database)
 
+### How to use the site
+#### Author
+* [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup)
+
 ### Resources
 * [ASP.Net Core with Razor Pages Tech References](https://github.com/PuzzleServer/mainpuzzleserver/wiki/ASP.Net-Core-with-Razor-Pages-Tech-References)
 * [Authentication resources](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authentication-Resources)
