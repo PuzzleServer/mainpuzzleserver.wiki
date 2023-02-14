@@ -20,7 +20,7 @@
 * [Updating the DataModel and or Database Schema](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Updating-the-DataModel-and-or-Database-Schema)
 * [Debugging the database locally](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Debugging-the-database)
 
-### [Authors: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Author-overview)
+### [Authors: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authors:-How-to-use-the-site)
 * [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup)
 
 ### Resources
