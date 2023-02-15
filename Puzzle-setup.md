@@ -45,8 +45,14 @@ You can generally ignore the rest of the properties for most puzzles, but here i
 - **PieceTag**:
 - **PieceWeight**:
 - **Errata**: Errors you want to alert players of. If this field is filled, the players will see an exclamation point next to that puzzle on the puzzle list page. They will see the full errata text on the "submit" page.
-![image](https://user-images.githubusercontent.com/4121745/218639387-f0d8047b-726d-4836-9a1e-db5074eaf0da.png)
-![image](https://user-images.githubusercontent.com/4121745/218639320-b497905c-55e9-421e-925c-c4399622b0e8.png)
+
+    What it looks like on the puzzle list page:
+
+    - ![image](https://user-images.githubusercontent.com/4121745/218639387-f0d8047b-726d-4836-9a1e-db5074eaf0da.png)
+    
+    What it looks like on the submission page:
+
+    - ![image](https://user-images.githubusercontent.com/4121745/218639320-b497905c-55e9-421e-925c-c4399622b0e8.png)
 - **Prerequisites: These puzzles unlock me** - All puzzles added to this list must be solved before the player can see the current puzzle
 - **Prerequisites: I help unlock these puzzles** - This puzzle must be solved before the player can see any of the puzzles in this list
 - **Authors**: Lists all the authors who are allows to update responses and edit this specific puzzle
