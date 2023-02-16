@@ -1,6 +1,6 @@
 This page describes how to set up a puzzle as an author.
 
-## Steps to add a puzzle
+## Step 1: Add the puzzle entry
 1. From the top bar, select the "Puzzles" --> select "Create new puzzle"
 
     ![image](https://user-images.githubusercontent.com/4121745/218633116-d67fe9fb-5b08-40f2-8c31-e307e3e21f3b.png)
@@ -24,7 +24,7 @@ This page describes how to set up a puzzle as an author.
     ![image](https://user-images.githubusercontent.com/4121745/218986994-ab4ec380-afdb-4e00-a010-196ea7742907.png)
 
 
-## What do the rest of the properties mean?
+### What do the rest of the properties mean?
 You can generally ignore the rest of the properties for most puzzles, but here is a description of each if you need to do something more complicated
 - **SolveValue**: The amount of points the team gets if they solve the puzzle
 - **MinPrerequisiteCount**: The minimum number of prerequisites needed to be considered a puzzle
