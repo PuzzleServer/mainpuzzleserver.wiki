@@ -43,6 +43,10 @@ Note that if the user submits an answer that does not match one of the Submitted
     - **SubmittedText**: The text you expect the user to submit<br /> Note that the server will always capitalize any submission inputs and remove all spaces and punctuation.<br /> For example, if you put "Some;   .,,random answer" into the submitted text field, the server will read it as "SOMERANDOMANSWER"
 
     - **ResponseText**: The response the user will see.
+3. If the response is added successfully, you should see it show up on the "Responses" page. From there you can add additional responses. Make sure your puzzle has AT LEAST ONE correct answer (marked as a solution). 
+    
+    ![image](https://user-images.githubusercontent.com/4121745/219324651-2c54609b-c847-4261-9f3b-f086dedba9d2.png)
+
 
 ## Troubleshooting
 - If you are unable to create a puzzle, check that the puzzle name you are using is unique. 
