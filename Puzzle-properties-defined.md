@@ -25,15 +25,15 @@ This page describes each of them.
 - **Token**: The answer token associated with the puzzle. This token will generally be filled for you by the meta puzzle author because meta puzzles often use these tokens to feed into the meta puzzle
 - **IsFreeform**: Check if the answer is a freeform answer, meaning that answers are checked manually and are not automatically marked as "wrong" if they do not match an expected response.
 - **MinutesOfEventLockout**: Number of minutes the user should be locked out of the puzzle if they submit too many wrong answers
-- **MaxAnnotationKey**:
-- **PuzzleVersion**: 
+- **MaxAnnotationKey**: Only used for puzzles that store and share user data (as of 2023, The Play That Goes Wrong meta from PH20 is the only example)
+- **PuzzleVersion**: Used for puzzles that have a backend component and load HTML themselves (again, last used for the TPTGW meta)
 - **CustomURL**: The URL that the puzzle file is located at, usually used when the puzzle has no PDF file uploaded for it (for example, when the puzzle is a functional webpage whose various resources including the page itself have been added as material files to the puzzle). If a PDF file is uploaded for a puzzle and this field is set, the link to the puzzle on the puzzle list will use this field and the PDF will not be accessible by players. Note that URLs to files uploaded as puzzle materials should not be the be the [Raw] URLs since those are only accessible from the event they were uploaded to.  Instead, in order to use files in multiple events, use the non-[Raw] URL and replace any instances of the event ID with the {eventId} variable (including the {curly braces}). The puzzle ID can also be used in URLs using the {puzzleId} variable.  
 - **CustomSolutionURL**: The URL that the solution file is located at, usually used when the puzzle has no PDF file uploaded for it.  If a PDF file is uploaded for a puzzle and this field is set, the link to the solution on the puzzle list will use this field and the PDF will not be accessible by players.  URL variables are supported for this field as well.  
 - **Description**:
-- **PieceMetaUsage**:
-- **PieceMetaTagFilter (a Regex)**:
-- **PieceTag**:
-- **PieceWeight**:
+- **PieceMetaUsage**: Allows for simple token metas that exchange tokens for solves. States whether there is no meta, or whether all puzzles in the event count, or whether only puzzles in a group count.
+- **PieceMetaTagFilter (a Regex)**: Allows a simple token meta (see above) to further filter the puzzles that count for it, by filtering against the PieceTag field for puzzles that match PieceMetaUsage.
+- **PieceTag**: A tag that can be used for filtering above.
+- **PieceWeight**: Used to modify how much a specific puzzle is worth (default is 1). This allows, for example, a cheat code puzzle that when solved awards all the meta progress needed.
 - **Errata**: Errors you want to alert players of. If this field is filled, the players will see an exclamation point next to that puzzle on the puzzle list page. They will see the full errata text on the "submit" page.
 
     What it looks like on the puzzle list page:
