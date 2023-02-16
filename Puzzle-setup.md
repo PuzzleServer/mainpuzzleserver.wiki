@@ -54,4 +54,5 @@ Note that if the user submits an answer that does not match one of the Submitted
 
 ## What do players see?
 <img width="887" alt="image" src="https://user-images.githubusercontent.com/4121745/218636129-7997a704-7de2-4e23-9166-96d272070fcc.png">
+
 - Players only see puzzles with the state "Unlocked"
