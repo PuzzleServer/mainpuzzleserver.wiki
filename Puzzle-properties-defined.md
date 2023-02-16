@@ -27,8 +27,8 @@ This page describes each of them.
 - **MinutesOfEventLockout**: Number of minutes the user should be locked out of the puzzle if they submit too many wrong answers
 - **MaxAnnotationKey**:
 - **PuzzleVersion**: 
-- **CustomURL**:
-- **CustomSolutionURL**:
+- **CustomURL**: The URL that the puzzle file is located at, usually used when the puzzle has no PDF file uploaded for it (for example, when the puzzle is a functional webpage whose various resources including the page itself have been added as material files to the puzzle). If a PDF file is uploaded for a puzzle and this field is set, the link to the puzzle on the puzzle list will use this field and the PDF will not be accessible by players. Note that URLs to files uploaded as puzzle materials should not be the be the [Raw] URLs since those are only accessible from the event they were uploaded to.  Instead, in order to use files in multiple events, use the non-[Raw] URL and replace any instances of the event ID with the {eventId} variable (including the {curly braces}). The puzzle ID can also be used in URLs using the {puzzleId} variable.  
+- **CustomSolutionURL**: The URL that the solution file is located at, usually used when the puzzle has no PDF file uploaded for it.  If a PDF file is uploaded for a puzzle and this field is set, the link to the solution on the puzzle list will use this field and the PDF will not be accessible by players.  URL variables are supported for this field as well.  
 - **Description**:
 - **PieceMetaUsage**:
 - **PieceMetaTagFilter (a Regex)**:
