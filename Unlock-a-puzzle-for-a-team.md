@@ -1,6 +1,8 @@
-**For alpha site**, you will need to manually unlock your puzzle if you want tester to see it.
+**For alpha site**, you will need to manually unlock your puzzle if you want tester to see it.<br/>
+
 **During the event**, the admins will handle unlocking puzzles (usually by hitting "unlock all" or handling waves with timed or manual prerequisites)
 
+---
 1. From the top bar, select the "Puzzles" item. You should see a list of all of your puzzles.<br /> For the puzzle you would like to unlock, go to the "Status" page. 
 
     ![image](https://user-images.githubusercontent.com/4121745/219326126-abdcf9ed-8110-490d-ba85-ee1b1c9b6440.png)
