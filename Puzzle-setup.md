@@ -22,7 +22,27 @@ This page describes how to set up a puzzle as an author.
     The rest of the properties are described in the [Puzzle properties defined wiki](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-properties-defined), but you can generally ignore them.
 
     
+## Step 2: Upload your puzzle file
+1. Go to "Files" from navigation bar at top of the properties page --> click "Browse" on "Puzzle file" --> select your puzzle --> Click "Upload"
 
+    ![image](https://user-images.githubusercontent.com/4121745/219321244-150993e8-a07a-42dc-8616-e2ccc854b8a3.png)
+2. If the upload has succeeded, you should see the name of your file as a hyperlink under the "Puzzle File" section. You can click on that link to test that everything is set up correctly. If your link does not work, check that your file name DOES NOT include spaces. If your file name does not include spaces and your link still doesn’t work, contact the event admins. 
+
+    ![image](https://user-images.githubusercontent.com/4121745/219321569-0773f7a2-c16e-4b8a-a964-2a3d5987aed7.png)
+
+## Step 3: Add answers and responses
+Note that if the user submits an answer that does not match one of the SubmittedTexts you put here, we will respond to them automatically with "Incorrect"
+1. Select the "Responses" link at the top of the page --> Click "create new"
+
+    ![image](https://user-images.githubusercontent.com/4121745/219322285-3c9815ab-ff83-4a4b-8db7-26dd5c515d13.png)
+
+2. Fill out the form and hit "Create"
+
+    ![image](https://user-images.githubusercontent.com/4121745/219322626-18d3bff8-e276-4beb-8012-b09ad78226bd.png)
+    - **IsSolution**: Check if you want the value of "Submitted text" to be the solution to the puzzle. If it is not checked, and the user submits the "SubmittedText", the answer will be considered a "partial" answer.
+    - **SubmittedText**: The text you expect the user to submit<br /> Note that the server will always capitalize any submission inputs and remove all spaces and punctuation.<br /> For example, if you put "Some;   .,,random answer" into the submitted text field, the server will read it as "SOMERANDOMANSWER"
+
+    - **ResponseText**: The response the user will see.
 
 ## Troubleshooting
 - If you are unable to create a puzzle, check that the puzzle name you are using is unique. 
