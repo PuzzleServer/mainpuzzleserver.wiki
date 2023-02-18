@@ -6,7 +6,6 @@ These pages are in the process of being written. Feel free to add to the list if
 - Timed unlocks
 - Materials
 - Custom URLs
-- Errata
 - Freeform
 - Meta pieces
 - Cheat codes
