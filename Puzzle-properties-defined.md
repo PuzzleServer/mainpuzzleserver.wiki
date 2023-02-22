@@ -43,6 +43,6 @@ This page describes each of them.
     What it looks like on the submission page:
 
     - ![image](https://user-images.githubusercontent.com/4121745/218639320-b497905c-55e9-421e-925c-c4399622b0e8.png)
-- **Prerequisites: These puzzles unlock me** - All puzzles added to this list must be solved before the player can see the current puzzle
-- **Prerequisites: I help unlock these puzzles** - This puzzle must be solved before the player can see any of the puzzles in this list
+- **Prerequisites: These puzzles unlock me** - Solving puzzles added to this list count toward MinPrerequisiteCount, which must be met before the player can see the current puzzle. Make sure there are at least MinPrerequisiteCount puzzles on this list or the puzzle will never unlock (except if you do it manually).
+- **Prerequisites: I help unlock these puzzles** - This puzzle counts towards the minimum prerequisite count for unlocking the puzzles in this list
 - **Authors**: Lists all the authors who are allows to update responses and edit this specific puzzle
