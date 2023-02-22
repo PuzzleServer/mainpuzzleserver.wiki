@@ -23,7 +23,7 @@ This page describes each of them.
 - **PrerequisiteWeight**: The weight of the prerequisites
 - **HintCoinsForSolve**: The number of hint coins the player will receive if they solve the puzzle
 - **Token**: The answer token associated with the puzzle. This token will generally be filled for you by the meta puzzle author because meta puzzles often use these tokens to feed into the meta puzzle
-- **IsFreeform**: Check if the answer is a freeform answer, meaning that answers are checked manually and are not automatically marked as "wrong" if they do not match an expected response.
+- **IsFreeform**: Check if the answer is a freeform answer, meaning that answers are checked manually and are not automatically marked as "wrong" if they do not match an expected response. This has been used to allow players to submit media they created (pictures/video/audio) for human grading. Once you've enabled IsFreeform for a puzzle, you can navigate to the freeform section of the author dashboard for that puzzle to review submissions. If you accept a submission, the puzzle will be marked correct for that team. If you reject it, it will not be. Marking a submission as favorite will allow you to find it later (e.g. to display the best solutions at closing).
 - **MinutesOfEventLockout**: Number of minutes the user should be locked out of the puzzle if they submit too many wrong answers
 - **MaxAnnotationKey**: Only used for puzzles that store and share user data (as of 2023, The Play That Goes Wrong meta from PH20 is the only example)
 - **PuzzleVersion**: Used for puzzles that have a backend component and load HTML themselves (again, last used for the TPTGW meta)
