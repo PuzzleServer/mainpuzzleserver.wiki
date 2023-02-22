@@ -18,7 +18,7 @@ This page describes each of them.
     - **InvisiblePuzzle** - a puzzle meant to never be shown to the user. We generally use them for resources, to set up timing, etc. 
 - **SolveValue**: The amount of points the team gets if they solve the puzzle
 - **MinPrerequisiteCount**: The minimum number of prerequisites needed to be unlocked
-- **SupportEmailAlias**: The alias of the person you want answering questions about your puzzle. You should only fill this in if you will not be available on the day of the event to support your puzzle.
+- **SupportEmailAlias**: The alias of the person you want answering questions about your puzzle; solvers will be directed to email this address for questions (or a default event address if this isn't filled). Puzzleday authors should only fill this in if you will not be available on the day of the event to support your puzzle.
 - **IsGloballyVisiblePrerequisite**: Check if you want your puzzle to be seen as an item on all the event puzzles' prerequisite lists. Generally only used for puzzlehunt.
 - **PrerequisiteWeight**: The weight of the prerequisites
 - **HintCoinsForSolve**: The number of hint coins the player will receive if they solve the puzzle
