@@ -6,7 +6,7 @@ This page describes how to set up a puzzle as an author.
     ![image](https://user-images.githubusercontent.com/4121745/218633116-d67fe9fb-5b08-40f2-8c31-e307e3e21f3b.png)
 2. Fill in the form to create a new puzzle. Note that only "Name" is required
     - **Name** [required]: the name of the puzzle
-    - **Group**: Fill if you want your puzzle to be part of a "group". Players will see this name
+    - **Group**: Fill if you want your puzzle to be part of a "group". Players will see puzzles grouped by group on the puzzle list. Hunt uses this for modules
     - **Group order**: The order the puzzle should show up within a specific group.
     - **Type**: The type of the puzzle
         - **Normal** - a normal puzzle that doesn't fall into the other categories. Most puzzles in the event will be this kind of puzzle.
