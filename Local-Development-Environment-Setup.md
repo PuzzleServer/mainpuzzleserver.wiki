@@ -6,7 +6,7 @@ If you already have Visual Studio installed, upgrade it to the latest version by
 
 Install [.NetCore 7.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0).  Note that this needs to be downloaded separately from Visual Studio.
 
-Next, install EF Core by doing the following.  (For more detailed instructions, please see: [Installing EF Core](https://docs.microsoft.com/en-us/ef/core/get-started/install/).)  Open the Package Manager Console in Visual Studio with Tools->NuGet Package Manager->Package Manager Console.  In the Package Manager Console, run Update-Database.  (If Update-Database fails, look directly above the command line in Package Manager Console; you may need to change the default project to "Data".)  (Advanced: You can find the connection string in ServerCore/appsettings.json if you don't want to use the default database installed by VS.)
+Next, install EF Core by doing the following.  (For more detailed instructions, please see: [Installing EF Core](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install).)  Open the Package Manager Console in Visual Studio with Tools->NuGet Package Manager->Package Manager Console.  In the Package Manager Console, run Update-Database.  (If Update-Database fails, look directly above the command line in Package Manager Console; you may need to change the default project to "Data".)  (Advanced: You can find the connection string in ServerCore/appsettings.json if you don't want to use the default database installed by VS.)
 
 Next, set up external authentication using the instructions at the
 [External Authentication Setup wiki page](https://github.com/PuzzleServer/mainpuzzleserver/wiki/External-Authentication-Setup)
