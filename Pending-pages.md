@@ -9,5 +9,4 @@ These pages are in the process of being written. Feel free to add to the list if
 - Data confirmation
 - Lockout puzzles
 - Annotations
-- announcements
 - homepage options
