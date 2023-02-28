@@ -1,4 +1,4 @@
-Hello! This guide walks through how to create/upload a puzzle onto the Puzzle Day website. 
+Hello! This guide walks through all the things you can do as an author on the PuzzleDay website. 
 
 ## What is author mode?
 The author role allows you to create/edit puzzles and see team submissions/standings/compositions for an event.
