@@ -24,6 +24,7 @@
 * [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup)
 * [Puzzle properties defined](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-properties-defined)
 * [Unlock a puzzle for a team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Unlock-a-puzzle-for-a-team)
+* [Set up a hint](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Hints)
 
 ### [Admins: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Admins:-How-to-use-the-site)
 * [Make an announcement](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Make-an-announcement)
