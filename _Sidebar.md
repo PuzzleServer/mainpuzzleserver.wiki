@@ -24,6 +24,10 @@
 * [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup)
 * [Puzzle properties defined](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-properties-defined)
 * [Unlock a puzzle for a team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Unlock-a-puzzle-for-a-team)
+
+### [Admins: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Admins:-How-to-use-the-site)
+
+
 ### Resources
 * [ASP.Net Core with Razor Pages Tech References](https://github.com/PuzzleServer/mainpuzzleserver/wiki/ASP.Net-Core-with-Razor-Pages-Tech-References)
 * [Authentication resources](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authentication-Resources)
