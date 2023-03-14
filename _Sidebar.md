@@ -22,6 +22,7 @@
 
 ### [Authors: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authors:-How-to-use-the-site)
 * [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup)
+    * [Data confirmation (DC)](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Data-confirmation-(DC))
 * [Puzzle properties defined](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-properties-defined)
 * [Unlock a puzzle for a team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Unlock-a-puzzle-for-a-team)
     * [Timed unlocks](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Timed-unlocks)
