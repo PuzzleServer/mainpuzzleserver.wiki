@@ -4,7 +4,6 @@ These pages are in the process of being written. Feel free to add to the list if
 - Materials
 - Custom URLs
 - Freeform
-- Data confirmation
 - Lockout puzzles
 - Annotations
 - homepage options
