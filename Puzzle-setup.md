@@ -23,6 +23,7 @@ This page describes how to set up a puzzle as an author.
 
     
 ## Step 2: Upload your puzzle file
+Note: If you already have the HTML version of your puzzle, you can follow the instructions on [Set-up-an-HTML-puzzle](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Set-up-an-HTML-puzzle) instead for this step
 1. Go to "Files" from navigation bar at top of the properties page --> click "Browse" on "Puzzle file" --> select your puzzle --> Click "Upload"
 
     ![image](https://user-images.githubusercontent.com/4121745/219321244-150993e8-a07a-42dc-8616-e2ccc854b8a3.png)
