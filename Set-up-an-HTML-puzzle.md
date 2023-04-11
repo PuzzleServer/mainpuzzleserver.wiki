@@ -1,6 +1,9 @@
 This page describes how to set up a puzzle that uses an HTML page. <br/>
 Note: these same instructions can be used for uploading either the puzzle files or the solution files.
 
+# Prerequisites
+This assumes you have already completed the "[Step 1: Add the puzzle entry](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup#step-1-add-the-puzzle-entry)" for your puzzle
+
 # Steps
 1. Go to the "Files" page
 2. Scroll down to "Materials" and upload a zip of the folder containing your HTML and CSS artifacts. <br/>
