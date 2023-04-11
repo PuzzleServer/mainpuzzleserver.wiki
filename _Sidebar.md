@@ -28,6 +28,7 @@
 * [Unlock a puzzle for a team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Unlock-a-puzzle-for-a-team)
     * [Timed unlocks](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Timed-unlocks)
 * [Setting up hints](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Setting-up-hints)
+* [Puzzle lockout](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-lockout)
 
 ### [Admins: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Admins:-How-to-use-the-site)
 * [Make an announcement](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Make-an-announcement)
