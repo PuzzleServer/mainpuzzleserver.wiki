@@ -6,11 +6,11 @@ This page describes each of them.
 
 ---
 
-- **Name** [required]: the name of the puzzle
-- **Group**: Fill if you want your puzzle to be part of a "group". Players will see puzzles grouped by group on the puzzle list. Hunt uses this for modules
-- **Group order**: The order the puzzle should show up within a specific group.
+- **Name** [required]: The name of the puzzle
+- **Group**: A field for us to loosely categorize puzzles. Players will see it as a column in the puzzles page. We will see it as a column in the "Status" page
+- **Group order**: The order the puzzle should show up within a specific group
 - **Type**: The type of the puzzle
-    - **Normal** - a normal puzzle that doesn't fall into the other categories. Most puzzles in the event will be this kind of puzzle.
+    - **Normal** - A normal puzzle that doesn't fall into the other categories. Most puzzles in the event will be this kind of puzzle.
     - **MetaPuzzle** - a meta puzzle that does not win the event. Meta puzzles are puzzles that use answers from other puzzles solve and are generally worth more points than non-meta puzzles.
     - **FinalMetaPuzzle** - a meta puzzle that wins the event
     - **CheatCode** - A puzzle that allows players to skip portions of the meta. Teams that use this will disqualify them from the leaderboard
