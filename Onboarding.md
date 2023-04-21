@@ -30,3 +30,6 @@ The pzl-tester BOT then creates a post that others can react to.<br/>
 ## When can I move to the "testing complete" stage?
 You will be in the "testing complete" stage if you can get two clean solves.
 A clean solve is when a tester finishes your puzzle with the correct answer with no input from you and they request only minor/no changes to your puzzle.
+
+## I'm done, but I want to know more
+Explore the rest of this wiki! All the pages are on the navigation pane to the right.<br/>
