@@ -4,7 +4,8 @@ Hello! This guide walks through all the things you can do as an author on the Pu
 The author role allows you to create/edit puzzles and see team submissions/standings/compositions for an event.
 
 ## How do I get to author mode?
-You can get to the author view by logging in and clicking on the event name at the top left corner and then selecting "Author mode."
+First log in.<br/>
+Then, click the event name at the top left corner and then selecting "Author mode."
 If you have done this successfully, you should now see "- Author" after the event name. 
 
 ![image](https://user-images.githubusercontent.com/4121745/218630461-aa37e79c-6986-4f6d-907f-db9c8f3ab913.png)
