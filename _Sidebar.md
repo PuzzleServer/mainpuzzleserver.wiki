@@ -21,6 +21,7 @@
 * [Debugging the database locally](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Debugging-the-database)
 
 ### [Authors: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authors:-How-to-use-the-site)
+* [Onboarding](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Onboarding)
 * [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup)
     * [Data confirmation (DC)](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Data-confirmation-(DC))
     * [Set up an HTML puzzle](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Set-up-an-HTML-puzzle)
