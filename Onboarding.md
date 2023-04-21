@@ -4,7 +4,7 @@ This is the page for you if you are new or want a refresher on how to use the si
 * [How do I get my puzzle tested?](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Onboarding#how-do-i-get-my-puzzle-tested)
 * [What if I want to test a puzzle?](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Onboarding#what-if-i-want-to-test-a-puzzle)
 * [When can I move to the testing complete stage?](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Onboarding#when-can-i-move-to-the-testing-complete-stage)
-
+* [I'm done but want to know more](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Onboarding#im-done-but-i-want-to-know-more)
 ## How do I get my puzzle tested?
 1. Talk to your mentor to make sure your puzzle is ready for testing
 2. Update the puzzle status on the [SharePoint](https://microsoft.sharepoint.com/teams/pdplanning/Lists/2017%20Puzzles/All%20Puzzles.aspx) to "Ready for testing"
