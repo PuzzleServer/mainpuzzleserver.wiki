@@ -4,7 +4,8 @@ Hello! This guide walks you through all the things you can do as an admin on the
 The admin role allows you to do anything an Author can do AND MORE.
 
 ## How do I get to admin mode?
-You can get to the admin view by clicking on the event name at the top left corner and then selecting "Admin mode."
+First, log in.<br/>
+Then, click on the event name at the top left corner and then selecting "Admin mode."<br/>
 If you have done this successfully, you should now see "- Admin" after the event name. 
 
 ![image](https://user-images.githubusercontent.com/4121745/221735386-c6793216-216b-474c-af56-98ee3df3ae14.png)
