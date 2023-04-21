@@ -8,6 +8,7 @@ This is the page for you if you are new or want a refresher on how to use the si
 ## How do I get my puzzle tested?
 1. Talk to your mentor to make sure your puzzle is ready for testing
 2. Update the puzzle status on the [SharePoint](https://microsoft.sharepoint.com/teams/pdplanning/Lists/2017%20Puzzles/All%20Puzzles.aspx) to "Ready for testing"
+2. Go to author mode by following [How do I get to author mode](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authors:-How-to-use-the-site#how-do-i-get-to-author-mode)
 3. Check out [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup) to add a new puzzle to the site
 4. Post the puzzle title and a short description in the `#find-a-test` discord channel using the `!test` command<br/>
 Format:  `!test <INSERT_puzzle_title> | <INSERT_puzzle_description>`<br/><br/>
