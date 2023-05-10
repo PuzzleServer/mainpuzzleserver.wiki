@@ -4,7 +4,8 @@ For example, a crossword with the DC tag will tell players that they can submit 
 
 ---
 1. Add the "DC" logo to your puzzle page. <br/> 
-The logo will be created by one of the Puzzleday planning members (usually Dana) that you can download and stick in your puzzle.
+The logo will be created by one of the Puzzleday planning members (usually Dana) that you can download and stick in your puzzle. <br/>
+Note: During alpha testing, the logo might not have been created yet. In this case, simply note on the puzzle that it has data confirmation and the webifier (the person who will convert your puzzle to its final HTML form) will handle it.
 2. Check the "HasDataConfirmation" on the properties page.
 2. Set up your responses for all the partial answers into the system.<br/>
     Full instructions on how to add responses can be found in the [answers and responses wiki]
