@@ -4,8 +4,7 @@ If you don't have Visual Studio 2022 installed, install it, making sure to inclu
 
 If you already have Visual Studio installed, upgrade it to the latest version by running the Visual Studio Installer.  Then, use that installer to "Modify" Visual Studio to make sure it includes the items above.
 
-Install [.NetCore 5.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/5.0).  Note that this needs to be downloaded separately from Visual Studio.
-  * (NOT UNTIL WE UPDATE TO .NET 7.0) Install [.NetCore 7.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0).  Note that this needs to be downloaded separately from Visual Studio.
+Install [.NetCore 7.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0).  Note that this needs to be downloaded separately from Visual Studio.
 
 Next, install EF Core by doing the following.  (For more detailed instructions, please see: [Installing EF Core](https://learn.microsoft.com/en-us/ef/core/get-started/overview/install).)  
 * Open Visual Studio->Open a project or solution and navigate to PuzzleServer.sln in your local repo
