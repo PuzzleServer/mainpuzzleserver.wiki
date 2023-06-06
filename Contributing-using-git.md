@@ -35,18 +35,18 @@ Now running `git remote -v` should show the upstream repository also
 ```
 At this point you are ready to start branching and contributing back changes!
 
-### Merging upstream master into your fork master
+### Merging upstream main into your fork main
 From time to time, your fork will get out of sync with the upstream remote. Use the following commands to get your fork up up to date.
 ```
 git fetch upstream
-git checkout master
-git pull upstream master
+git checkout main
+git pull upstream main
 git push
 ```
-### Merging upstream master into your current branch
+### Merging upstream main into your current branch
 From time to time, your current branch will get out of sync with the upstream remote. Use the following commands to get your branch up to date.
 ```
 git fetch upstream
-git pull upstream master
+git pull upstream main
 git push
 ```
