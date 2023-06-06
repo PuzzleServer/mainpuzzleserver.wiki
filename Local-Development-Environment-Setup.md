@@ -11,7 +11,7 @@ Next, install EF Core by doing the following.  (For more detailed instructions, 
 * Open the Package Manager Console in Visual Studio with Tools->NuGet Package Manager->Package Manager Console.
 * In the Package Manager Console, run `Install-Package Microsoft.EntityFrameworkCore.SqlServer`
   * (This may fail with Install-Package: Project 'Default' is not found. If so, change the "Default project:" dropdown in the console to "Data". If this is blank, restart Visual Studio, ensuring you are opening the right solution)
-  * (The current Version is 5.0.2; you can specify all this with `Install-Package Microsoft.EntityFrameworkCore.SqlServer -Version 5.0.2`)
+  * (The current Version is 7.0.5; you can specify all this with `Install-Package Microsoft.EntityFrameworkCore.SqlServer -Version 7.0.5`)
 * In the Package Manager Console, run `Update-Database`.  
   * (Advanced: You can find the connection string in ServerCore/appsettings.json if you don't want to use the default database installed by VS.)
 
