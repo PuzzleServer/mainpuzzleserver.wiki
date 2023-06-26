@@ -20,7 +20,7 @@ Next, set up external authentication using the instructions at the
 
 For more detailed instructions: Set up guide for deploying the database for the first time: https://docs.microsoft.com/en-us/ef/core/get-started/aspnetcore/new-db
 
-If you will be working with file uploads, ensure the Azure Storage Emulator is started. This can be launched by running "Microsoft Azure Storage Emulator" from the start menu.
+If you will be working with file uploads, ensure the Azure Storage Emulator is started. This can be launched by running "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Azure Storage Emulator\azurite.exe".
 
 ## Mac Installation
 
