@@ -2,7 +2,7 @@
 This page assumes you have already finished following the [First-time setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/First-time-set-up) instructions.
 
 # Steps
-1. (Optional) If you will be doing file uploads, launch Azure Storage Emulator
+1. (Optional) If you will be doing file uploads, launch the Azurite storage emulator from "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Azure Storage Emulator\azurite.exe"
 1. Make sure Server.Core is your start-up project
 1. Make sure your run/play button is set to IIS Express
 1. Hit the run button <br />
