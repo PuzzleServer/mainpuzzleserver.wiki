@@ -37,6 +37,7 @@
 * [Make an announcement](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Make-an-announcement)
 * [How to adjust lockout](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-adjust-lockout)
 * [Homepage options](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Homepage-options)
+* [Single player puzzles](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Single-player-puzzles)
 
 ### Resources
 * [ASP.Net Core with Razor Pages Tech References](https://github.com/PuzzleServer/mainpuzzleserver/wiki/ASP.Net-Core-with-Razor-Pages-Tech-References)
