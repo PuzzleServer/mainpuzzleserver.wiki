@@ -6,6 +6,21 @@ Navigate to the "puzzleserver SQL database" resource on the Azure portal. Go to 
 
 ![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/11641665/e5893eb0-5270-4c2a-8a3f-09a02cbe7e37)
 
+## SignalR
+The Azure SignalR hub must be used when frontend is scaled out to make notifications and other push functionality work between instances. It should only be used while scaled out since it costs at least $1.60/day and isn't necessary otherwise. Unfortunately, the Free tier is not large enough to work with more than a couple of users, so if it's in use, it must be on Standard tier. To enable it:
+1. Navigate to the "puzzlehuntsignalr" resource on the Azure portal.
+1. Go to the "Scale Up" tab
+1. Change to the Standard tier and click Save
+1. Wait for the scale to complete (watch the bell in the corner)
+1. Go to the "Scale Out" tab
+1. Choose a number of Units. Each Unit is good for 1000 connections, which is roughly the max number of players times pages you expect to have open and not sleeping at a time. Units cost about $1/day. 10 might be a good start for a big event.
+1. Click Save
+1. Configure the frontend to use the AzureSignalRHub. NOTE: This will restart the frontend, causing brief downtime and forcing Blazor reloads, so do this before there are active players:
+    1. Navigate to the "puzzlehunt Web App" resource on the Azure portal.
+    1. Click the Configuration tab
+    1. Edit the UseAzureSignalR setting to "true"
+    1. Click Save
+
 ## Web Frontend
 Navigate to the "puzzlehunt Web App" resource on the Azure portal. Frontend instances can be scaled up (onto more powerful hardware) or out (onto more more instances. We typically only scale out (keeping the scale up value at Premium P2 or whatever else is cheapest in the Production tier for uptime). Navigate to the "Scale Out" tab. Historically, we have used "Rules-based" scaling. After selecting it, click "Manage rules-based scaling". On the rules page, you can set the scheduled times for your event. Ensure the automatic scaling starts before your event (checking the timezone) and ends once your players are likely to be done (including checking scoreboards). Ensure the minimum instance count is at least 2 (otherwise, uptime isn't guaranteed) and choose a maximum (usually only a few instances are needed, but setting maximum like 7-10 is pretty safe).
 
@@ -19,6 +34,9 @@ Scale the database down to the minimum DTUs in standard tier (10) in the same pl
 
 ## Web Frontend
 If rules-based scaling was scheduled, no work should be required. If automatic scaling was used and always-ready instances is 1, no work should be required. However, if the server was manually scaled to 2 or more instances, set the scale back to 1.
+
+## Azure SignalR
+Once the frontend is down to 1 instance, set the puzzlehunt Web App UseAzureSignalR setting to "false" (as above, this will cause a restart, so wait until players are gone). Set the puzzlehuntsignalr tier to Free.
 
 # Monitoring
 Application Insights includes CPU and database usage, which are usually the bottlenecks. Check these if the site is feeling sluggish to see what needs to be scaled.
