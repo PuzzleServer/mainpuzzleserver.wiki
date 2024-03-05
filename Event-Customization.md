@@ -32,3 +32,11 @@ Once the file exists, it will automatically be shown when the appropriate page i
 
 # Styles
 
+In addition to the embedded content above, you can also style the entire rest of the event!  If you upload a CSS file named `global-styles.css` to the Shared Resources page, it will be applied to every page in the event. Besides styling html elements, there are also pre-supplied classes to style specific parts of specific pages.  These classes all end in `-customizable` and are the preferred way of customizing your event.  The full list of classes is as follows:
+
+* `body-customizable` (the body tag of every page)
+
+If the CSS file needs to reference any other files, for example fonts, it can do so via relative links like `./fontfile.ttf` or just the filename since all files uploaded to the Shared Resources page are located in the same resources folder mentioned in the url in Step 4 above.  
+
+Puzzle files also have an additional capability: every puzzle can specify a _unique_ CSS file that will style _only_ that puzzle's page.  This is especially useful for puzzles that want to use the same css file to style both the embedding page as well as the embedded puzzle itself.  This file can be named anything you like, since its name is specified as part of the puzzle properties:
+<br/><br/>
