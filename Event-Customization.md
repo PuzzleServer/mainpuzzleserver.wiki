@@ -1,4 +1,4 @@
-So you've got a puzzle event and you want to make it look fancy!  Here's how you can do that without needing to deploy anything to the website or deal with git:
+So you've got a puzzle event and you want to make it look fancy!  Here's how you can do that without needing to deploy anything to the website or deal with git.
 
 # TD;DR
 
@@ -37,7 +37,7 @@ Step-by-step, do the following:
 <br/><br/><img width="300" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/77a27191-dbd7-4a3c-846e-6818ed1a676a"><br/>
 4. Upload the file (no need to zip it up or put it in a sub-folder). It will then become available at `https://puzzleserverteststore.blob.core.windows.net/evt{event's ID}/resources/{filename}.html` and accessible from any page on the event.
 
-Once the file exists, it will automatically be shown when the appropriate page is viewed.  If any updates need to be made, just re-upload the edited file.  If the event property also has content provided, that content will be shown on the page above the standalone file.  
+Once the file exists, it will automatically be shown when the appropriate page is viewed.  If any updates need to be made, just re-upload the edited file.  If the event property also has content provided, that content will be shown on the page above the standalone file.  Note that in the past, the Partials required setting the HomePartial property of the event.  This property is no longer required and setting it won't affect anything if an event is customized by following these steps. 
 
 # Styles
 
