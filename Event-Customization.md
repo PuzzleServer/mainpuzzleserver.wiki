@@ -1,5 +1,14 @@
 So you've got a puzzle event and you want to make it look fancy!  Here's how you can do that without needing to deploy anything to the website or deal with git:
 
+# TD;DR
+
+These are the files you'll need to upload:
+* 
+
+
+
+Learn more below about what all those files need to do.  
+
 # Content
 
 First, you'll want some content on your homepage, and possibly also rules and a FAQ.  In the past, these were supplied via "Partials", but changing those required checking files into the website's repo and redeploying it, which wasn't ideal.  Then, a set of fields were provided to event admins that let them paste raw HTML into the event properties page.  Those fields still exist, however it is recommended not to use them they're more error-prone than using separate files.  
