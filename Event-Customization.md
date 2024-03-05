@@ -1,0 +1,1 @@
+So you've got a puzzle event and you want to make it look fancy!  Here's how you can do that without needing to deploy anything to the website or deal with git!  
