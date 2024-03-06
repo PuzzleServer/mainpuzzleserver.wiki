@@ -20,7 +20,7 @@ Instead, you should create stand-alone HTML files that will be embedded on the h
 
 Step-by-step, do the following:  
 1. Create a new file with the required name and the following content (note the included javascript file):
-```
+```html
 <!DOCTYPE html>
 <html lang="en-us">
 <head>
@@ -84,7 +84,7 @@ This allows puzzle content to be shown on the same page as the answer submission
 <br/><br/>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/83c2053e-34cd-4716-8389-e4cba474aaf2)<br/>
 2. Every file in your local resources folder will be uploaded to the Shared Resources section mentioned above.  This is useful for shared libraries and styles for every puzzle in your event. One specific file you may want is this javascript snippet, which will allows embedded puzzles to automatically size their embedding frame to avoid double scrollbars on the page. The website is already set up to listen for this message, so simply including this code (in this example, in a file called `resize.js`) is all you need to do:
 
-```
+```javascript
 window.addEventListener("message", (e) => {
     if ((e.origin.includes("puzzlehunt.azurewebsites.net")) || (e.origin.includes("localhost"))) {
         e.source.postMessage({ width: document.body.scrollWidth, height: document.body.scrollHeight }, e.origin);
@@ -105,7 +105,7 @@ window.addEventListener("message", (e) => {
 - Only standalone files like music or images should be in this folder; code like CSS and Javascript should be included in the main puzzle file (unless you're using libraries, which should be supplied along with the puzzle instead of downloaded from a separate CDN for security reasons). You can, however, use a separate CSS file if you want it to be accessible to the embedding page as mentioned previously in the [Styles](#Puzzle-Styles) section. 
 - Links to shared resources will work using a relative link with the following structure: `../../resources/resource-name.file`, as long as you make sure the version uploaded to the site is the same as your local copy.
 - Overall, your puzzle file skeleton will look very similar to the homepage skeleton shown above, except the resource is now using a relative link:
-```
+```html
 <!DOCTYPE html>
 <html lang="en-us">
 <head>
@@ -133,7 +133,7 @@ window.addEventListener("message", (e) => {
 - If you need to modify your puzzle, a best-practice will be to delete ALL files for that puzzle (no need to touch the solution files since they shouldn't depend on the puzzle files) and then re-upload everything in a ZIP file instead of uploading new files individually.
 
 10. For HTML puzzles that might be printed, don't forget that you can create content that will ONLY be visible when printed (or that will ONLY be visible online)! To do that, simply use the following CSS classes as necessary.  Print-only content is useful if you want to include a message that a puzzle is only playable online (for example, if it has music), and online-only content is useful if you don't want to print an audio tag, since that would be kind of pointless.
-```
+```css
 @media screen {
   .print-only {
     display: none;
