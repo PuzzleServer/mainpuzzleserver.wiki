@@ -2,10 +2,10 @@ So you've got a puzzle event and you want to make it look fancy!  Here's how you
 
 # TD;DR
 
-These are the files you'll need to upload:
-* 
-
-
+These are the 3 (big) steps you'll need to follow in order to create a functional web-based event:
+1. Upload [Content](#Content) for the homepage, rules, and FAQ
+2. Upload [Styles](#Styles) for the event overall, and optionally for each specific puzzle
+3. Upload [Puzzles](#Puzzles) as PDFs or HTML files
 
 Learn more below about what all those files need to do.  
 
@@ -41,6 +41,8 @@ Once the file exists, it will automatically be shown when the appropriate page i
 
 # Styles
 
+## Event Styles
+
 In addition to the embedded content above, you can also style the entire rest of the event!  If you upload a CSS file named `global-styles.css` to the Shared Resources page, it will be applied to every page in the event. Besides styling html elements, there are also pre-supplied classes to style specific parts of specific pages.  These classes all end in `-customizable` and are the preferred way of customizing your event.  The full list of classes is as follows:
 
 * `body-customizable` (the body tag of every page)
@@ -59,5 +61,22 @@ In addition to the embedded content above, you can also style the entire rest of
 
 If the CSS file needs to reference any other files, for example fonts, it can do so via relative links like `./fontfile.ttf` or just the filename since all files uploaded to the Shared Resources page are located in the same resources folder mentioned in the url in Step 4 above.  
 
-Puzzle files also have an additional capability: every puzzle can specify a _unique_ CSS file that will style _only_ that puzzle's page.  This is especially useful for puzzles that want to use the same css file to style both the embedding page as well as the embedded puzzle itself.  This file can be named anything you like, since its name is specified as part of the puzzle properties:
-<br/><br/>
+## Puzzle Styles
+
+Puzzle files also have an additional capability: every puzzle can specify a _unique_ CSS file that will style _only_ that puzzle's embedding page.  This is especially useful for puzzles that want to use the same css file to style both the embedding page as well as the embedded puzzle itself.  This file can be named anything you like, since its name is specified as part of the puzzle properties:
+<br/><br/>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/46c1b464-32b5-459f-903c-b294680109b0)<br/>
+
+As implied by the *very important red text* above that field, there are multiple places these files can be located, depending on the file path in that field:
+- If a full url (one that starts with https) is provided, it will be used as-is
+- If a filename with no path (no / characters or prepending . characters) is provided, it will be assumed to live in the Shared Resources folder
+- If a relative url is provided, it will be assumed to live at the same level as the other files in the puzzle materials
+
+This last option must be used with caution.  For more info on how to properly upload and use puzzle materials, continue reading the next section.  
+
+# Puzzles
+
+This is the most important section because there is no event without puzzles to play!  First, in the event properties, make sure puzzle embedding is turned on:
+<br/><br/>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/27d479a0-66b3-4206-871a-df69898df848)<br/>
+
+This allows puzzle content to be shown on the same page as the answer submission box.  This works with both PDF puzzles and HTML puzzles, and should only be disabled if the majority of your puzzle files are things like Office documents that a web browser can't natively display.  If you're using HTML files, a specific file structure is recommended to ensure that no files with the exact same path and name exist between puzzles, and that puzzle files can access all material files uploaded alongside them.  
+
