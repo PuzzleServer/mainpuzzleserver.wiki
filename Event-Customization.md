@@ -97,5 +97,34 @@ window.addEventListener("message", (e) => {
 - The embed parameter is applied to the iframe that embeds the puzzle content, and is useful if you want to have extra padding around the puzzle or info like its name and author that's shown by default when the puzzle is viewed on its own but needs to be removed upon load when embedded (since the embedding page already applies padding and shows the puzzle info).
 - The print parameter is supplied when the puzzle's print link on the embedding page is clicked or ctrl+p is pressed, which opens the puzzle alone in a new tab. This could be useful if you want the print dialog to open automatically.
 
-4. In the puzzles folder, create a separate folder for each puzzle, where each folder has a different name.  If you are uploading solutions, it is recommended to mirror this structure, but with each folder appended with something like `-solution` so you don't get filename conflicts between puzzle and solution files when they're uploaded together into the materials section of the puzzle.
+4. In the puzzles folder, create a separate folder for each puzzle, where each folder has a different name.  If you are uploading solutions, it is recommended to mirror this structure, but with each folder appended with something like `-solution` so you don't get filename conflicts between puzzle and solution files when they're uploaded together into the materials section of the puzzle. Do not use spaces in any file or folder names.
 <br/><br/>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/f09fa11d-2575-419f-a779-ad55d9de7eec)<br/>
+
+5. Within each puzzle folder, it is recommended to use a consistent filename for the main puzzle, like `index.html`. 
+- All resources for that specific puzzle can live alongside the main puzzle file or in any subfolder structure you wish. These files can be accessed using relative links that work both locally and online. 
+- Only standalone files like music or images should be in this folder; code like CSS and Javascript should be included in the main puzzle file (unless you're using libraries, which should be supplied along with the puzzle instead of downloaded from a separate CDN for security reasons). 
+- Links to shared resources will work using a relative link with the following structure: `../../resources/resource-name.file`, as long as you make sure the version uploaded to the site is the same as your local copy.
+- Overall, your puzzle file skeleton will look very similar to the homepage skeleton shown above, except the resource is now using a relative link:
+```
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <title>My Awesome Puzzle</title>
+    <script type="text/javascript" src="../../resources/resize.js"></script>
+</head>
+<body>
+
+</body>
+</html>
+```
+
+6. Once you're done with a puzzle and are ready to upload it, it's VERY important to do this correctly so that the root of the ZIP file contains exactly one folder named for your puzzle:
+- Navigate to the puzzles folder on your local machine (not the folder containing the puzzle file)
+- Right-click the folder for your puzzle
+- Zip it up (the name of the ZIP file doesn't matter)
+7. Upload the ZIP file to the **Materials** section of the puzzle (not the puzzle file!) and make sure the box is checked to automatically unzip the file:
+<br/><br/>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/8254db32-9aeb-4a18-8a85-f97f4ee3448c)<br/>
+
+8. Once uploaded, right-click the name of your main puzzle file (not the Raw link) and copy the link. Then, in the puzzle properties, paste that link into the Custom URL section of the puzzle. Note that the link will not have `{eventId}` in it by default; instead, it will have a random number that's the ID of your event. Feel free to replace that number with `{eventId}` (including the curly braces). Also feel free to replace any instances of `%2f` with a / forward slash (`%2F` is the url-escaped forward slash character).
+<br/><br/>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/72781cbe-a801-4b42-9877-babb5c8b1d05)<br/>
+
