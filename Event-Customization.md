@@ -45,19 +45,27 @@ Once the file exists, it will automatically be shown when the appropriate page i
 
 In addition to the embedded content above, you can also style the entire rest of the event!  If you upload a CSS file named `global-styles.css` to the Shared Resources page, it will be applied to every page in the event. Besides styling html elements, there are also pre-supplied classes to style specific parts of specific pages.  These classes all end in `-customizable` and are the preferred way of customizing your event.  The full list of classes is as follows:
 
-* `body-customizable` (the body tag of every page)
-* `body-content-customizable` (the div immediately inside the body of every page, exclusive of the side margins)
-* `announcement-customizable` (the announcement that admins can put at the top of every page, defaults to red)
-* `puzzle-title-customizable` (the title of the puzzle on the page that embeds the puzzle content, displayed as an h2)
-* `dc-icon-customizable` (the DC icon on the page that embeds the puzzle content, currently an image, useful for overriding the image to be something else uploaded to the Shared Resources and changeable by setting `content:url("image.jpg");` for this class)
-* `puzzle-author-customizable` (the author of the puzzle on the page that embeds the puzzle content, prepended by "by" via CSS)
-
-
-
-
-
-
-
+### Every Page
+* `body-customizable` (the body tag)
+* `body-content-customizable` (the div immediately inside the body, exclusive of the side margins)
+* `announcement-customizable` (the announcement that admins can put directly under the navbar, defaults to red)
+### Answer Submission Page (when puzzles are embedded)
+* `puzzle-title-customizable` (the title of the puzzle, implemented as an h2)
+* `dc-icon-customizable` (the DC icon next to the title, currently an image, useful for overriding the image to be something else uploaded to the Shared Resources and changeable by setting `content:url("image.jpg");` for this class)
+* `puzzle-author-customizable` (the author of the puzzle, prepended by "by" via CSS)
+### Puzzle List, Fastest Solves, and Team Answers List
+* `errata-symbol-customizable` (the symbol before the title when the puzzle has errata, defaults to &#x26A0;)
+* `solved-symbol-customizable` (the symbol before the title when the puzzle has been solved, defaults to &#10004;)
+* `puzzle-list-group-customizable` (the group the puzzle is a part of, which may be empty, applied to the entire table cell in the list)
+* `puzzle-list-title-customizable` (the puzzle title, which may be a link, applied to the entire table cell in the list)
+* `puzzle-list-answer-customizable` (the link to the puzzle's solution, applied to the entire table cell in the list)
+* `puzzle-list-submit-customizable` (the link to submit an answer to the puzzle, applied to the entire table cell in the list)
+* `puzzle-list-hints-customizable` (the link to view a puzzle's hints, applied to the entire table cell in the list)
+* `puzzle-list-feedback-customizable` (the link to submit feedback for a puzzle, applied to the entire table cell in the list)
+* `puzzle-list-submission-customizable` (a particular answer submitted for a puzzle, applied to the entire table cell in the list)
+* `puzzle-list-response-customizable` (the response text provided by the system, applied to the entire table cell in the list)
+### Meta Piece List
+* `meta-list-piece-customizable` (a meta piece, applied to the entire table cell in the list)
 
 If the CSS file needs to reference any other files, for example fonts, it can do so via relative links like `./fontfile.ttf` or just the filename since all files uploaded to the Shared Resources page are located in the same resources folder mentioned in the url in Step 4 above.  
 
