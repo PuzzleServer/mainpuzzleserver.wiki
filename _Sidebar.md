@@ -1,9 +1,5 @@
 ### [Home](https://github.com/PuzzleServer/mainpuzzleserver/wiki)
 
-### Project
-* [Meeting notes](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Meeting-notes)
-* [Deployment instructions](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Deployment-instructions)
-
 ### Developer set-up
 * [First-time setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/First-time-set-up)
 * [Contributing using git](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Contributing-using-git)
@@ -34,17 +30,24 @@
 * [Annotations](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Annotations)
 
 ### [Admins: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Admins:-How-to-use-the-site)
+* [Event customization](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Event-Customization)
 * [Make an announcement](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Make-an-announcement)
 * [How to adjust lockout](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-adjust-lockout)
 * [Homepage options](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Homepage-options)
 * [Single player puzzles](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Single-player-puzzles)
 * [Scaling for events](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Scaling-For-Events)
 
+### Deployment
+
+* [Deployment instructions](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Deployment-instructions)
+* [Database deployment instructions](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Database-deployment-instructions)
+
 ### Resources
 * [ASP.Net Core with Razor Pages Tech References](https://github.com/PuzzleServer/mainpuzzleserver/wiki/ASP.Net-Core-with-Razor-Pages-Tech-References)
 * [Authentication resources](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authentication-Resources)
 
 ### Other pages
+* [Meeting notes](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Meeting-notes)
 * [The team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/The-team)
 * [Original requirements list](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Requirements-list)
 * [Wireframes](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Wireframes)
