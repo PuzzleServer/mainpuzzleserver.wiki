@@ -19,7 +19,7 @@ Instead, you should create stand-alone HTML files that will be embedded on the h
 * `faq-content.html`
 
 Step-by-step, do the following:  
-1. Create a new file with the required name and the following content (note the included javascript file):
+1. Create a new file with the required name and the following content (note the included javascript file and existing style tag):
 ```html
 <!DOCTYPE html>
 <html lang="en-us">
@@ -27,6 +27,11 @@ Step-by-step, do the following:
     <title>Homepage Content</title>
     <script type="text/javascript" src="https://puzzlehunt.azurewebsites.net/js/embed-resize.js"></script>
     <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/site.min.css">
+    <style>
+        body {
+            overflow-y: hidden;
+        }
+    </style>
 </head>
 <body>
 
