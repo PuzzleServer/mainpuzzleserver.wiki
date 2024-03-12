@@ -33,7 +33,7 @@ Step-by-step, do the following:
 </body>
 </html>
 ```
-2. Add everything else you need to that file. If you're going to use styles, make sure you also add them to that file instead of using a separate file. Otherwise, note that the link provided above to the main website's stylesheet should make any content in the separate file look the same as content pasted into the event's property. 
+2. Add everything else you need to that file. If you're going to use styles, make sure you also add them to that file instead of using a separate file. Otherwise, note that the link provided above to the main website's stylesheet should make any content in the separate file look decent by default, although not necessarily the same as content pasted into the event's property since content there also picks up styling from the site's Bootstrap library. 
 3. Navigate to the event's Shared Resources page via site -> Puzzles -> Manage Shared Resources (url is `https://puzzlehunt.azurewebsites.net/{event's UrlString or ID}/admin/Puzzles/ResourceManagement`)
 <br/><br/><img width="300" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/77a27191-dbd7-4a3c-846e-6818ed1a676a"><br/>
 4. Upload the file (no need to zip it up or put it in a sub-folder). It will then become available at `https://puzzleserverteststore.blob.core.windows.net/evt{event's ID}/resources/{filename}.html` and accessible from any page on the event.
