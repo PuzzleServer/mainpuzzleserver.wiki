@@ -118,13 +118,18 @@ window.addEventListener("message", (e) => {
 - All resources for that specific puzzle can live alongside the main puzzle file or in any subfolder structure you wish. These files can be accessed using relative links that work both locally and online. 
 - Only standalone files like music or images should be in this folder; code like CSS and Javascript should be included in the main puzzle file (unless you're using libraries, which should be supplied along with the puzzle instead of downloaded from a separate CDN for security reasons). You can, however, use a separate CSS file if you want it to be accessible to the embedding page as mentioned previously in the [Styles](#Puzzle-Styles) section. 
 - Links to shared resources will work using a relative link with the following structure: `../../resources/resource-name.file`, as long as you make sure the version uploaded to the site is the same as your local copy.
-- Overall, your puzzle file skeleton will look very similar to the homepage skeleton shown above, except the resource is now using a relative link:
+- Overall, your puzzle file skeleton will look very similar to the homepage skeleton shown above, except the resource is now using a relative link (note that it's also to a different file. It's good practice for puzzles to not have dependencies on the website's files for style since those could change, thus the different resize.js file that could include more functionality than the website's basic one):
 ```html
 <!DOCTYPE html>
 <html lang="en-us">
 <head>
     <title>My Awesome Puzzle</title>
     <script type="text/javascript" src="../../resources/resize.js"></script>
+    <style>
+        body {
+            overflow-y: hidden;
+        }
+    </style>
 </head>
 <body>
 
