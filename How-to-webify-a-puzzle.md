@@ -8,12 +8,14 @@ Do you normally create your puzzles in Publisher and deliver as PDF?  Are you sc
 
 Everything on a webpage is a box.  Images are boxes.  Text is a box.  Even audio is a box, assuming it has playback controls visible somewhere on the page.  All these boxes are nested inside each other, sometimes quite deeply.  How big they are depends on the type of box, its contents, and any extra styling applied via CSS.  We'll cover CSS later, since while it affects how a page _looks_, you'll usually start with just HTML to create the _structure_  and layout of your page.  
 
-Within your HTML code, the type of every box is called a "tag" or "element".  Elements are denoted by <angle brackets>, which means you'll need to do something special if you want to actually display an angle bracket on your page (those are called "escape characters", but you likely won't need to worry about them). The contents of a particular element starts with the <element name>, everything that it contains, and then a matching </element name> with a forward slash / preceding the second tag's name. Remember: every <element> must have a matching </element>! 
+Within your HTML code, the type of every box is called a "tag" or "element".  Elements are denoted by <angle brackets>, which means you'll need to do something special if you want to actually display an angle bracket on your page (those are called "escape characters", but you likely won't need to worry about them). The contents of a particular element starts with the <element name>, everything that it contains, and then a matching </element name> with a forward slash / preceding the tag's name. Remember: every <element> must have a matching closing </element>! 
+
+## Element list
 
 Because each element displays a specific type of information in a specific way, it helps to know what the different elements do.  The main ones you'll use are:
 
 ### HTML metadata
-* `<html>`: This single tag contains the entirety of your webpage.
+* [`<html>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/html): This single tag contains the entirety of your webpage.
 * `<head>`: Information about your page that's not contained on the page itself lives here.  For example, the text that the browser puts in the tab for this page, links to CSS or Javascript files that your page uses, etc. Each page has only one head.
 * `<title>`: The text that the browser puts in the tab for this page. This tag must be inside the head tag. 
 * `<script>`: Javascript code can be written directly in here instead of being linked from another file. This tag should be inside the head tag. 
@@ -53,6 +55,8 @@ Note that once you learn how to use these metadata elements, their use will gene
 * `<input>`: A generic way of getting user input, although the most common way is with a text box. Browsers often provide standardized controls for many specific types of input, like calendars for picking dates, checkboxes, buttons just like the button element above, file pickers for uploading files, and more. Usually, the data provided by the user is then operated on by Javascript code that's triggered by different user interactions like clicking the mouse or typing on the keyboard. The type of control is specified as an attribute inside the <brackets of the tag>. This element doesn't need a closing </tag>. 
 * `<select>`: A dropdown list of items, where each item is specified by an `<option>` element. 
 
+## Page example
+
 Let's look at an example webpage to see how the browser lays out all its boxes:
 ![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/7ec3187f-66d1-4b9d-9e95-4b63c880182a)
 This page has some text at the top, a box with space inside and outside of it, and then the puzzle itself, which is a few lines of text and a grid of pictures.  
@@ -70,6 +74,15 @@ This is the box for the puzzle content inside the border:
 ![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/264e0310-0776-4ce4-b8ea-48dfee130a12)
 The border itself is just applied to that div with CSS; any box can have its border made visible. The padding inside the box that's limiting the width of the text is shown in green, but you'll see that the white space outside of the box isn't affected by this div.  Instead, it's supplied by one of the outer boxes.  
 
+## Attributes
+
+Clearly, there's a lot more that goes into defining a page than just what's between the tags. You can already see a lot of the tags have attributes inside the <brackets>. As mentioned in the list of tags, some elements require certain attributes in order to be useful.  For example, all of the link tags that are bringing in CSS files have the file location specified by an "href" attribute.  The script tag, on the other hand, uses a "src" attribute.  The list of possible attributes for each tag can be found online in documentation.  
+
+Additionally, all elements support a set of "global" attributes. The one seen here is the "class" attribute.  On its own, class does nothing.  It's primary purpose is to provide a way for CSS to style multiple elements the same way with a single rule.  Each class is essentially a group.  Other useful global attributes include the "id" attribute, which needs to be unique for every element you use it on, the "style" attribute, which lets you write CSS rules directly in your HTML tag that apply only to that element and all of its contents, and the "title" attribute, which lets you specify popup text when the mouse is hovered over that element. 
+
+## CSS
+
+Once you get your basic page layout set, you'll want to spend a lot of time making it look pretty.  Because some CSS rules can affect the layout of the elements, you might also need to go back and adjust the HTML too.  But what exactly is a CSS rule anyway?  
 
 
 
@@ -81,10 +94,6 @@ The border itself is just applied to that div with CSS; any box can have its bor
 
 
 
-
-
-attributes
-css
 javascript
 html learning (mdn, videos)
 puzzlejs
