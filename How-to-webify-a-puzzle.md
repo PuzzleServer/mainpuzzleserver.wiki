@@ -86,9 +86,18 @@ Once you get your basic page layout set, you'll want to spend a lot of time maki
 
 At the most basic level are all of the different ways you can affect a style value.  These are called CSS "properties".  For example, there's a property for color, and for height, and for margins (like mentioned above!).  A particular group of properties that are all applied together is called a "rule", and the elements that a rule applies to are specified via a "selector".  
 
-In CSS, a rule is enclosed in {curly brackets}, and the selector is placed directly before the brackets. 
+In CSS, a rule is enclosed in {curly brackets}, and the selector is placed directly before the brackets. For example, let's say we want to make all p elements red and bold.  We'd write a rule like this:
 
+```css
+p {
+    color: red;
+    font-weight: bold;
+}
+```
 
+Reading that in English, you'd say that this rule applies two properties to all p elements: it sets their color property to the value red, and it sets the font weight to bold.  You can see that the value you want to set for a particular property is specified after a colon : and each property:value pair in a rule is separated by a semicolon ; and although it's formatted nicely here with line breaks and white space, the white space actually doesn't matter.
+
+Selectors and specificity and cascading
 
 Where things can get complicated is how the browser decides which rules to apply, because multiple rules can be applied to a single element!  And because these rules could be coming from different files, style tags, or style attributes, it can sometimes be difficult to know where exactly an element is getting all of its different styles from.  Luckily, the Developer Tools have a section to help with that.  
 
@@ -101,7 +110,7 @@ Here are just a handful of styles you'll likely use for most of your puzzles:
 
 There are also some powerful layout-affecting properties
 
-
+values
 
 
 javascript
