@@ -18,6 +18,7 @@
 * [FAQ](https://github.com/PuzzleServer/mainpuzzleserver/wiki/FAQ)
 
 ### [Authors: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authors:-How-to-use-the-site)
+* [How to webify a puzzle](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-webify-a-puzzle)
 * [Onboarding](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Onboarding)
 * [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup)
     * [Data confirmation (DC)](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Data-confirmation-(DC))
