@@ -54,7 +54,7 @@ Note that once you learn how to use these metadata elements, their use will gene
 * `<select>`: A dropdown list of items, where each item is specified by an `<option>` element. 
 
 Let's look at an example webpage to see how the browser lays out all its boxes:
-<img width="1029" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/05a2b563-e6da-4604-9860-43b7f19d9d23">
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/7ec3187f-66d1-4b9d-9e95-4b63c880182a)
 This page has some text at the top, a box with space inside and outside of it, and then the puzzle itself, which is a few lines of text and a grid of pictures.  
 
 First, to look at the page's code, hit F12 or go to the ... menu and look for a Developer Tools option (it may be hidden under a sub-menu). In the window or panel that pops up, look at the Elements tab:
@@ -63,11 +63,11 @@ First, to look at the page's code, hit F12 or go to the ... menu and look for a 
 Just by following the text on the page, you can see what elements were used to build it. For example, the text at the top with the title and author is build out of divs and an h1 tag. The grid of images is a table... but where is the image itself coming from? If you expand the style tag, you'll see that it's set completely with CSS! The Developer Tools should also have an option turned on by default to highlight the boxes on the page when you hover your mouse over an element in the Developer Tools window.  
 
 This is the box for all of the text on top of the border:
-<img width="1103" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/788f39f3-df55-4399-a043-620d46d74ddf">
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/6c5d32ad-d9d5-42b0-8e58-dedcf3745a4e)
 You'll see different colors have been highlighted on the page. Blue is the size of the content itself. Orange is an extra margin that's been applied outside the top of this box via CSS. You can also supply padding, which the browser shows in green, between the edge of the box and the content inside it. 
 
 This is the box for the puzzle content inside the border:
-<img width="1098" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/f0b57039-f741-4c80-bc91-f811fa6ee434">
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/264e0310-0776-4ce4-b8ea-48dfee130a12)
 The border itself is just applied to that div with CSS; any box can have its border made visible. The padding inside the box that's limiting the width of the text is shown in green, but you'll see that the white space outside of the box isn't affected by this div.  Instead, it's supplied by one of the outer boxes.  
 
 
