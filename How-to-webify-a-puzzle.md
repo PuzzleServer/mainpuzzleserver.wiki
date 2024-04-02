@@ -40,7 +40,7 @@ Note that once you learn how to use these metadata elements, their use will gene
 * [`<p>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p): A paragraph of text, which usually has extra space after it. Text can also be put directly inside most other elements.
 * [`<h1>,<h2>,...<h6>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements): Headers, which are bigger than the regular page text.  By default, there are 6 available levels of headers, with h1 being the biggest. 
 * [`<ul>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul): A bulleted list.  Each bullet point is specified by a [`<li>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li) element directly inside the ul element, and nested lists can be created by putting another ul element inside a li element.
-* `<ol>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol): A numbered list. The numbers increment automatically, so you don't need to specify them as part of the list items.
+* [`<ol>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol): A numbered list. The numbers increment automatically, so you don't need to specify them as part of the list items.
 * [`<a>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a): A link to another webpage, or another part of the current page. Any text between the <a> tags is what's displayed on the page.  The location of the page, or "URL", is specified as an attribute inside the <brackets of the tag>. See more on attributes below.
 
 ### Multimedia
