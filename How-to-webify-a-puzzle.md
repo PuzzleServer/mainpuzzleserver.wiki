@@ -14,25 +14,58 @@ Because each element displays a specific type of information in a specific way, 
 
 ### HTML metadata
 * `<html>`: This single tag contains the entirety of your webpage.
-* `<head>`: Information about your page that's not contained on the page itself lives here.  For example, the text that the browser puts in the tab for this page, links to CSS or Javascript files that your page uses, etc. 
-* `<body>`: All the visible contents of your page lives here.
+* `<head>`: Information about your page that's not contained on the page itself lives here.  For example, the text that the browser puts in the tab for this page, links to CSS or Javascript files that your page uses, etc. Each page has only one head.
+* `<title>`: The text that the browser puts in the tab for this page. This tag must be inside the head tag. 
+* `<script>`: Javascript code can be written directly in here instead of being linked from another file. This tag should be inside the head tag. 
+* `<style>`: CSS rules can be written directly in here instead of being linked from another file. This tag should be inside the head tag.
+* `<link>`: When using separate CSS files, you link to them using a link tag. You don't do this for Javascript though.  This element should be inside a head tag. This element doesn't need a closing </tag>. 
+* `<body>`: All the visible contents of your page lives here. Each page has only one body.
+
+Note that once you learn how to use these metadata elements, their use will generally be the same for every page. You'll see how to use them in the examples below, and you can just copy and paste them as a template for all new pages. 
 
 ### Basic layout
 * `<div>`: A basic box.  On its own it's invisible, but style, contents, or both will fill it to make it as big as it needs to be, or as big as you specify.  By default, a div will take up an entire row of space on your page, so if an outer box contains two divs, one will appear on the next line below the other. This behavior can be changed with CSS.  
 * `<span>`: Another basic box.  The main difference between this and a div is that a span will happily live inline with other inline elements like spans, so two spans will need to have line breaks manually put between them if you want them to live on separate lines.
-* `<br>`: A line break. Each one of these you put will add another line of vertical space to your page.
+* `<br>`: A line break. Each one of these you put will add another line of vertical space to your page. This element doesn't need a closing </tag>. 
 
 ### Tables
 * `<table>`: A table is an easy way to set up a uniform series of boxes of a specific height and width, optionally with each cell's boundaries marked with a visible border. Tables contain specific elements for each row and column.
+* `<tr>`: A row within a table. Rows are defined first, so they'll be directly inside a table element in most cases.
+* `<td>`: A cell within a row.  The number of cells in a row defines the number of columns in a table, and it's generally good practice to keep the number of cells per row consistent within a table.
+* `<th>`: A special "header" cell, usually used within the first row of a table when you want it styled differently than the rest of the rows.
 
+### Text
+* `<p>`: A paragraph of text, which usually has extra space after it. Text can also be put directly inside most other elements.
+* `<h1>,<h2>,...<h6>`: Headers, which are bigger than the regular page text.  By default, there are 6 available levels of headers, with h1 being the biggest. 
+* `<ul>`: A bulleted list.  Each bullet point is specified by a `<li>` element directly inside the ul element, and nested lists can be created by putting another ul element inside a li element.
+* `<ol>`: A numbered list. The numbers increment automatically, so you don't need to specify them as part of the list items.
+* `<a>`: A link to another webpage, or another part of the current page. Any text between the <a> tags is what's displayed on the page.  The location of the page, or "URL", is specified as an attribute inside the <brackets of the tag>. See more on attributes below.
+
+### Multimedia
+* `<img>`: An image, either supplied by your webpage, or linked from somewhere else on the web. The size can be controlled with CSS. This element doesn't need a closing </tag>. 
+* `<audio>`: Embeds audio on a page, typically from a supplied file like an MP3. Audio playback controls are usually shown, but can be customized.
+* `<video>`: Embeds video on a page, typically from a supplied file like an MP4. Video playback controls are usually shown, but can be customized. 
+* `<canvas>`: A drawing area that's usually populated by running some Javascript code, either once or many times every second to create an animation. This can also be interactive: users can draw in it in different ways, even changing the initial image supplied by the page.
+* `<iframe>`: A box that embeds an entire separate webpage within yours. This can also be used just on specific pieces of website, for example to embed just a Youtube video or a Google map on your page. 
+
+### Input
+* `<button>`: A clickable button that can have text displayed on it.  Usually Javascript is used to run some code when a button is clicked, so buttons should only be used if you plan on having some sort of interactivity. 
+* `<input>`: A generic way of getting user input, although the most common way is with a text box. Browsers often provide standardized controls for many specific types of input, like calendars for picking dates, checkboxes, buttons just like the button element above, file pickers for uploading files, and more. Usually, the data provided by the user is then operated on by Javascript code that's triggered by different user interactions like clicking the mouse or typing on the keyboard. The type of control is specified as an attribute inside the <brackets of the tag>. This element doesn't need a closing </tag>. 
+* `<select>`: A dropdown list of items, where each item is specified by an `<option>` element. 
 
 Let's look at an example webpage to see how the browser lays out all its boxes:
+<img width="1029" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/f94f3afb-e767-484e-96fd-9a5b1f6ac528">
+This page has some text at the top, a box with space inside and outside of it, and then the puzzle itself, which is a few lines of text and a grid of pictures.  
+
+First, to look at the page's code, hit F12 or go to the ... menu and look for a Developer Tools option (it may be hidden under a sub-menu). In the window or panel that pops up, look at the Elements tab:
+<img width="670" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/a03974b3-a861-4f63-bd39-3315cce77d0f">
+
+Just by following the text on the page, you can see what elements were used to build it. For example, the text at the top with the title and author is build out of divs and an h1 tag. The grid of images is a table... but where is the image itself coming from? If you expand the style tag, you'll see that it's set completely with CSS! The Developer Tools should also have an option turned on by default to highlight the boxes on the page when you hover your mouse over an element in the Developer Tools window.  
 
 
-
-
-
-
+attributes
+css
+javascript
 html learning (mdn, videos)
 puzzlejs
 past event libraries
