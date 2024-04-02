@@ -67,7 +67,7 @@ This is the box for all of the text on top of the border:
 You'll see different colors have been highlighted on the page. Blue is the size of the content itself. Orange is an extra margin that's been applied outside the top of this box via CSS. You can also supply padding, which the browser shows in green, between the edge of the box and the content inside it. 
 
 This is the box for the puzzle content inside the border:
-<img width="1098" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/4fe42335-ab75-4080-ba70-ad7275682ce1">
+<img width="1098" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/f0b57039-f741-4c80-bc91-f811fa6ee434">
 The border itself is just applied to that div with CSS; any box can have its border made visible. The padding inside the box that's limiting the width of the text is shown in green, but you'll see that the white space outside of the box isn't affected by this div.  Instead, it's supplied by one of the outer boxes.  
 
 
