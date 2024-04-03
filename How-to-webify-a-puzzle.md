@@ -117,7 +117,7 @@ One useful property of descendant selection is that it will find something at an
 
 CSS also lets you write one rule that applies to multiple selectors by separating the selectors with , commas.  For example, if you wanted to write a rule that makes both p and span elements red, you'd write it like:
 
-```
+```css
 p,
 span {
     color: red;
@@ -126,7 +126,7 @@ span {
 
 Another important thing to remember is inheritance.  When you apply a rule to something, that rule will _also_ apply to _everything nested inside that element_.  That means that if you were to want to write a rule to make everything in the .content-div green in our example puzzle above, all you'd have to do is write a rule that says:
 
-```
+```css
 .content-div {
     color: green;
 }
@@ -142,17 +142,49 @@ Here, you can see that the p elements are getting their font type from a rule ap
 
 ## Properties and Values
 
-Because you're going to be setting values for every property you use, you should familiarize yourself with the different units CSS uses and the range of values they accept. The first one we've already seen is color. There are actually multiple ways to specify color
+Because you're going to be setting values for every property you use, you should familiarize yourself with the different units CSS uses and the range of values they accept. The first one we've already seen is color. There are actually multiple ways to specify color, the first being color names like we used here. A more precise way is to specify their individual components, which in this case are red, green, and blue, in that order.  Each component has 255 possible values, and you can use the rgb() function directly with those values.  
+
+For example, pure red is rgb(255, 0, 0) because it has no blue or green components.  If you know how to count in hexadecimal, you can also use hex notation to specify red as #ff0000.  Note that the preceding # must have no space between it and the value components.  Here, you can see that hex ff is equal to 255 in decimal.  There are plenty of [online color pickers](https://www.w3schools.com/colors/colors_picker.asp) that will let you just pick a color visually and give you the numbers you need to recreate it.  
+
+Another type of value is a "keyword".  Many properties have a specific set of words that are the only values they accept, and these values can be found in online documentation.  In our font-weight example, besides bold, you could have also used bolder, normal, and lighter, as well as numeric values. The numbers have no unit here, but other properties do take numbers with units. The most common unit is length, since many properties set the size of something.  
+
+The smallest unit of length measurement is the pixel, abbreviated px in CSS.  It is also the smallest visible unit of your screen, so it's easy to take screenshots, zoom in, and then count the individual pixels.  CSS has many other types of length units, some of which are relative to other measurements, but those can be very tricky to use properly.  The most common one you'll use is percentage, which uses the standard % percent sign. It does what you probably think it does:  it takes up whatever percent of the available space it has.  For example, if you want a div to take up only half the width available to it, you'd set its width to 50%.  
+
+Many properties actually set multiple things in a single statement because it's less to write.  For example, the "border" property takes three values separated by spaces to set the color, width, and line style, in any order.  You don't have to use this shorthand though; you can set individual properties as well.  For example, "border: 1px dotted #ff0000;" is equivalent to:
+
+```css
+{
+    border-color: red;
+    border-width: 1px;
+    border-style: dotted;
+}
+```
+
+Here are the properties you're most likely to need for basic puzzles:
+
+### Content
+* [`color`](https://developer.mozilla.org/en-US/docs/Web/CSS/color): Sets the color of the content in a box, which is usually the color of its text.  
+* [`background-image`](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image): Lets you show an image underneath the content of its box, just like in the example puzzle above, which shows an image underneath the table cells.
+* [`background-color`](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color): Sets the background color of a box to something besides white.
+* [`cursor`](https://developer.mozilla.org/en-US/docs/Web/CSS/cursor): Sets the mouse pointer when it's hovered over an element.  This is useful to hint to users whether something is interactable (for example, making it a hand with the "pointer" value when hovering over something that's clickable like a button or a link, or the typing I beam with the "text" value when hovering over something that users can type into).
+
+### Boxes
+* [`border`](https://developer.mozilla.org/en-US/docs/Web/CSS/border): A shorthand property to set all 4 borders of a box to a specific color, width, and style of line. 
+  * Individual borders can be set with their own properties: [`border-top`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-top), [`border-right`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-right), [`border-bottom`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-bottom), and [`border-left`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-left), all of which are also shorthand properties to set that border's color, width, and style.  
+  * If you want to set a single property for a single border, you can use its property as needed, for example [`border-top-color`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-top-color) or [`border-left-width`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-left-width).
+  * [`border-radius`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius): Rounds the corners of your boxes. This is a shorthand property for each individual corner. 
+  * [`border-collapse`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-collapse): Tells the individual cells in a table whether they should both show their borders side-by-side, or collapse them into a single border.  For example, in a table with 2 columns, if you separate the borders and set them to 1px width, you'll actually see a 2px line down the middle, with 1px belonging to the left cell's right border, and the other belonging to the right cell's left border, assuming no separation between the cells.  
+  * [`border-spacing`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-spacing): Tells the individual cells in a table to put extra space between them, effectively setting a margin between them.  
 
 
-
-
-Here are just a handful of styles you'll likely use for most of your puzzles:
-
+### Text
+* [`font-family`](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family): Sets the font for text, either to something specific by settings its name, like Arial or Times New Roman, or to a more general category like "sans-serif" (fonts without tails) or "monospace" (every character takes up the same number of pixels in width). Note that when setting a font to something specific, there are only a few ["web-safe" fonts](https://www.w3schools.com/csSref/css_websafe_fonts.php) that are guaranteed to be available to users and not need to be supplied with your website.  If you don't use the safe fonts, the browser may fall back to something else.  
 
 
 There are also some powerful layout-affecting properties
-
+display
+grid
+flex
 
 
 
