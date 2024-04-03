@@ -211,12 +211,24 @@ Why did we do that?  Well, that's how we got the table centered.  You see that t
 
 So instead, our wrapper actually has an "inline" value (in this case, "inline-block" specifically).  This makes the content take up only its actual width, which you can see by the blue highlighting in the first image being only the width of the table, whereas in the second "block" image, the highlighting also includes all the space to the right of the table.  Thus, we come to our first rule of thumb:  use the display value "block" when you want something to be on its own line, and "inline" if not.  
 
+That's how you control how a box interacts with its parent.  What about if you want a box to control its _children_?  That's where we get to the other display values.  There are two VERY powerful display layouts called Grid and Flex.  [`Grid`](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids) is more intuitive, so let's look at it first.  Basically, Grid lets you set up a series of columns and/or rows that can be spaced independently of their content:  
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/59d10494-6e31-424e-809e-9773289431f1)
+
+In this puzzle, there are 4 equally sized columns, and instead of setting them to a concrete value like you would with a table, they are instead just set to take up 25% of the container's available space.  That means they'll automatically change size as the window size changes!  Grid and Flex really shine when your content isn't all of equal size (which if it were, it would be easy to just use a table).  For example, if the window is narrower, the text will automatically expand onto further lines, whereas with a table, it would likely overflow. 
+
+[`Flex`](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox), short for "flexbox", is useful when your item size is flexible, meaning it could add extra padding or lines of text and still look fine.  Flex layouts can grow or shrink all their children when the container size changes, and they can also wrap the children onto a new line if you enable wrapping and set a minimum shrink size.  This means that flex layouts are most useful in one-dimensional situations, like across a single line.  
+
+Looking at another puzzle, you can see that this row of text input is set up as a flexbox:
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/759e100d-d278-44a9-b1fa-998db8e9919e)
+
+If we mess with this page a little and force this container to be smaller, we can see that the boxes will automatically wrap onto subsequent lines:
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/e15e5f1a-31bc-4c44-9e78-855415be6072)
 
 
 
 
 
-
+display none
 
 javascript
 html learning (mdn, videos)
