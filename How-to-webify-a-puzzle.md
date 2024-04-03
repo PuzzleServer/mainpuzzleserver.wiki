@@ -6,7 +6,7 @@ Do you normally create your puzzles in Publisher and deliver as PDF?  Are you sc
 
 # HTML Basics
 
-Everything on a webpage is a box.  Images are boxes.  Text is a box.  Even audio is a box, assuming it has playback controls visible somewhere on the page.  All these boxes are nested inside each other, sometimes quite deeply.  How big they are depends on the type of box, its contents, and any extra styling applied via CSS.  We'll cover CSS later, since while it affects how a page _looks_, you'll usually start with just HTML to create the _structure_  and layout of your page.  
+Everything on a webpage is a box.  Images are boxes.  Text is a box.  Even audio is a box, assuming it has playback controls visible somewhere on the page.  All these boxes are nested inside each other, sometimes quite deeply.  How big they are depends on the type of box, its contents, and any extra styling applied via CSS.  We'll cover CSS later, since while it affects how the individual elements on a page _look_, you'll usually start with just HTML to create the _structure_ and layout of your page.  
 
 Within your HTML code, the type of every box is called a "tag" or "element".  Elements are denoted by <angle brackets>, which means you'll need to do something special if you want to actually display an angle bracket on your page (those are called "escape characters", but you likely won't need to worry about them). The contents of a particular element starts with the <element name>, everything that it contains, and then a matching </element name> with a forward slash / preceding the tag's name. Remember: every <element> must have a matching closing </element>! 
 
@@ -62,7 +62,7 @@ Let's look at an example webpage to see how the browser lays out all its boxes:
 This page has some text at the top, a box with space inside and outside of it, and then the puzzle itself, which is a few lines of text and a grid of pictures.  
 
 First, to look at the page's code, hit F12 or go to the ... menu and look for a Developer Tools option (it may be hidden under a sub-menu). In the window or panel that pops up, look at the Elements tab:
-<img width="670" alt="image" src="https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/a03974b3-a861-4f63-bd39-3315cce77d0f">
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/a03974b3-a861-4f63-bd39-3315cce77d0f)
 
 Just by following the text on the page, you can see what elements were used to build it. For example, the text at the top with the puzzle name and author is built out of divs and an h1 tag. The grid of images is a table... but where is the image itself coming from? If you expand the style tag, you'll see that it's set completely with CSS! The Developer Tools should also have an option turned on by default to highlight the boxes on the page when you hover your mouse over an element in the Developer Tools window.  
 
@@ -80,11 +80,11 @@ Clearly, there's a lot more that goes into defining a page than just what's betw
 
 Additionally, all elements support a set of "global" attributes. The one seen here is the "class" attribute.  On its own, class does nothing.  It's primary purpose is to provide a way for CSS to style multiple elements the same way with a single rule.  Each class is essentially a group.  Other useful global attributes include the "id" attribute, which needs to be unique for every element (unlike class), the "style" attribute, which lets you write CSS rules directly in your HTML tag that apply only to that element and all of its contents, and the "title" attribute, which lets you specify popup text when the mouse is hovered over that element. 
 
-## CSS
+## CSS Overview
 
 Once you get your basic page layout set, you'll want to spend a lot of time making it look pretty.  Because some CSS rules can affect the layout of the elements, you might also need to go back and adjust the HTML too.  But what exactly is a CSS rule?  Basically, CSS provides many different ways to specify which elements you want to apply which style values to.  
 
-At the most basic level are all of the different ways you can affect a style value.  These are called CSS "properties".  For example, there's a property for color, and for height, and for margins (like mentioned above!).  A particular group of properties that are all applied together is called a "rule", and the elements that a rule applies to are specified via a "selector".  
+At the most basic level are all of the different ways you can affect a style value.  These are called CSS "properties".  For example, there's a property for color, and for height, and for margins (like mentioned above!).  A particular group of properties that are all applied together to an element or set of elements is called a "rule", and the elements that a rule applies to are specified via a "selector".  
 
 In CSS, a rule is enclosed in {curly brackets}, and the selector is placed directly before the brackets. For example, let's say we want to make all p elements red and bold.  We'd write a rule like this:
 
@@ -95,11 +95,54 @@ p {
 }
 ```
 
-Reading that in English, you'd say that this rule applies two properties to all p elements: it sets their color property to the value red, and it sets the font weight to bold.  You can see that the value you want to set for a particular property is specified after a colon : and each property:value pair in a rule is separated by a semicolon ; and although it's formatted nicely here with line breaks and white space, the white space actually doesn't matter.
+Reading that in English, you'd say that this rule applies two properties to all p elements: it sets their color property to the value red, and it sets the font weight to bold.  You can see that the value you want to set for a particular property is specified after a colon : and each property:value pair within a rule is separated by a semicolon ; and although it's formatted nicely here with line breaks and white space, the white space actually doesn't matter.
 
-Selectors and specificity and cascading
+Where things start to get complicated is that you can write as many rules as you want that apply to the SAME element or group of elements! CSS decides which ones to use based on which ones come later in the code, as well as which ones are the most specific.  That means you can actually overwrite one rule with another, or have part of one rule applied AND part of another.  For example, let's say that in addition to our red rule above, we want any paragraph that has a class attribute of "green" to be green instead of red.  To do that, we'd write a second rule that looks like this:
 
-Where things can get complicated is how the browser decides which rules to apply, because multiple rules can be applied to a single element!  And because these rules could be coming from different files, style tags, or style attributes, it can sometimes be difficult to know where exactly an element is getting all of its different styles from.  Luckily, the Developer Tools have a section to help with that.  
+```css
+p.green {
+    color: green;
+}
+```
+
+Because this rule is more specific (it applies to only SOME p elements instead of all of them), it will override the red color for every p that also has a "green" class.  However, all p elements will still ALSO have their text be bold, because our new rule says nothing about changing the font weight, and so our previous rule for all p elements still applies that particular property.  
+
+## Selectors
+
+Most of the time, you'll likely end up using classes to do your styling; rarely are there styles that you want to apply to every single element of a particular type. CSS uses a dot . before a class name to denote that it's a class instead of an element.  So in our example ".green" is the selector that tells CSS to apply that rule to a class named "green".  But wait, we actually wrote "p.green"!  That's totally valid; selectors can be combined in many different ways.  The way we wrote our rule means "first select all p elements, then select the ones with a "green" class, and then apply these rules to them".  If we had written the selector as just ".green", then that rule would apply to ALL elements with the green class, not just p elements.  
+
+Another useful selector is the id selector.  CSS uses a # hashtag to denote that it's an id instead of an element.  As mentioned before, every element's id must be unique, so an id is a good way to style just a single element.  You can also select something that's only specifically nested _inside_ something else by using a descendant selector.  This selector is _very tricky_ because it's just a blank space!  It's the one place in CSS where white space DOES MATTER, so be careful with your spaces.  For example, if we had written "p .green" with a space before the dot, what we would actually be telling CSS is to look for an element with a green class that's INSIDE a p element, instead of looking for a p element that HAS a green class.  
+
+One useful property of descendant selection is that it will find something at any level inside another element; it doesn't have to just be an immediate child.  For example, looking at our puzzle above, if we were to write a rule for ".content-div .puzzle-entry", we would successfully select our .puzzle-entry div even though there are multiple other divs in between it and its ancestor .content-div.  If you only want to look for an immediate child, you can use the > angle bracket.  By doing that, a rule for ".content-div>.puzzle-entry" would fail to find anything since .puzzle-entry is not a direct child of the .content-div.  
+
+CSS also lets you write one rule that applies to multiple selectors by separating the selectors with , commas.  For example, if you wanted to write a rule that makes both p and span elements red, you'd write it like:
+
+```
+p,
+span {
+    color: red;
+}
+```
+
+Another important thing to remember is inheritance.  When you apply a rule to something, that rule will _also_ apply to _everything nested inside that element_.  That means that if you were to want to write a rule to make everything in the .content-div green in our example puzzle above, all you'd have to do is write a rule that says:
+
+```
+.content-div {
+    color: green;
+}
+```
+
+You wouldn't have to worry about making any other rules for any other specific elements or classes because the entire puzzle is contained inside that .content-div.  This can also lead to frustration when you DON'T want certain properties to be inherited though, so make sure you lay out your elements very carefully so you'll have an easy time selecting them when it comes time to style them.  
+
+Because these rules could be coming from different files, style tags, or style attributes, it can sometimes be difficult to know where exactly an element is getting all of its different styles from.  Luckily, the Developer Tools have a section to help with that.  When you first opened it, you might have noticed another section of the panel with a bunch of CSS rules.  If you click on an element in the HTML tree, that panel will tell you all the rules that are being applied to that element, in the order they're applied (which is helpful for seeing which rules are overwriting others):
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/0432d8db-2ef8-4fa2-951d-0ae52cb3d85a)
+
+Here, you can see that the p elements are getting their font type from a rule applied to the body element, their size and color from a rule on the .content-div class (with that rule overwriting the size property from the body rule), and their spacing from a rule applied specifically on p elements.  If you click on the "Computed" section of that panel instead of "Styles", it will show a handy summary of ONLY the properties that are being used on that element, as well as the size (measured in pixels) that it ended up being after all that styling was applied (note the shading colors used in that diagram are the same ones shown above on the page):
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/623915ac-c98b-4dcb-a1f9-ae07d64ecd7a)
+
+## Properties and Values
+
+Because you're going to be setting values for every property you use, you should familiarize yourself with the different units CSS uses and the range of values they accept. The first one we've already seen is color. There are actually multiple ways to specify color
 
 
 
@@ -110,7 +153,15 @@ Here are just a handful of styles you'll likely use for most of your puzzles:
 
 There are also some powerful layout-affecting properties
 
-values
+
+
+
+
+
+
+
+
+
 
 
 javascript
