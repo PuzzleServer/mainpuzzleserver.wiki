@@ -2,7 +2,7 @@ Do you normally create your puzzles in Publisher and deliver as PDF?  Are you sc
 
 # Contents
 
-* [HTML Basics](#HTML_Basics)
+* [HTML Basics](#HTML-Basics)
 
 
 
