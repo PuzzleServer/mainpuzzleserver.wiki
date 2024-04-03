@@ -3,9 +3,24 @@ Do you normally create your puzzles in Publisher and deliver as PDF?  Are you sc
 # Contents
 
 * [HTML Basics](#HTML-Basics)
-
-
-
+  * [Element list](#Element-list)
+    * [HTML metadata](#HTML-metadata)
+    * [Basic layout](#Basic-layout)
+    * [Tables](#Tables)
+    * [Text](#Text)
+    * [Multimedia](#Multimedia)
+    * [Input](#Input)
+  * [Page example](#Page-example)
+  * [Attributes](#Attributes)
+  * [CSS Overview](#CSS-Overview)
+  * [Selectors](#Selectors)
+  * [Properties and Values](#Properties-and-Values)
+    * [Content](#Content)
+    * [Boxes](#Boxes)
+    * [Fonts](#Fonts)
+  * [Advanced Layout](#Advanced-Layout)
+  * [Javascript](#Javascript)
+* [PuzzleJS](#PuzzleJS)
 
 
 
@@ -191,7 +206,7 @@ Here are the properties you're most likely to need for basic puzzles:
 * [`margin`](https://developer.mozilla.org/en-US/docs/Web/CSS/margin): Sets extra space outside of a box between it and the other contents of its parent.  This is a shorthand property; the margin on each of the 4 sides can be individually set.
 * [`padding`](https://developer.mozilla.org/en-US/docs/Web/CSS/padding): Sets extra space inside of a box between its border and its contents. This is a shorthand property; the padding on each of the 4 sides can be individually set. 
 
-### Text
+### Fonts
 * [`font-size`](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size): Sets the font size, usually to something specific in pixels.
 * [`font-style`](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style): This is how you can make text italic.
 * [`font-weight`](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight): This is how you can make text bold.
