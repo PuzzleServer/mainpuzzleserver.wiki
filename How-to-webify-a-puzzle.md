@@ -385,7 +385,7 @@ To define the puzzles, you see that the text attribute uses a combination of #,.
 PuzzleJS has been used extensively in Puzzleday 2023's puzzles, so there are many more examples there of how to use it.  And Puzzleday has been web-first since 2021, so there are many solutions for how to do something that you could likely copy and paste into your puzzle to get you 90% of the way there.  The entirety of the 2022-2024 events are stored in private repos, and [Josh Bodner](https://github.com/jbodner09) can get you access if you need to use something out of there.  Send mail to jbodner09@outlook.com to request access.  
 
 Here are some specific examples of functionality from previous puzzles that will likely be useful.  First, drag and drop, as used in this puzzle:
-![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/f9d8840b-f161-4a1a-a776-9bc084333aef)
+![wingspan](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/821dfb7b-c741-4888-9c71-227a8a604fe1)
 
 
 
