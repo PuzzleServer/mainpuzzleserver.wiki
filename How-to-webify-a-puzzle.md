@@ -197,16 +197,19 @@ Here are the properties you're most likely to need for basic puzzles:
 * [`text-wrap`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-wrap): This is how you can turn off text wrapping, for example if you want text to intentionally overflow its containing box or to be clipped.
   * To get those effects, you will likely need to set other properties as well.  For example, you'll likely need to set the [`white-space`](https://developer.mozilla.org/en-US/docs/Web/CSS/white-space) property to "nowrap", the [`text-overflow`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow) property to the desired value, and possibly also the [`word-break`](https://developer.mozilla.org/en-US/docs/Web/CSS/word-break) property to "keep-all" if you have incredibly long strings of text without any spaces that you want to overflow.
 
+## Advanced Layout
 
+There are also some powerful properties that affect the HTML layout. The first is [`position`](https://developer.mozilla.org/en-US/docs/Web/CSS/position), which has a few specific uses.  For example, if you want something on your page to be in an _exact_ position you can set it to "absolute" or "fixed", and everything else on the page won't interact with it at all.  
 
+Likely more useful is the [`display`](https://developer.mozilla.org/en-US/docs/Web/CSS/display) property.  This is how you enable more advanced layouts.  The first tricky thing though is that this property affects all of its _contents_ slightly different than how it affects how its _parent_ displays it, because it actually does both!  You'll likely find yourself using this property mostly with divs, possibly with two nested divs so that the outer one controls _just_ how it interacts with its parents, and the inner one controls _just_ the layout of its children.  
 
-There are also some powerful layout-affecting properties
-display
-grid
-flex
+Let's go back to our example.  If you look at the table, you'll see a couple of divs that have no other content than just the table:
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/ce46d8e0-2989-44de-8833-79167a2a7739)
 
+Why did we do that?  Well, that's how we got the table centered.  You see that the outer div actually has a class called "center"; the only thing it does is set the text-align to "center", which means all of its children _should_ be centered.  However, on its own, a table just doesn't want to center itself like that.  If we set the inner div with the class "wrapper" to its default display type of "block", you'll see that it takes up all the width available on the line, which is what we expect of a default div based on what we said above:
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/39b8e07f-eb45-4761-9d37-e7c2b9d8fdf6)
 
-
+So instead, our wrapper actually has an "inline" value (in this case, "inline-block" specifically).  This makes the content take up only its actual width, which you can see by the blue highlighting in the first image being only the width of the table, whereas in the second "block" image, the highlighting also includes all the space to the right of the table.  Thus, we come to our first rule of thumb:  use the display value "block" when you want something to be on its own line, and "inline" if not.  
 
 
 
