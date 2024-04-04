@@ -22,6 +22,9 @@ Do you normally create your puzzles in Publisher and deliver as PDF?  Are you sc
   * [Javascript](#Javascript)
 * [PuzzleJS](#PuzzleJS)
 * [Past event libraries](#Past-event-libraries)
+  * [Drag and Drop](#Drag-and-Drop)
+  * [Line Drawing](#Line-Drawing)
+  * [Cursor Handling](#Cursor-Handling)
 
 
 
@@ -383,6 +386,8 @@ To define the puzzles, you see that the text attribute uses a combination of #,.
 
 PuzzleJS has been used extensively in Puzzleday 2023's puzzles, so there are many more examples there of how to use it.  And Puzzleday has been web-first since 2021, so there are many solutions for how to do something that you could likely copy and paste into your puzzle to get you 90% of the way there.  The entirety of the 2022-2024 events are stored in private repos, and [Josh Bodner](https://github.com/jbodner09) can get you access if you need to use something out of there.  Send mail to jbodner09@outlook.com to request access.  
 
+## Drag and Drop
+
 Here are some specific examples of functionality from previous puzzles that will likely be useful.  First, drag and drop, as used in this puzzle:
 ![wingspan](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/821dfb7b-c741-4888-9c71-227a8a604fe1)
 
@@ -465,11 +470,177 @@ Yup, that's all the code needed for basic drag and drop!  The full puzzle also s
 
 Specifically, when the page loads, the Javascript loops through every slot, and it adds two event listeners:  one for when you're dragging a card over it but haven't released the mouse, which just updates the visuals, and another for when you drop the card to remove it from the old slot and put it in the new one.  It also adds two event listeners to every card, which you can see is just a direct child of some of the slots according to the HTML.  Those listeners are for when you start a drag, which updates the visual and also saves which card you're moving into a temporary variable (that's the only way to safely remove it from the old slot when the drag is finished without accidentally deleting it), and for when you finish a drag to clear that variable.  
 
+## Line Drawing
+
+This puzzle uses SVG to draw lines between points that a user clicks on (including a preview of where the line will go before it's complete):
+![monopoly](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/12c5f0e0-021d-42a6-aebe-ec89ac754072)
+
+And here's how it was done:
+```html
+<html lang="en-us">
+    ...
+    <script>
+        var lines = [];
+        var saved = null;
+
+        function getElementCenterX(element) {
+            const rect = element.getBoundingClientRect();
+            return rect.left + rect.width / 2 + window.pageXOffset;
+        }
+
+        function getElementCenterY(element) {
+            const rect = element.getBoundingClientRect();
+            return rect.top + rect.height / 2 + window.pageYOffset;
+        }
+
+        function createLine(fromId, toId) {
+            const fromElement = document.getElementById(fromId);
+            const toElement = document.getElementById(toId);
+            const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+
+            line.setAttribute("x1", getElementCenterX(fromElement));
+            line.setAttribute("y1", getElementCenterY(fromElement));
+            line.setAttribute("x2", getElementCenterX(toElement));
+            line.setAttribute("y2", getElementCenterY(toElement));
+            line.setAttribute("stroke", "black");
+
+            return line;
+        }
+
+        function selectItem(li) {
+            var id = li.querySelectorAll("a")[0].id;
+            if (saved === null) {
+                saved = id; // start the draw
+            }
+            else if (saved == id) {
+                saved = null; // cancel the draw
+            }
+            else {
+                // finish the draw and reset saved
+                lines.push([saved, id]);
+                saved = null;
+            }
+
+            redrawLines();
+        }
+
+        function redrawLines(tempId = null) {
+            // Clear the svg layer 
+            const svgLayer = document.getElementById("svg-overlay");
+            svgLayer.innerHTML = "";
+
+            // Draw all the permanent lines
+            for (let i = 0; i < lines.length; i++) {
+                line = createLine(lines[i][0], lines[i][1]);
+                svgLayer.appendChild(line);
+            }
+
+            // Draw the temporary line if necessary
+            if (tempId != null && tempId != saved) {
+                line = createLine(saved, tempId);
+                line.setAttribute("stroke", "red");
+                svgLayer.appendChild(line);
+            }
+
+            // Highlight the currently selected entry
+            lis = document.querySelectorAll("li.item");
+            for (let i = 0; i < lis.length; i++) {
+                if (saved !== null && lis[i].querySelector("#" + saved)) lis[i].style.color = "red";
+                else lis[i].style.color = "black";
+            }
+        }
+
+        window.onload = function() {
+            var itemlis = document.querySelectorAll("li.item");
+            for (let i = 0; i < itemlis.length; i++) {
+                // For the lis in the two columns
+                itemlis[i].addEventListener("click", (e) => {
+                    selectItem(itemlis[i]);
+                });
+                itemlis[i].addEventListener("mouseenter", (e) => {
+                    if (saved !== null) redrawLines(itemlis[i].querySelectorAll("a")[0].id);
+                });
+                itemlis[i].addEventListener("mouseleave", (e) => {
+                    if (saved !== null) redrawLines(); // No temp connection
+                });
+            }
+        }
+    </script>
+</head>
+<body>
+...
+    <div class="content-div">
+        ...
+        <div class="table-container">
+            <table>
+              <tr>
+                <td class="left-column">
+                    <ul title="Left Column">
+                        <li class="item" tabindex="0">Ailuro- <a id="a1">&#x2022;</a></li>
+                        <li class="item">Astro- <a id="a2">&#x2022;</a></li>
+                        <li class="item">Biblio- <a id="a3">&#x2022;</a></li>
+                        <li class="item">Helio- <a id="a4">&#x2022;</a></li>
+                        <li class="item">Hippo- <a id="a5">&#x2022;</a></li>
+                        <li class="item">Ornitho- <a id="a6">&#x2022;</a></li>
+                        <li class="item">Pyro- <a id="a7">&#x2022;</a></li>
+                        <li class="item">Thalasso- <a id="a8">&#x2022;</a></li>
+                        <li class="item">Xeno- <a id="a9">&#x2022;</a></li>
+                    </ul>
+                </td>
+                <td class="middle-column"><img src="Letters.png" alt="This is a grid of scattered Greek letters. This portion of the puzzle will require a sighted teammate."/></td>
+                <td class="right-column">
+                    <ul title="Right Column">
+                        <li class="item" tabindex="0"><a id="b1">&#x2022;</a> -drome</li>
+                        <li class="item"><a id="b2">&#x2022;</a> -latry</li>
+                        <li class="item"><a id="b3">&#x2022;</a> -machy</li>
+                        <li class="item"><a id="b4">&#x2022;</a> -nomics</li>
+                        <li class="item"><a id="b5">&#x2022;</a> -phagy</li>
+                        <li class="item"><a id="b6">&#x2022;</a> -polis</li>
+                        <li class="item"><a id="b7">&#x2022;</a> -pter</li>
+                        <li class="item"><a id="b8">&#x2022;</a> -saur</li>
+                        <li class="item"><a id="b9">&#x2022;</a> -thermic</li>
+                    </ul>
+                </td>
+              </tr>
+            </table>
+        </div> <!-- table-container -->
+        ...
+<svg class="online-only" id="svg-overlay" width="10000" height="10000"></svg>
+</body>
+</html>
+```
+
+[SVG](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Introduction) is a markup language structured the same as HTML, except SVG is used to create images instead of webpages.  These sorts of images can be zoomed in and scaled up infinitely without ever losing detail or resolution because they aren't saving individual pixel data; instead, they're essentially a bunch of instructions for _how_ to draw that image.  SVG is therefore very useful for constructing images programmatically by having Javascript create all the necessary SVG elements and put them together.  
+
+The text on the sides are made out of lists, which is how the browser can easily tell when something is hovering over it.  In fact, Javascript isn't even necessary for that part!  CSS includes "pseudo-classes", which are pre-defined classes based on an element's current state.  There are classes for when an element is in focus (often useful for accessibility reasons), if it's the first or last child of its parent, and many more.  In this case, it's using the [`hover`](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover) class to make the text bold when it's being hovered over.  It also changes the mouse cursor to the hand.  
+
+The image in the middle is just a regular image, but superimposed on top of all of this is an initially blank svg element.  The full puzzle contains extra functionality than is shown here, including support for keyboarding, and automatic resizing of the lines the user draws if the window resizes, which is important since the lines are using coordinates based on specific positions on the page, and a change in window size may change the coordinates where elements of the page are.  
+
+The actual drawing is also done a little differently than how it appears based on user interactions.  Starting at the top of the code, the first 3 functions create a new SVG line element.  The line's exact position is based on the location of the items that were clicked on, since HTML and Javascript have the ability to know exactly _where_ on a page something is.  That line is just code at this point though; it doesn't actually show up on the screen yet.  
+
+The next function gets us a little closer though.  This function uses the "saved" variable to keep track of the current line drawing state.  If nothing is clicked on, then nothing is saved.  If something has already been clicked on and we click it again, we cancel the draw.  And if something has already been clicked on and we click something else, we save those two points as a pair in the "lines" variable.  That variable is actually a list of all the lines that have been drawn (how do we undraw a line?  It doesn't look like the code lets you as shown here since nothing ever removes pairs from that list!)
+
+Finally, at the end of that function, we call the next function to redraw all lines.  This function actually clears out _everything_ that was previously drawn on the SVG, loops through the list of lines, and then for every pair of points in that list, uses the previously unused function to create a new SVG line and then adds that line to the main SVG element.  It does this every time a new line is drawn.  You'll notice that it also does something fancy and highlights the preview of the in-progress line in red (it determines this by seeing which point is currently using the "saved" variable for the in-progress line) as well as the list item it started from.  
+
+Finally, when the page first loads, we have to add all these click and hover functions to the list items (although in this case, because we need to also do something when the mouse _stops_ hovering, we use the mouseenter and mouseleave functions).  A keen eye will notice that there's actually a tiny bullet point that's a child of every list item and _that's_ the actual element used to determine the line drawing coordinates.  It's a very clever way to structure the HTML to make the line drawing look much cleaner, since no matter where you click on the text, the line will always instead be drawn from that tiny bullet point.  You may also notice that there's absolutely no differentiation between points on different sides of the image; that means that you're perfectly capable of drawing a line between two points on the same side.  
+
+# Cursor Control
+
+Another thing you may want to do is limit players to only a single character per text box, but then have the cursor automatically move to the next box so that it acts just like they're typing into a limitless field:
+![hearts](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/8d79ff58-a866-45ad-924b-ceda09ea31e9)
+
+```html
+
+```
 
 
 
 
 
+
+
+
+printing
 
 
 
