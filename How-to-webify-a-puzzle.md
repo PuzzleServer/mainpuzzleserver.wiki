@@ -624,16 +624,121 @@ Finally, at the end of that function, we call the next function to redraw all li
 
 Finally, when the page first loads, we have to add all these click and hover functions to the list items (although in this case, because we need to also do something when the mouse _stops_ hovering, we use the mouseenter and mouseleave functions).  A keen eye will notice that there's actually a tiny bullet point that's a child of every list item and _that's_ the actual element used to determine the line drawing coordinates.  It's a very clever way to structure the HTML to make the line drawing look much cleaner, since no matter where you click on the text, the line will always instead be drawn from that tiny bullet point.  You may also notice that there's absolutely no differentiation between points on different sides of the image; that means that you're perfectly capable of drawing a line between two points on the same side.  
 
-# Cursor Control
+## Cursor Control
 
 Another thing you may want to do is limit players to only a single character per text box, but then have the cursor automatically move to the next box so that it acts just like they're typing into a limitless field:
 <br>![hearts](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/8d79ff58-a866-45ad-924b-ceda09ea31e9)
 
 ```html
-
+...
+    <script>
+        // Move cursor automatically between fields
+        document.addEventListener("DOMContentLoaded", () => {
+            let blanks = document.getElementsByTagName("input");
+            for (let blank of blanks) {
+                blank.addEventListener("keydown", (e) => {
+                    if ((e.key == "Backspace") || (e.key == "Delete") || (e.key == "ArrowLeft") || (e.key == "ArrowRight")) {
+                        e.preventDefault();
+                    }
+                    else if (blank.value.length == 1) {
+                        findNextBlank(blank, 1);
+                    }
+                });
+                blank.addEventListener("keyup", (e) => { 
+                    if ((e.key == "Backspace") && (blank.value.length == 0)) {
+                        findPreviousBlank(blank, 1);
+                    }
+                    else if ((e.key == "Backspace") && (blank.value.length == 1) && (blank.selectionStart == 1)) {
+                        blank.value = "";
+                    }
+                    else if ((e.key == "Backspace") && (blank.value.length == 1) && (blank.selectionStart == 0)) {
+                        findPreviousBlank(blank, 1);
+                    }
+                    else if ((e.key == "Delete") && (blank.value.length == 0)) {
+                        findNextBlank(blank, 0);
+                    }
+                    else if ((e.key == "Delete") && (blank.value.length == 1) && (blank.selectionStart == 0)) {
+                        blank.value = "";
+                    }
+                    else if ((e.key == "Delete") && (blank.value.length == 1) && (blank.selectionStart == 1)) {
+                        findNextBlank(blank, 0);
+                    }
+                    else if ((e.key == "ArrowLeft") && (blank.value.length == 0)) { 
+                        findPreviousBlank(blank, 1);
+                    }
+                    else if ((e.key == "ArrowLeft") && (blank.value.length == 1) && (blank.selectionStart == 1)) {
+                        blank.selectionStart = 0;
+                        blank.selectionEnd = 0;
+                    }
+                    else if ((e.key == "ArrowLeft") && (blank.value.length == 1) && (blank.selectionStart == 0)) {
+                        findPreviousBlank(blank, 1);
+                    }
+                    else if ((e.key == "ArrowRight") && (blank.value.length == 0)) {
+                        findNextBlank(blank, 1);
+                    }
+                    else if ((e.key == "ArrowRight") && (blank.value.length == 1) && (blank.selectionStart == 0)) {
+                        blank.selectionStart = 1;
+                        blank.selectionEnd = 1;
+                    }
+                    else if ((e.key == "ArrowRight") && (blank.value.length == 1) && (blank.selectionStart == 1)) {
+                        findNextBlank(blank, 1);
+                    }
+                    else if (blank.value.length == 1) {
+                        findNextBlank(blank, 1);
+                    }
+                });
+            }
+            function findPreviousBlank (currentBlank, position) {
+                if (currentBlank.previousElementSibling !== null) {
+                    currentBlank.previousElementSibling.focus()
+                    currentBlank.previousElementSibling.selectionStart = position; 
+                }
+                else { // If we're in the last word of the set
+                    if (currentBlank.parentElement.classList == currentBlank.parentElement.parentElement.lastElementChild.classList) {
+                        const previousBlank = currentBlank.parentElement.parentElement.firstElementChild.lastElementChild;
+                        previousBlank.focus();
+                        previousBlank.selectionStart = position; 
+                    }
+                }
+            }
+            function findNextBlank (currentBlank, position) {
+                if (currentBlank.nextElementSibling !== null) {
+                    currentBlank.nextElementSibling.focus();
+                    currentBlank.nextElementSibling.selectionStart = position; 
+                }
+                else { // If we're in the first word of the set
+                    if (currentBlank.parentElement.classList == currentBlank.parentElement.parentElement.firstElementChild.classList) {
+                        const nextBlank = currentBlank.parentElement.parentElement.lastElementChild.firstElementChild;
+                        nextBlank.focus();
+                        nextBlank.selectionStart = position; 
+                    }
+                }
+            }
+        });
+    </script>
+</head>
+<body>
+<div class="page-div">
+    ...
+        <ol>
+            <li>When Snow White's friends get into a fight, it's a 
+                <span class="word input1-1">
+                    <input class="blank" autocomplete="off" maxlength="1"></input>&nbsp;
+                    <input class="blank" autocomplete="off" maxlength="1"></input>&nbsp;
+                    <input class="blank" autocomplete="off" maxlength="1"></input>&nbsp;
+                    <input class="blank" autocomplete="off" maxlength="1"></input>&nbsp;
+                    <input class="blank" autocomplete="off" maxlength="1"></input>
+                </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <span class="word input1-2">
+                    <input class="heart" autocomplete="off" maxlength="1"></input>&nbsp;
+                    <input class="heart" autocomplete="off" maxlength="1"></input>&nbsp;
+                    <input class="heart" autocomplete="off" maxlength="1"></input>
+                </span>.
+            </li>
+    ...
 ```
 
-
+This might actually be _more_ complicated than you were expecting!  
 
 
 
