@@ -630,6 +630,7 @@ Another thing you may want to do is limit players to only a single character per
 <br>![hearts](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/8d79ff58-a866-45ad-924b-ceda09ea31e9)
 
 ```html
+<head>
 ...
     <script>
         // Move cursor automatically between fields
@@ -738,9 +739,13 @@ Another thing you may want to do is limit players to only a single character per
     ...
 ```
 
-This might actually be _more_ complicated than you were expecting!  
+This might actually be _more_ complicated than you were expecting!  Part of that is because we're actually overwriting the default behavior of some of the keyboard keys, so we need to account for _every_ possibility that would normally be handled automatically, and part of it is because we've broken up this series of inputs into two separate spans, since they're two different words.  On the plus side, that means they can wrap onto the next line easily, but it does unfortunately mean we need to have extra logic for the cursor to jump between the two spans.  
 
+Conceptually this is pretty simple though:  we're only using two events (keyup and keydown), and the only special keys we're handling ourselves are backspace, delete, and the arrow keys to move back and forth.  The maximum input length is actually enforced in the HTML, so the Javascript can safely assume that it will only ever have 0 or 1 character in the box at any time.  For users, this means that if you're at the end of a sentence and you keep typing, then that typing will just be ignored because there's nowhere else to put it.  
 
+The spacing between the inputs is our first example of an escape character, in this case for a blank space.  Normally, HTML collapses all white space in source files down to a single visible space, even if you had tons of blank lines in your file.  This specific escape character is for a "non-breaking space", which won't be collapsed if multiple are used in a row, which you can see is exactly how we put the space between the two input sections.  It's not the most elegant solution, but it works!  
+
+In the keydown function, 
 
 
 
