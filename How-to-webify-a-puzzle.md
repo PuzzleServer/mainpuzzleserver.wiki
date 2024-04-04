@@ -473,7 +473,7 @@ Specifically, when the page loads, the Javascript loops through every slot, and 
 ## Line Drawing
 
 This puzzle uses SVG to draw lines between points that a user clicks on (including a preview of where the line will go before it's complete):
-![monopoly](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/12c5f0e0-021d-42a6-aebe-ec89ac754072)
+<br>![monopoly](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/12c5f0e0-021d-42a6-aebe-ec89ac754072)
 
 And here's how it was done:
 ```html
@@ -627,7 +627,7 @@ Finally, when the page first loads, we have to add all these click and hover fun
 # Cursor Control
 
 Another thing you may want to do is limit players to only a single character per text box, but then have the cursor automatically move to the next box so that it acts just like they're typing into a limitless field:
-![hearts](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/8d79ff58-a866-45ad-924b-ceda09ea31e9)
+<br>![hearts](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/8d79ff58-a866-45ad-924b-ceda09ea31e9)
 
 ```html
 
