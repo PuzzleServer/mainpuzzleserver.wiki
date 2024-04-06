@@ -25,7 +25,7 @@ Do you normally create your puzzles in Publisher and deliver as PDF?  Are you sc
   * [Drag and Drop](#Drag-and-Drop)
   * [Line Drawing](#Line-Drawing)
   * [Cursor Handling](#Cursor-Handling)
-
+  * [Printing](#Printing)
 
 
 
@@ -745,17 +745,142 @@ Conceptually this is pretty simple though:  we're only using two events (keyup a
 
 The spacing between the inputs is our first example of an escape character, in this case for a blank space.  Normally, HTML collapses all white space in source files down to a single visible space, even if you had tons of blank lines in your file.  This specific escape character is for a "non-breaking space", which won't be collapsed if multiple are used in a row, which you can see is exactly how we put the space between the two input sections.  It's not the most elegant solution, but it works!  
 
-In the keydown function, 
+In the keydown function, we prevent the default behavior for the special keys using a function aptly called "preventDefault".  Otherwise, we check to see if there's already a character in the box we're trying to type in and will move the cursor to the next box if there is one.  The custom functions to find the next available box make a lot of assumptions, mainly that that box will be empty!  If it's not, the cursor will move to the next box after that one thanks to another call to find the next box in the keyup function, but that's it, so if more than 1 box is filled after the one that's typed in, the user will have to do more work to move the cursor to the next available empty box.  
+
+And in the meantime, the existing characters in the box will be preserved if the user tries to type in a filled box, which could be desirable, but also could NOT be, depending on the user.  Another behavior that isn't implemented is what happens if the backspace key is held down; to delete multiple characters the user has to hit the key multiple times, even though holding a letter key will fill it in ALL the boxes since the letter keys still have their default behavior.  There's also no special consideration for modifier keys, like holding shift, when handling the special keys, since that will sometimes reverse the direction of a user's actions.  
+
+One thing that might be surprising when looking at the keydown and keyup functions is that, because the default behavior is only overwritten for a few keys, that those few keys are the ONLY things mentioned in those functions!  That means that when typing normal letters, you might think those functions do nothing, but that's not the case.  Since every key typed fires BOTH a keydown and keyup event, the keydown is what puts the letter in the box, but the keyup function is actually responsible for moving the cursor since the box will now be filled.  Cursor placement within the box is also handled in a slightly less straightforward-than-expected way by using a function responsible for _selections_, since there's no function available just for cursor _placement_.  
+
+## Printing
+
+Even though the whole point of making puzzles into webpages is to reduce the need for users to print them, it's not a bad idea to make sure that if somebody WANTS to print, that it will still look nice:  nothing runs off the side of the page, it takes up a reasonable number of pages, etc.  Setting some reasonable CSS rules makes a good start:  
+
+```css
+@page {
+  margin: 0in;
+}
+
+.header-div {
+  position: absolute;
+  display: grid;
+  grid-template-columns: 540px 200px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-left: 0.5in;
+  margin-top: 10px;
+  text-align: left;
+  text-transform: uppercase;
+  grid-column: 1;
+}
+
+.byline-div {
+  font-size: 14px;
+  line-height: 48px;
+  margin: 0px;
+  text-align: right;
+  grid-column: 2;
+}
+
+.content-div {
+  padding: 1in 0.5in 0in 0.5in;
+  border: none;
+}
+```
+
+For the puzzle template used on the puzzles above, you can see that we're setting our own page margin for the printer, but then making sure the puzzle content is pushed away from the sides enough that it won't get cut off.  These rules are used INSTEAD of ones for the screen if they're either linked with a media attribute like `<link rel="stylesheet" href="../../resources/puzzle-print-styles.css" media="print">` or are put inside an `@media print {}` rule in your CSS code, as seen below.  The title is also placed slightly different on printed puzzles than on the screen:  it's put at the top of the page on the left, with the author's name to the right.  It shows the power of those layout CSS properties!  
+
+This puzzle has a two column layout on the web, with some interactivity as evidenced by the buttons:
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/04efd1ad-0c34-4f30-ad64-c2f4ef0e278d)
+
+In addition to the CSS rules mentioned above that all of these puzzles use to style the template (as well as others omitted because they aren't relevant to this example), this puzzle has rules for styling its specific content as well:
+```html
+<html lang="en-us">
+<meta charset="utf-8" />
+<head>
+    ...
+    <style>
+        ...
+        .island {
+            background-color: yellow;
+        }
+        @media print {
+            ...
+            h4 {
+                page-break-before: always;
+            }
+            .island {
+                background-color: #FFFFFF;
+            }
+            @page {
+                margin-top: 1in;
+            }
+            @page:first {
+                margin-top: 0in;
+            }
+            .page-num {
+                position: absolute;
+                font-size: 12px;
+                text-align: right;
+                bottom: 50;
+                right: 50;
+            }
+            .page2 {
+                bottom: -910;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-div">
+    <div class="header-div">
+        ...
+    </div>
+    <div class="content-div">
+        <div class="direction-area">
+            <div class="direction-text">
+                <p>Help Pikachu...
+            </div>
+            <table>
+                ...
+            </table>
+            <br/ class="online-only">
+            <div class="center online-only">
+                <input id="gridbutton" class="online-only" type="button" value="Turn on region lines" data-status="off"></input>
+                <br/ class="online-only">
+                <br/ class="online-only">
+                <br/ class="online-only">
+                <input id="undobutton" class="online-only" type="button" value="Undo"></input>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input id="redobutton" class="online-only" type="button" value="Redo"></input>
+            </div>
+        </div>
+        <br/ class="online-only">
+        <div class="print-only page-num">Page 1 of 2</div>
+        <h4></h4>
+        
+        <table>
+            ...
+        </table>
+        <div class="print-only page-num page2">Page 2 of 2</div>
+    </div>
+</div>
+</body>
+</html>
+```
+
+And when printed, it ends up like this:
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/9764b19b-7a87-4c00-812b-2d62e47a97fe)
+
+The first thing you'll notice is that, just like there are things that don't appear when printed, there is also a message that doesn't appear online, thanks to a mirrored CSS rule in an `@media screen {}` block.  
 
 
 
 
-printing
+
+
 
 
 
 examples (picture this 2023, yahtzee 2023, tic-tac-toe 2023, scene it 2023)
 entirety of css and resize files, example puzzle
-
-# Appendix
-
