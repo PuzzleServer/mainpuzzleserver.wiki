@@ -26,6 +26,17 @@ Do you normally create your puzzles in Publisher and deliver as PDF?  Are you sc
   * [Line Drawing](#Line-Drawing)
   * [Cursor Handling](#Cursor-Handling)
   * [Printing](#Printing)
+* [Example puzzles](#Example-puzzles)
+  * [Picture This](#Picture-This)
+  * [Tic-Tac-Toe](#Tic-Tac-Toe)
+  * [Scene It!](#Scene-It!)
+  * [Yahtzee](#Yahtzee)
+
+
+
+
+
+
 
 
 
@@ -872,15 +883,779 @@ In addition to the CSS rules mentioned above that all of these puzzles use to st
 And when printed, it ends up like this:
 ![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/9764b19b-7a87-4c00-812b-2d62e47a97fe)
 
-The first thing you'll notice is that, just like there are things that don't appear when printed, there is also a message that doesn't appear online, thanks to a mirrored CSS rule in an `@media screen {}` block.  
+The first thing you'll notice is that, just like there are things that don't appear when printed, there is also a message that doesn't appear online, thanks to a mirrored CSS rule in an `@media screen {}` block.  There's also been some tweaking done to the size of the text and the play grid on the second page, as well as the removal of the colored background in the play grid.  Background removal isn't just good for saving ink, it also increases readability because of the increased contrast.  
+
+The next interesting thing is that the first page has a different margin than subsequent ones in order to put the title in the first page's margin.  This is trivial to do thanks to a pseudo-class.  There's also an easy way to specify exactly _where_ the next page should start thanks to the page-break-before property.  In this case, it's set on an element that isn't used for anything else in the puzzle.  The page numbers are manually placed just like the title, and unfortunately don't enumerate automatically, although with only a couple of pages, it's luckily not that hard to keep track of.  
+
+# Example puzzles
+
+Now that we've seen quite a few puzzles, let's think through how we'd go about constructing them from scratch.  
+
+## Picture This
+
+```html
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Picture This - Microsoft Intern Puzzleday 2023</title>
+    <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/pd2023/base-styles.css">
+    <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/pd2023/print-styles.css" media="print">
+    <script type="text/javascript" src="https://puzzlehunt.azurewebsites.net/js/pd2023/resize.js"></script>
+    <link rel="stylesheet" href="../../resources/puzzle.css"/>
+    <script type="text/javascript" src="../../resources/puzzle.js"></script>
+    <style>
+        .puzzle-entry .cell { height: 133px; width: 130px; }
+        .puzzle-entry .cell.used { background-color: #ff00ff40; }
+        .puzzle-entry .cell use { display: none; }
+        .center { text-align: center; }
+        .wrapper { display: inline-block; }
+        .puzzle { 
+            margin: 0px; 
+            width: 780px; 
+            height: 800px;
+            background-image: url(picture-this.png); 
+            background-size: contain; 
+            background-repeat: no-repeat
+        }
+        @media print { .header-div div.has-dc { margin-top: 13px; margin-right: 6px; } p { font-size: 13px; }}
+    </style>
+</head>
+<body>
+<div class="page-div">
+    <div class="header-div">
+        <h1>
+            Picture This
+            <div class="byline-div">
+                Dana Young
+                
+                <div class="has-dc" title="Data Confirmation checks are available for this puzzle."></div>
+            </div>
+        </h1>
+
+        <div class="divider-div">
+        </div>
+    </div>
+    <div class="content-div">
+        <p>12 tabletop games are phonetically hidden in the grid below.</p>
+        <p>Each picture represents one syllable; some pictures are used more than once.</p>
+        <p>Each game is 2 or more pictures in length, and in a straight line horizontal, vertical, diagonal, forwards, or backwards.</p>
+        <p>The answer is a 13th game, made from the leftover pictures in reading order.</p>
+        <div class="center">
+            <div class="wrapper">
+                <div class="puzzle">
+                    <div class="puzzle-entry" data-show-commands="true" data-mode="notext" data-text="6x6" data-fill-classes="unused used"></div>
+                </div>
+            </div>
+        </div>
+        <br />
+        <br />
+    </div>
+</div>
+</body>
+</html>
+```
+
+First of all, you can see that we've no longer omitted any of the template items, so there's a lot more stuff in the head element.  The only ones you really need to worry about are the title, style, and script if there is any, which for this puzzle there's not, besides the linked ones.  The CSS files for the screen and print templates, the resize script that's used when embedding the puzzle on our site, and the PuzzleJS files will be the same for every puzzle, other than their paths, which for future events will all be relative links like the PuzzleJS files because they'll all live in the Shared Resources.  
+
+The style for this puzzle is pretty simple besides what we've already gone over.  The grid cells are sized to line up with the image, and special care was taken to line up the Data Confirmation icon when printing, likely because of a bug or deficiency with the print template.  If we had instead just used individual img elements inside each of the table cells (or background-image properties on each cell), it not only would have been more code, it also would have been more work to prepare the bunch of individual images.  
+
+## Tic-Tac-Toe
+
+How about the Tic-Tac-Toe puzzle?  This is what it looks like in its almost-entirety:
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/263951c5-aeda-4822-b076-db55f5da509b)
+
+```html
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--change title-->
+    <title>Tic-Tac-Toe - Microsoft Intern Puzzleday 2023</title>
+    <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/pd2023/base-styles.css">
+    <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/pd2023/print-styles.css" media="print">
+    <script type="text/javascript" src="https://puzzlehunt.azurewebsites.net/js/pd2023/resize.js"></script>
+    <!--add necessary page-specific styles-->
+    <style>
+        .columns {
+            display: grid;
+            grid-template-columns: 0.25fr 0.25fr 0.25fr 0.25fr;
+            gap: 5px;
+        }
+        .column {
+            text-align: center;
+            min-width: 280px;
+        }
+        table {
+            border-collapse: collapse;
+        }
+        td {
+            width: 30px;
+            height: 30px;
+            border: 0px solid black;
+            font-size: 20px;
+            text-align: center;
+            vertical-align: middle;
+            user-select: none;
+        }
+        td.b-top {
+            border-top: 1px solid black;
+        }
+        td.b-right {
+            border-right: 1px solid black;
+        }
+        td.b-bottom {
+            border-bottom: 1px solid black;
+        }
+        td.b-left {
+            border-left: 1px solid black;
+        }
+        td.highlighted {
+            background-color: yellow;
+        }
+        .instruction {
+            display: grid;
+            grid-template-rows: 75px 75px;
+            gap: 10px;
+        }
+        .text {
+            text-align: left;
+        }
+        .dot {
+            background-image: url("data:image/svg+xml,%3Csvg%20width%3D%2230%22%20height%3D%2230%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2215%22%20cy%3D%2215%22%20r%3D%223%22%20stroke%3D%22black%22%20fill%3D%22black%22%20stroke-width%3D%221%22%2F%3E%0A%3C%2Fsvg%3E");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        input {
+            border: 0px solid black;
+            width: 28px;
+            height: 28px;
+            text-align: center;
+            font-size: 20px;
+            text-transform: uppercase;
+            cursor: pointer;
+            color: magenta;
+        }
+        input:focus {
+            outline: none;
+        }
+        @media print {
+            .instruction {
+                font-size: 12px;
+            }
+            .column {
+                min-width: 180px;
+            }
+        }
+    </style>
+    <script>
+        // Prompt before leaving the page to prevent data loss
+        window.addEventListener("beforeunload", (e) => {
+            e.preventDefault();
+            e.returnValue = "";
+        });
+    </script>
+</head>
+<body>
+<div class="page-div">
+    <div class="header-div">
+        <!--change h1-->
+        <h1>
+            Tic-Tac-Toe
+            <!--change div content-->
+            <div class="byline-div">
+                Jacob Harmon
+            </div>
+        </h1>
+
+        <div class="divider-div">
+        </div>
+    </div>
+    <!--change div content-->
+    <div class="content-div">
+        <div>Help X make the best next move. Their goal is to win, and not to lose! <span class="online-only">This puzzle will not save your state if you leave it, but it will warn you before you leave.</span></div>
+        <h3>Rules of Tic-Tac-Toe:</h3>
+        <div class="columns">
+            <div class="column">
+                <div class="instruction">
+                    <div class="text"></div>
+                    <div class="table">
+                        <table>
+                            ...
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="column">
+                <div class="instruction">
+                    <div class="text">Players X and O take turns adding their symbols to empty spaces in the grid.</div>
+                    <div class="table">
+                        <table>
+                            ...
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="column">
+                <div class="instruction">
+                    <div class="text">When one player gets 3 of their symbols in a row (horizontally, vertically, or diagonally), they win.</div>
+                    <div class="table">
+                        <table>
+                            ...
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="column">
+                <div class="instruction">
+                    <div class="text">If the grid is filled without either player getting 3 in a row, the game is a draw.</div>
+                    <div class="table">
+                        <table>
+                            ...
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br />
+        <h3>Puzzle:</h3>
+        <div class="columns">
+            <div class="column">
+                <table>
+                    <tr>
+                        <td class="b-right b-bottom"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-right b-bottom b-left"><input class="dot" autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-bottom b-left">O</td>
+                    </tr>
+                    <tr>
+                        <td class="b-top b-right b-bottom"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-right b-bottom b-left">O</td>
+                        <td class="b-top b-bottom b-left"><input autocomplete="off" maxlength="1"></input></td>
+                    </tr>
+                    <tr>
+                        <td class="b-top b-right"><input class="dot" autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-right b-left">X</td>
+                        <td class="b-top b-left">X</td>
+                    </tr>
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+            </div>
+            <div class="column">
+                <table>
+                    <tr>
+                        <td class="b-right b-bottom">X</td>
+                        <td class="b-right b-bottom b-left"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-bottom b-left"><input class="dot" autocomplete="off" maxlength="1"></input></td>
+                    </tr>
+                    <tr>
+                        <td class="b-top b-right b-bottom">O</td>
+                        <td class="b-top b-right b-bottom b-left">X</td>
+                        <td class="b-top b-bottom b-left"><input autocomplete="off" maxlength="1"></input></td>
+                    </tr>
+                    <tr>
+                        <td class="b-top b-right">O</td>
+                        <td class="b-top b-right b-left"><input class="dot" autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-left"><input autocomplete="off" maxlength="1"></input></td>
+                    </tr>
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+            </div>
+            <div class="column">
+                <table>
+                    <tr>
+                        <td class="b-right b-bottom">X</td>
+                        <td class="b-right b-bottom b-left"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-bottom b-left">O</td>
+                    </tr>
+                    <tr>
+                        <td class="b-top b-right b-bottom">X</td>
+                        <td class="b-top b-right b-bottom b-left"><input class="dot" autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-bottom b-left">O</td>
+                    </tr>
+                    <tr>
+                        <td class="b-top b-right"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-right b-left"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-left"><input class="dot" autocomplete="off" maxlength="1"></input></td>
+                    </tr>
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+            </div>
+            <div class="column">
+                <table>
+                    <tr>
+                        <td class="b-right b-bottom"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-right b-bottom b-left">X</td>
+                        <td class="b-bottom b-left">O</td>
+                    </tr>
+                    <tr>
+                        <td class="b-top b-right b-bottom"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-right b-bottom b-left">O</td>
+                        <td class="b-top b-bottom b-left">X</td>
+                    </tr>
+                    <tr>
+                        <td class="b-top b-right"><input class="dot" autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-right b-left"><input autocomplete="off" maxlength="1"></input></td>
+                        <td class="b-top b-left"><input class="dot" autocomplete="off" maxlength="1"></input></td>
+                    </tr>
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+                <br />
+                <br />
+                <table>
+                    ...
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
+```
+
+The table contents aren't important since they're just part of the puzzle, but a few of them are left just to see how the styling was done.  First, you can see that this uses a pretty hard-coded column layout, so the columns won't shrink too much beyond what's shown here.  The only reason for this was so that the text at the top wouldn't wrap onto too many lines, which then wasted space below it for the shorter instruction columns.  
+
+Each grid also could have been done with divs, but instead it was done using tables.  Since tables have collapsible borders, that ended up looking better than thicker borders that divs would have.  PuzzleJS also wasn't used here since at the time, it only supported borders on all 4 sides or a cell or none at all.  One interesting detail is that the dots on the table aren't text bullet points.  In order to allow typing on the same space as a dot, they were instead done using a background image.  In this case, it's a simple filled circle using SVG, and the entirety of the SVG file is embedded right there in the CSS property!  
+
+This puzzle also has a bit of Javascript to prevent accidental page closes since it doesn't save the user's progress.  Layout-wise, there's no reason for setting up the grids in a 4x4 pattern; as long as the order is maintained since reading the puzzles in reading order is crucial for the solving mechanic, they could have been done in a 2x8 or in 3 columns or whatever.  This just happens to be a layout that also is very easy to fit on the printed page, and consequently was also basically identical to the layout the author had when the first draft of the puzzle was created in Word.  
+
+## Scene It!
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/5f67736a-1095-4fbb-8be7-62a57059311c)
+
+Scene It has a lot of content, but thanks to PuzzleJS, has relatively compact underlying code:
+```html
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Scene It! - Microsoft Intern Puzzleday 2023</title>
+    <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/pd2023/base-styles.css">
+    <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/pd2023/print-styles.css" media="print">
+    <script type="text/javascript" src="https://puzzlehunt.azurewebsites.net/js/pd2023/resize.js"></script>
+    <link rel="stylesheet" href="../../resources/puzzle.css"/>
+    <script type="text/javascript" src="../../resources/puzzle.js"></script>
+
+    <!-- Page-specific styles and scripts -->
+    <style>
+        @media screen {.content-div { min-width: 1040px; }}
+        ol { list-style-type: none; }
+        li { text-align: center; margin-bottom: 50px; }
+        video { margin-bottom: 10px; }
+    </style>
+    <script>
+        var currentVideo = null;
+        window.onload = function() {
+            var videoElements = document.getElementsByTagName("video");
+            for (let i = 0; i < videoElements.length; i++) {
+                videoElements[i].addEventListener("play", function() {
+                    for (let j = 0; j < videoElements.length; j++) {
+                        if (i !== j && videoElements[j].paused === false) videoElements[j].pause();
+                    }
+                });
+            }
+        }
+    </script>
+</head>
+<body>
+<div class="page-div">
+    <div class="header-div">
+        <h1>
+            Scene It!
+            <div class="byline-div">
+                Samantha Piekos
+            </div>
+        </h1>
+
+        <div class="divider-div">
+        </div>
+    </div>
+    <div class="content-div online-only">
+        <ol>
+            <li>
+                <video controls height="360">
+                    <source src="resources/01.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text=".#..... #. ... ......#.#" data-extracts="9 28 4 1"></div>
+            </li>
+            <li>
+                <video controls height="266">
+                    <source src="resources/02.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text="..#.. .#.. .#...#" data-extracts="30 26 19 13"></div>
+            </li>
+            <li>
+                <video controls height="360">
+                    <source src="resources/03.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text=".#.#. .#.." data-extracts="34 8 31"></div>
+            </li>
+            <li>
+                <video controls height="360">
+                    <source src="resources/04.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text=".#....# ..#." data-extracts="20 10 3"></div>
+            </li>
+            <li>
+                <video controls height="360">
+                    <source src="resources/05.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text="..#.. ...#..#" data-extracts="2 5 16"></div>
+            </li>
+            <li>
+                <video controls height="272">
+                    <source src="resources/06.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text=".#..... #.#." data-extracts="17 22 35"></div>
+            </li>
+            <li>
+                <video controls height="360">
+                    <source src="resources/07.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text="..# ........ #...: .#. #..." data-extracts="7 18 36 23"></div>
+            </li>
+            <li>
+                <video controls height="360">
+                    <source src="resources/08.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text=".#. #.....#.." data-extracts="11 15 6"></div>
+            </li>
+            <li>
+                <video controls height="360">
+                    <source src="resources/09.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text="#...#.#" data-extracts="27 21 24"></div>
+            </li>
+            <li>
+                <video controls height="310">
+                    <source src="resources/10.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text="..#. #..#..." data-extracts="32 29 14"></div>
+            </li>
+            <li>
+                <video controls height="360">
+                    <source src="resources/11.mp4" type="video/mp4">
+                    Your browser does not support the HTML video tag.
+                </video>
+                <div class="puzzle-entry" data-mode="linear" data-text="# ... .#....#." data-extracts="25 12 33"></div>
+            </li>
+        </ol>
+
+        <div class="puzzle-entry" data-mode="linear" data-text="##################" data-extracts="1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18"></div>
+        <div class="puzzle-entry" data-mode="linear" data-text="##################" data-extracts="19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36"></div>
+    </div> <!-- content-div -->
+    <div class="content-div print-only">
+        This puzzle contains videos that are only available online.
+    </div>
+</div>
+</body>
+</html>
+```
+
+One of the first things to notice is that there's some Javascript!  Strictly speaking, it's not needed, but it's a really nice quality of life feature that pauses any other playing video when the user clicks one to start it playing.  You'll also see that when printed, this puzzle doesn't waste space printing anything.  It would have been perfectly reasonable to just print the text boxes, but since the user has to view this puzzle online anyway because of the videos, it's also perfectly reasonable to require them to just completely solve it online.  
+
+You can also see a fallback inside each video tag; that text will appear if the video can't load for some reason.  These days, the only major reason would be if they were using a VERY old browser from the 90's or something, but fallbacks like that are still good practice.  The fact that each part of the puzzle is put inside a list instead of just a div is completely up to the choice of the author; neither is better.  At the bottom, the fact that the final extraction breaks onto two lines is very nice though; while we don't expect most puzzles to look as good on a narrow mobile phone as on a regular screen, it's still good practice not to make things too wide since people have a hard time reading very long lines in general.  
+
+# Yahtzee
+
+Finally, here's a puzzle that had quite a few options for how it could have been webified:
+![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/869f09c7-5677-46e0-8841-6f19574d1bdf)
+
+```html
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yahtzee - Microsoft Intern Puzzleday 2023</title>
+    <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/pd2023/base-styles.css">
+    <link rel="stylesheet" href="https://puzzlehunt.azurewebsites.net/css/pd2023/print-styles.css" media="print">
+    <script type="text/javascript" src="https://puzzlehunt.azurewebsites.net/js/pd2023/resize.js"></script>
+    <!--add necessary page-specific styles-->
+    <style>
+        .content-div {
+            min-width: 750px;
+        }
+        table {
+            border: none;
+        }
+        td {
+            border: none;
+            padding: 20px 5px 20px 5px;
+        }
+        .operator {
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="page-div">
+    <div class="header-div">
+        <!--change h1-->
+        <h1>
+            Yahtzee
+            <!--change div content-->
+            <div class="byline-div">
+                Jason Rajtar
+            </div>
+        </h1>
+
+        <div class="divider-div">
+        </div>
+    </div>
+    <!--change div content-->
+    <div class="content-div">
+        <table>
+            <tr>
+                <td>
+                    <img src="images/1DC.png" alt="Dice in a diamond shape with 1 pip in the center" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/2DV.png" alt="Dice in a diamond shape with 2 pips on the top and bottom" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">&ndash;</div>
+                </td>
+                <td>
+                    <img src="images/4DC.png" alt="Dice in a diamond shape with 4 pips in each corner" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/6DR.png" alt="Dice in a diamond shape with 6 pips in two lines going up and to the right" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">&ndash;</div>
+                </td>
+                <td>
+                    <img src="images/2DH.png" alt="Dice in a diamond shape with 2 pips on the left and right" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">=</div>
+                </td>
+                <td>
+                    <img src="images/blank.png" alt="A blank space" width="100" height="100" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="images/5SX.png" alt="Dice in a square shape with 5 pips in an X pattern" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/3SR.png" alt="Dice in a square shape with 3 pips in a line going up and to the right" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/6SV.png" alt="Dice in a square shape with 6 pips in two vertical columns" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">&ndash;</div>
+                </td>
+                <td>
+                    <img src="images/2SL.png" alt="Dice in a square shape with 2 pips in the top left and bottom right corners" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/6SV.png" alt="Dice in a square shape with 6 pips in two vertical columns" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">=</div>
+                </td>
+                <td>
+                    <img src="images/blank.png" alt="A blank space" width="100" height="100" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="images/6DR.png" alt="Dice in a diamond shape with 6 pips in two lines going up and to the right" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">&ndash;</div>
+                </td>
+                <td>
+                    <img src="images/5DP.png" alt="Dice in a diamond shape with 5 pips in a plus pattern" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">&ndash;</div>
+                </td>
+                <td>
+                    <img src="images/5DP.png" alt="Dice in a diamond shape with 5 pips in a plus pattern" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/6DL.png" alt="Dice in a diamond shape with 6 pips in two lines going up and to the left" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">&ndash;</div>
+                </td>
+                <td>
+                    <img src="images/1DC.png" alt="Dice in a diamond shape with 1 pip in the center" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">=</div>
+                </td>
+                <td>
+                    <img src="images/blank.png" alt="A blank space" width="100" height="100" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="images/3SR.png" alt="Dice in a square shape with 3 pips in a line going up and to the right" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/6SV.png" alt="Dice in a square shape with 6 pips in two vertical columns" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">&ndash;</div>
+                </td>
+                <td>
+                    <img src="images/3SL.png" alt="Dice in a square shape with 3 pips in a line going up and to the left" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/4SC.png" alt="Dice in a square shape with 4 pips in each corner" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/6SH.png" alt="Dice in a square shape with 6 pips in two horizontal rows" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">=</div>
+                </td>
+                <td>
+                    <img src="images/blank.png" alt="A blank space" width="100" height="100" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="images/5DP.png" alt="Dice in a diamond shape with 5 pips in a plus pattern" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/5DP.png" alt="Dice in a diamond shape with 5 pips in a plus pattern" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/5DP.png" alt="Dice in a diamond shape with 5 pips in a plus pattern" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">+</div>
+                </td>
+                <td>
+                    <img src="images/5DP.png" alt="Dice in a diamond shape with 5 pips in a plus pattern" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">&ndash;</div>
+                </td>
+                <td>
+                    <img src="images/1DT.png" alt="Dice in a diamond shape with 1 pip on the top corner" width="100" height="100" />
+                </td>
+                <td>
+                    <div class="operator">=</div>
+                </td>
+                <td>
+                    <img src="images/blank.png" alt="A blank space" width="100" height="100" />
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+</body>
+</html>
+```
+
+At first glance, that's kind of a lot of code!  
 
 
 
 
 
 
-
-
-
-examples (picture this 2023, yahtzee 2023, tic-tac-toe 2023, scene it 2023)
 entirety of css and resize files, example puzzle
