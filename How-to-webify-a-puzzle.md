@@ -1647,7 +1647,7 @@ At first glance, that's kind of a lot of code!  Obviously, this isn't just one b
 
 Otherwise though, a screen reader will naturally read the contents of a page in the order it's encountered in the code, so using a table layout for this puzzle was actually the correct choice for accessibility reasons!  If instead a Grid layout with columns had been chosen, then a screen reader would read in column order, which makes no sense as far as the puzzle mechanic is concerned.  
 
-Also of interest is the blank column after the equal sign.  Making it an actual (blank) image serves two purposes:  it takes up space on the page so that the table is centered on the page when that column is included, and it allows the screen reader to read the alt text to know that something is _supposed_ to be there.  Including it was also quite trivial since the table layout automatically takes up only as much space as the contents of each cell need.  
+Also of interest is the blank column after the equal sign.  Making it an actual (blank) image serves two purposes:  it takes up space on the page so that the table is centered on the page when that column is included, and it allows the screen reader to read the alt text to know that _something_ is supposed to be there.  Including it was also quite trivial since the table layout automatically takes up only as much space as the contents of each cell need.  
 
 # Templates
 
