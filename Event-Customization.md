@@ -57,6 +57,7 @@ In addition to the embedded content above, you can also style the entire rest of
 * `announcement-customizable` (the announcement that admins can put directly under the navbar, defaults to red)
 ### Answer Submission Page (when puzzles are embedded)
 * `puzzle-title-customizable` (the title of the puzzle, implemented as an h2)
+* `puzzle-group-customizable` (the group the puzzle is in, implemented as an h3)
 * `dc-icon-customizable` (the DC icon next to the title, currently an image, useful for overriding the image to be something else uploaded to the Shared Resources and changeable by setting `content:url("image.jpg");` for this class)
 * `puzzle-author-customizable` (the author of the puzzle, prepended by "by" via CSS)
 ### Puzzle List, Fastest Solves, and Team Answers List
