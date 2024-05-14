@@ -2124,13 +2124,19 @@ document.addEventListener("DOMContentLoaded", () => {
         if ((contents !== null) && (contents !== undefined)) {
             contents.style.padding = "0px";
             contents.style.borderWidth = "0px";
-            contents.parentElement.style.margin = "0px";
-            contents.parentElement.parentElement.style.overflowY = "hidden";
+        }
+        const page = document.querySelector(".page-div");
+        if ((page !== null) && (page !== undefined)) {
+            page.style.margin = "0px";
         }
         const header = document.querySelector(".header-div");
         if ((header !== null) && (header !== undefined)) {
             header.parentElement.removeChild(header);
         }
+        document.body.style.overflowY = "hidden";
+    }
+    else {
+        document.body.style.overflowY = "scroll";
     }
     if (params.has("print") && (params.get("print").length > 0) && (params.get("print") === "true")) {
         window.onafterprint = window.close;
