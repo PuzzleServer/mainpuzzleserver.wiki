@@ -1,5 +1,7 @@
 Do you normally create your puzzles in Publisher and deliver as PDF?  Are you scared about the idea of turning your static puzzle into an interactive webpage?  Don't worry, it's a lot easier than you think!  If you're new to HTML, start with the basic overview below. Yes, there's some external reading, but the better you understand how webpages work on a fundamental level, the easier it is to know how to put what's in your head onto the screen.  Otherwise, skip down to some of the examples or resources available to make it easy to get past the basic structure and onto the specifics of your puzzle.
 
+IF YOU ARE BRAND NEW TO CODING AND DON'T EVEN KNOW WHICH TOOLS TO USE, START WITH OUR [ENVIRONMENT SETUP GUIDE](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification-environment-setup) FIRST!!!
+
 # Contents
 
 * [HTML Basics](#HTML-Basics)
