@@ -16,6 +16,19 @@ On the settings page, change the "Open Preview Target" option to "External Brows
 7. Open a Terminal session (on Windows 11) or a command prompt (on Windows 10).  If you're on Windows 11 and Terminal isn't installed, you can get it from the Microsoft Store, or you can just use a command prompt.  The easiest way to open a command prompt is to hit the Windows Key + R to open the Run dialog, and then type "cmd":
 <br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/b030bd9b-0229-401d-858c-3ae93c18347c)<br>
 Once you're in the command prompt, navigate to the folder you want your clone to live in using the "cd" command.  You can go directly to any folder from anywhere else by typing its full name, for example `cd C:\Users\Josh\Repos`.  Note that if any folder in the path contains spaces, you'll need to wrap the entire path in "quotes", like `cd "C:\Users\Josh\Software Projects"`.  
+8. Clone the repo by typing `git clone <repo url>`, where the repo url is what you copied in Step 6.  In this case, that would be `git clone https://github.com/jbodner09/pd2024-webification.git`. Note that to paste into the command prompt, just right-click; a keyboard shortcut like ctrl+P likely won't work.  
+9. At this point or any of the future git steps, git may ask you to log into Github.  The easiest way to do this is by choosing the option to log in using the browser, as that will open a regular webpage you can type your Github credentials into.  If you've got 2-factor authentication set up on your Github account, it may be a little trickier, as you might need to use a Personal Access Token instead.  If that's the case, follow the instructions in [this article](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).  
+10. Now that you have the files locally, let's assume you want to create a new puzzle.  The proper way to do this is to create a new branch in git to do all your work in.  Once you're done, you will open a pull request to merge your branch back into main.  First, make sure your command prompt is currently INSIDE the repo folder that was just created.  This doesn't happen automatically after you clone, so you'll need to "cd" into it.  Next, to make sure you're up to date with the latest changes from everybody else, type `git pull`.  Since you just cloned, you'll already be up to date, but it's very important to do this periodically, especially before you start making big changes.  
+11. To make a new branch, first make sure you're currently on the main branch.  To do this, type `git branch`.  The current branch will be at the top and highlighted:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/d9a9a10b-4676-4035-936e-a19d405014d9)<br>
+If you're NOT on the main branch, type `git checkout main`, and then don't forget to pull as well.  Then, to create your new branch, type `git checkout -b <branch name>`.  The branch name can be anything, but it's good practice to use one branch per puzzle, and to also put your name in the branch name so people can easily find their own branches.  For example, you could do `git checkout -b users/joshbo/ebay` for a puzzle named "ebay".
+12. Immediately push your new branch by typing `git push` so that the online repo is aware of it.  The first time you do this, you will see an error message:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/c87ee981-3020-4f0e-abb7-65c3cbe4c540)<br>
+Copy and run the exact command it gives you (`git push --set-upstream origin <branch name>`). You'll only need to do this once per branch you create; every other time, you can just do a regular `git push`.  To copy text from the command prompt, highlight it, then right-click to copy what's highlighted.
+
+
+
+
 
 
 
