@@ -1,0 +1,1 @@
+Never done anything with git in your life? Don't worry about it!  Follow this step by step guide to get your environment set up and ready to make some puzzles.  
