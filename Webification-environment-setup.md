@@ -37,4 +37,19 @@ If you're creating a new puzzle, make sure you copy an example to get started wi
 16. Once you've made some changes, you'll want to see what they look like.  The extension we installed added a little button in the top right corner of VS Code to Show Preview:
 <br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/fec45f25-eaa6-4fd7-a991-5965e64d2cc3)<br>
 Clicking this will open up a browser window to whatever file is currently open/active.  Note that this must be an HTML file.  Even cooler though, you can make edits in VS Code _while the preview is still open_, and the preview will update automatically!
+17. Once you've made a sufficient amount of progress, you should push your changes to the server.  Note that this DOES NOT automatically merge anything in; it will still live only in your branch.  This is important for making sure you don't lose work though, especially if you do work from multiple machines.  First, you can see what files you've changed by typing `git status`.  It will also show a message saying that if you want to accept those changes, you need to add those changed files to the list of files to push:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/6dbaccab-b810-4b4a-bedc-9aa2c7bbece7)<br>
+18. Assuming you've only changed your own files, you can easily add them all by just typing `git add --all` (note the two dashes). Once you've added the files, type `git commit -m "commit message"`, where the commit message summarizes what you changed (the quotes are required).  Then, do a `git push`.  This is the standard 3-step process to sync your local changes with the server:  add, commit, push.  
+19. Once you're done making changes, it's time to open a pull request so your changes can be merged into main.  Note that this doesn't mean you CAN'T make any more changes though; pushing changes to a branch that has an open pull request will automatically add those changes to the pull request.  If you're lucky, Github will recognize that you've made changes and will offer a button to open a pull request:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/fcf7fa4f-ecee-4840-a075-c861ab34b975)<br>
+Otherwise, you'll need to either switch to your branch from the dropdown:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/61bc69d5-6fd2-4860-8cfc-886b12de0616)<br>
+And then click the "Contribute" dropdown to surface the button to open a Pull Request:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/f9158ea3-f62e-48df-ba1a-3c93aa4c1ff5)<br>
+Or go to the list of all branches and click the ... menu for yours:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/4cdab511-f6b1-445b-ad80-b2be6862b534)<br>
+20. Once you've got an appropriate title and description, open your pull request and let the repo owner know you're ready for it to be reviewed.  PLEASE DO NOT MERGE YOUR OWN PULL REQUESTS.  The owner may want you to make changes first, and they will also be on the lookout for any merge conflicts, although those should be unlikely unless you're actively working on the same files as somebody else.  Once your puzzle is merged into main, don't forget to `git pull` to update your own main branch!  Or if you made changes to your own branch on another machine, you can `git pull` those changes to your local copy of the branch on any other machines too.  
+
+
+
 
