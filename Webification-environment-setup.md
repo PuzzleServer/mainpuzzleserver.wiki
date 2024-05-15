@@ -25,10 +25,14 @@ If you're NOT on the main branch, type `git checkout main`, and then don't forge
 12. Immediately push your new branch by typing `git push` so that the online repo is aware of it.  The first time you do this, you will see an error message:
 <br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/c87ee981-3020-4f0e-abb7-65c3cbe4c540)<br>
 Copy and run the exact command it gives you (`git push --set-upstream origin <branch name>`). You'll only need to do this once per branch you create; every other time, you can just do a regular `git push`.  To copy text from the command prompt, highlight it, then right-click to copy what's highlighted.
-
-
-
-
-
+13. Now, you're ready to start editing files.  Please note:  don't ever edit anything UNLESS you're currently in your own branch.  If you want to go to another machine and check out a local copy of a branch you've already pushed, you can just do `git checkout <branch name>`. 
+14. In VS Code, click the top button in the sidebar to open the Explorer pane.  It should say that no folder is opened if this is your first time doing anything:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/2acb8462-11f0-4e8b-9d73-d90f5c70e5f2)<br>
+Click the Open Folder button and find the folder that you cloned the repo into.  Don't go INTO the folder; just highlight it and click "Add":
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/ba241dc1-62d1-41cb-95f0-b052b5699978)<br>
+The next time you open VS Code, it should remember where it was, but if it doesn't, make sure you always have this folder open in your workspace since it's what lets the extension you installed work properly due to the way we've set up our resources.  
+15. Now that you've got your list of files available in VS Code, you can just double click anything from there to open it:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/fd3f6eea-fca2-4431-b532-6497fbb49b9c)<br>
+If you're creating a new puzzle, make sure you copy an example to get started with and rename the copy; don't ever make edits to existing files that aren't yours since somebody else may also be working on them!
 
 
