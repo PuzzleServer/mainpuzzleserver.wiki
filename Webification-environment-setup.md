@@ -34,5 +34,7 @@ The next time you open VS Code, it should remember where it was, but if it doesn
 15. Now that you've got your list of files available in VS Code, you can just double click anything from there to open it:
 <br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/fd3f6eea-fca2-4431-b532-6497fbb49b9c)<br>
 If you're creating a new puzzle, make sure you copy an example to get started with and rename the copy; don't ever make edits to existing files that aren't yours since somebody else may also be working on them!
-
+16. Once you've made some changes, you'll want to see what they look like.  The extension we installed added a little button in the top right corner of VS Code to Show Preview:
+<br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/fec45f25-eaa6-4fd7-a991-5965e64d2cc3)<br>
+Clicking this will open up a browser window to whatever file is currently open/active.  Note that this must be an HTML file.  Even cooler though, you can make edits in VS Code _while the preview is still open_, and the preview will update automatically!
 
