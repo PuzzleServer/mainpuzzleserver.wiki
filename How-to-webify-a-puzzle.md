@@ -21,7 +21,7 @@ Do you normally create your puzzles in Publisher and deliver as PDF?  Are you sc
   * [Advanced Layout](#Advanced-Layout)
   * [Javascript](#Javascript)
 * [PuzzleJS](#PuzzleJS)
-* [Past event libraries](#Past-event-libraries)
+* [Useful snippets](#Useful-snippets)
   * [Drag and Drop](#Drag-and-Drop)
   * [Line Drawing](#Line-Drawing)
   * [Cursor Handling](#Cursor-Handling)
@@ -290,7 +290,7 @@ If you're still confused, don't worry; you will likely be able to do a lot witho
 
 # PuzzleJS
 
-The first tool you should be aware of is Kenny Young's [PuzzleJS Library](https://github.com/tabascq/PuzzleJS).  This powerful library programmatically generates many types of grid-based puzzles.  The repo has many examples of how to use it, and including it in your event is incredibly simple.  Just put all the resource files in the Shared Resources for your event, and then any puzzle can use them by including the puzzle.js and puzzle.css files!  
+The first tool you should be aware of is Kenny Young's [PuzzleJS Library](https://github.com/tabascq/PuzzleJS).  This powerful library programmatically generates many types of grid-based puzzles.  The repo has many examples of how to use it, and including it in your event is incredibly simple.  Just put all the resource files in the Shared Resources for your event, and then any puzzle can use them by including the puzzle.js and puzzle.css files!  Documentation on every option available in PuzzleJS is also [hosted here](https://tabascq.github.io/PuzzleJS/). Scroll down to the bottom of the page and click the link to the options reference to see every possible option and how to use it, or the styling reference to see how to override the default styles.  
 
 The library uses a simple text description of the layout and rules for your puzzle and then generates the grid when the page loads.  It currently supports many types of puzzles and mechanics, with more being added all the time.  It can automatically extract letters that a user types and put them into another box for automatic answer generation, fill in squares for paint-based puzzles, and draw lines either on the grid squares or on their borders.  It also includes undo/redo functionality and automatically saves progress when the page is closed and re-opened.   
 
@@ -385,7 +385,7 @@ Structurally, you can see that each video-text pair is actually an HTML list, al
 
 To define the puzzles, you see that the text attribute uses a combination of #,., and spaces, where a . is a blank box and a # is a yellow box whose letter will automatically be copied over to a corresponding answer box.  The specific answer box it's tied to is defined by a numbered index, as seen in the extracts attribute.  In fact, there's nothing special about the answer extraction lines; since they don't have user input disabled on them, a user could actually type into them and have it appear under the corresponding puzzle!
 
-# Past event libraries
+# Useful snippets
 
 PuzzleJS has been used extensively in Puzzleday 2023's puzzles, so there are many more examples there of how to use it.  And Puzzleday has been web-first since 2021, so there are many solutions for how to do something that you could likely copy and paste into your puzzle to get you 90% of the way there.  The entirety of the 2022-2024 events are stored in private repos, and [Josh Bodner](https://github.com/jbodner09) can get you access if you need to use something out of there.  Send mail to jbodner09@outlook.com to request access.  
 
