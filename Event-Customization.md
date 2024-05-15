@@ -97,6 +97,7 @@ This allows puzzle content to be shown on the same page as the answer submission
 
 1. In the root folder for your puzzle event, create 3 folders.  The name of the folders for the puzzles and solutions aren't important, but the resources folder MUST be named `resources`.  This allows relative links in the puzzle to files in the Shared Resources on the website to be usable both locally in testing and online once uploaded without any changes to the links.
 <br/><br/>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/83c2053e-34cd-4716-8389-e4cba474aaf2)<br/>
+If you're using [PuzzleJS](https://github.com/tabascq/PuzzleJS) in this event, everything in that repo's `puzzlejs` folder must be copied into your `resources` folder. 
 2. Every file in your local resources folder will be uploaded to the Shared Resources section mentioned above.  This is useful for shared libraries and styles for every puzzle in your event. One specific file you may want is this javascript snippet, which will allows embedded puzzles to automatically size their embedding frame to avoid double scrollbars on the page. The website is already set up to listen for this message, so simply including this code (in this example, in a file called `resize.js`) is all you need to do:
 
 ```javascript
