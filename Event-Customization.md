@@ -74,7 +74,7 @@ In addition to the embedded content above, you can also style the entire rest of
 ### Meta Piece List
 * `meta-list-piece-customizable` (a meta piece, applied to the entire table cell in the list)
 
-If the CSS file needs to reference any other files, for example fonts, it can do so via relative links like `./fontfile.ttf` or just the filename since all files uploaded to the Shared Resources page are located in the same resources folder mentioned in the url in Step 4 above.  
+The puzzle list page also sets the puzzle title as an id (with all spaces removed) for that entire table row. This is useful for styling individual rows. If the CSS file needs to reference any other files, for example fonts, it can do so via relative links like `./fontfile.ttf` or just the filename since all files uploaded to the Shared Resources page are located in the same resources folder mentioned in the url in Step 4 above.  
 
 ## Puzzle Styles
 
