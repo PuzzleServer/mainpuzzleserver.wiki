@@ -18,13 +18,14 @@
 * [FAQ](https://github.com/PuzzleServer/mainpuzzleserver/wiki/FAQ)
 
 ### [Authors: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authors:-How-to-use-the-site)
-* [Webification environment setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification-environment-setup)
-* [How to webify a puzzle](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-webify-a-puzzle)
 * [Onboarding](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Onboarding)
 * [Puzzle setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-setup)
     * [Data confirmation (DC)](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Data-confirmation-(DC))
     * [Set up an HTML puzzle](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Set-up-an-HTML-puzzle)
 * [Puzzle properties defined](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-properties-defined)
+* Webification
+    * [Webification environment setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification-environment-setup)
+    * [How to webify a puzzle](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-webify-a-puzzle)
 * [Unlock a puzzle for a team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Unlock-a-puzzle-for-a-team)
     * [Timed unlocks](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Timed-unlocks)
 * [Setting up hints](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Setting-up-hints)
