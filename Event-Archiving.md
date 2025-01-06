@@ -8,7 +8,7 @@ This guide gives tips for creating a static copy (just dumb html files, no serve
 1. Besides the puzzles, you'll want to save all player-visible pages from the site that _aren't_ for any individual team.  That means the list of all teams is fine, but the info page for your _specific_ team isn't necessary.<br><br>
     * Any page that's filled with PII (personally identifiable information) like email addresses or individual names of players should be avoided.  Author names are okay though, since we want to give credit to authors!  Player submissions will also _not_ be saved, since that simplifies not needing consent; the archive is mainly about the puzzles!  
     * Most admin-only pages also aren't necessary, including the puzzle state map.  When in doubt, just look at which pages have been saved in past years.
-    * When saving the puzzle list page, if the event had embedding enabled and you have admin access, disable it.  It will make the links to the puzzle files need less manual editing after the page is saved.<br><br>
+    * When saving the puzzle list page, if the event had embedding enabled and you have admin access, disable it.  It will make the links to the puzzle files need less manual editing after the page is saved. This also means the puzzle links will be just the puzzles, not the embedded versions of the puzzles, since embedding makes no sense in an archive that doesn't have submission functionality! This does unfortunately mean that per-puzzle styling of the embedding page will be lost, though.<br><br>
 2. To save a page, just right-click and Save As.  Don't worry about renaming, we'll do that in a minute.  Make sure you do the "Webpage, Complete" HTML option, not any of the other options, since that will also download accompanying images, styles, etc.<br><br> 
     * For best compatibility, save from a Chromium-based browser like Chrome or Edge.  
     * All pages should be placed in the root folder of whatever event you're saving.  For example, Non-Intern Puzzleday uses the "year.5" nomenclature, so NIPD 2025 would be in `puzzleday\2025.5`.<br><br>
@@ -30,7 +30,8 @@ This guide gives tips for creating a static copy (just dumb html files, no serve
     * The name of the folder doesn't matter; if your repo was called "event-webification-repo", you can just keep it like that.
     * In general, only puzzles will reference files inside the repo folder, and they won't reference anything outside of it.  Conversely, only event webpages will reference files outside the repo folder, and they won't reference anything inside of it.  That may mean occasional resource copying.  For example, if a specific font is used on both webpages and puzzles, the font file will need to live in both the event/resources folder and in the event/puzzle-repo/resources folder.  
     * Don't bother bringing over anything that isn't used directly by a puzzle though:  old event libraries, GIT files (which are in a hidden folder), readme files, drafts or materials used to build final puzzle assets, etc. can all be removed.  
-    * In fact, as a good practice, nothing should be uploaded to the server if it isn't directly user accessible or needed by a page that is.  That means you may also need to manually delete old files off the server if, for example, you replace a ZIP of an event's puzzles with the full site for that event.  <br><br>
+    * In fact, as a good practice, nothing should be uploaded to the server if it isn't directly user accessible or needed by a page that is.  That means you may also need to manually delete old files off the server if, for example, you replace a ZIP of an event's puzzles with the full site for that event. 
+    * As a good shortcut, events like NIPD can just copy over the repo directly from the Intern event as well.  Just make sure to remove puzzle files for any puzzles that weren't run.<br><br>
 3.  Now, we can focus on the CSS (if we need to; see the next section).  Before that though, if the event is using custom homepage/faq/rules content files, you will see those inside the individual page folders.  We won't be keeping the dual-page structure; that was only set up for easy site updates.  Since these files will live forever as-is, we can just copy the content from the content file back into the main file (see the content editing section later).  
 
 # CSS updates
@@ -71,6 +72,7 @@ This will be the most time-consuming part of the process, especially if the puzz
 6.  Other page cleanup is fine to perform as well.  For example, style tags and link tags should really exist in the head tag instead of the body, so you can move those tags if they're in the wrong place.  Or, improper spacing/indentation can be fixed.  
 7.  If the sample puzzles page uses puzzle.js, saving the page won't save the puzzle.js properly.  You'll need to rip out all of the actual table content and just use the main `puzzle-entry` div to define the puzzle content.  Don't forget to make sure the links to the puzzle.js files in the resources folder are correct!  Also, depending on the puzzle, puzzle.js may need its accompanying svg files for drawing borders and edges as well.  For more information on puzzle.js, contact [Kenny Young](https://github.com/tabascq/PuzzleJS).  
 8.  Some pages may need extra help to remove PII.  For example, the fastest solves page may contain a column showing if your team specifically has solved that puzzle.  That column can be removed entirely.  
+9.  Finally, once all pages are sufficiently edited, don't forget to go back to the event list and update the link to this event to now point to the archived event's homepage!  Some event types may also have a second link in the left bar as well.  
 
 # Puzzle list editing
 
@@ -81,8 +83,9 @@ This will be the most time-consuming part of the process, especially if the puzz
     * If the meta was token-based, it might be nice to download the list of tokens and add a link to it beside the puzzle name on the puzzle list.  
     * If the puzzles were PDFs, you should also make sure that any links in them to supporting materials are downloaded and linked beside the puzzle as well.  
     * Similarly, if a puzzle was delivered in multiple forms, like PDF and Excel file, you can make the PDF the main link and link to the Excel file beside it.  
+    * If the puzzle was a live event or physical puzzle and has no puzzle file, it's fine to leave it in the list and just remove the link to make it plaintext.  Same thing if an answer file is missing for some reason.<br><br>
 
-
+# Uploading
 
 
 
