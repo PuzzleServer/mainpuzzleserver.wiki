@@ -58,23 +58,26 @@ This will be the most time-consuming part of the process, especially if the puzz
 3.  If there are custom home/rules/faq pages, you can get rid of everything inside the `body-content` divs in them and replace it with everything inside the body tags of the associated home-content/rules-content/faq-content files.  If those files have style content, don't forget to move that over as well!<br><br>
     * One exception:  if the content files have an `overflow-y: hidden;` property, don't copy that over.  It was needed to make sure the embedded content didn't have double scrollbars.  
     * There likely shouldn't be any other files linked to in those content files that you'll need to grab content from or links to.  In other words, the content files should only contain basic html and maybe some css in a style tag as well.<br><br>
-4.  When editing the actual body content of the pages, feel free to remove any extraneous content that is both irrelevant for the archive and also not important for understanding the overall feel of the event.  For example, any announcements at the tops of pages can be removed.  So can links to filters, like the link at the top of the Fastest Solves page to only show unsolved puzzles (they won't work anyway) or radio buttons to filter puzzles on the puzzles list.  
+4.  When editing the actual body content of the pages, feel free to remove any extraneous content that is both irrelevant for the archive and also not important for understanding the overall feel of the event.  For example, any announcements at the tops of pages can be removed.  So can links to filters, like the link at the top of the Fastest Solves page to only show unsolved puzzles (they won't work anyway) or radio buttons to filter puzzles on the puzzles list, messages that puzzle solving has finished, etc.
 5.  The biggest and most important job is editing links.  Everything that is a link (an a tag) or contains a link (like a src property) is going to be broken (thanks partially to us breaking those folder links when we saved these pages).<br><br>
     * In CSS, pay careful attention to things like links to font files (they use a url() value) or background-images.  
     * In HTML, images are going to be the most obvious broken things since you'll see the broken image placeholder if you try to view the page before it's fully edited.  
     * Actual links will fall into a few categories.  For emails (links that start with "mailto:"), you can leave the link alone if it's a full address (it ends with an @company.website) and is the contact email mentioned in the footer (for example, Puzzlehunt uses the puzzhunt@microsoft.com address).  Any other email will need to have the link tag removed and just be in plaintext.  
     * Links to other pages within this event (for example your rules or faq pages) can just link directly to those pages and don't need to open in a new tab.  For example, "https://puzzlehunt.azurewebsites.net/pd2024/play/faq" can just become "faq.html" or whatever you named the faq file.  
     * Links to any other site, including other events, need to open in a new tab (using the `target="_blank"` property).  Additionally, all links to the puzzle archive should use the shortlink `https://aka.ms/puzzles`.  
-    * Links to things that don't exist anymore, like Teams meetings for opening ceremonies, can just be removed entirely.<br><br>
+    * Links to things that don't exist anymore, like Teams meetings for opening ceremonies, can just be removed entirely.
+    * Links at the top of tables, like to sort them by puzzle name, can also be removed and replaced with plaintext.<br><br>
 6.  Other page cleanup is fine to perform as well.  For example, style tags and link tags should really exist in the head tag instead of the body, so you can move those tags if they're in the wrong place.  Or, improper spacing/indentation can be fixed.  
-7.  If the sample puzzles page uses puzzle.js, saving the page won't save the puzzle.js properly.  You'll need to rip out all of the actual table content and just use the main `puzzle-entry` div to define the puzzle content.  Don't forget to make sure the links to the puzzle.js files in the resources folder are correct!  For more information on puzzle.js, contact [Kenny Young](https://github.com/tabascq/PuzzleJS).  
+7.  If the sample puzzles page uses puzzle.js, saving the page won't save the puzzle.js properly.  You'll need to rip out all of the actual table content and just use the main `puzzle-entry` div to define the puzzle content.  Don't forget to make sure the links to the puzzle.js files in the resources folder are correct!  Also, depending on the puzzle, puzzle.js may need its accompanying svg files for drawing borders and edges as well.  For more information on puzzle.js, contact [Kenny Young](https://github.com/tabascq/PuzzleJS).  
+8.  Some pages may need extra help to remove PII.  For example, the fastest solves page may contain a column showing if your team specifically has solved that puzzle.  That column can be removed entirely.  
+
+# Puzzle list editing
+
+1. You'll likely spend a lot of time editing the puzzle list if the puzzle files you have have file names that don't match the links on the webpage or the webpage links don't contain filenames at all.  At minimum, you'll at least need to remove columns for things like the link to the submission page (the only links you'll need are for the puzzle files and answer files).<br><br>
+    * Regular expressions (regex) will definitely be your friend to be able to fix everything in a single find-replace operation.  For example, to remove an entire empty column from every table row, you can just search for `<td>\s+</td>` and replace it with an empty string.  Notice the `\s+` in between: it will match any empty tags with any amount of whitespace (including newlines) in between them.  Or, if you wanted to trim a column to have no white space between the tags, you'd search for `<td>\s+(.+)\s+</td>` and replace it with `<td>\1</td>`, where the (parentheses) capture whatever is between them, the .+ matches any characters, and the \1 in the replace throws back in whatever the text you wanted to keep was.  Mozilla has a [good regex cheatsheet](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions) you can use, and notepad++ has very good regex find-replace functionality.  
+2. Once all the links in the list match what should be the filenames you have, make sure you click every link and test it!  Typos can happen, or if you left spaces in filenames, you may find that the url needs to be escaped or the spaces removed for the link to work properly.  For convenience, you should also make every puzzle link open in a new tab.  
 
 
 
-
-
-
-
-
-
+clean up repo,if some puzzles break oh well,supporting materials, download files from within puzzles
 
