@@ -87,5 +87,5 @@ This will be the most time-consuming part of the process, especially if the puzz
 
 # Uploading
 
-
-
+1. Instead of logging into the Azure frontend to manage the files, it's much more convenient to use a program like WinSCP to be able to see the diff between the files on the server and on your local copy.  Note that this assumption means you should have a full copy of the website's files on your machine, and you can just use the edit timestamps to be able to only upload files you've changed instead of just blindly updating everything all the time.  Either way, you'll need to get the login info from somebody who has it since it can't be published here.  
+2.  After uploaded, it's usually worth checking things out to make sure links work as expected and things look okay on the actual site.  For reference, the archive is currently over 6GB uncompressed and growing, so you likely will want to get your initial copy offline instead of trying to grab it all from the live server.  
