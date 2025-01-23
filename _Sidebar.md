@@ -25,7 +25,7 @@
 * [Puzzle properties defined](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Puzzle-properties-defined)
 * [Webification](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification)
     * [Webification environment setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification-environment-setup)
-    * [Working with our webification repo](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-add-puzzle-to-webification-repo)
+    * [Working with our webification repo](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Working-with-our-webification-repo)
     * [How to convert a puzzle into an HTML page](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-convert-a-puzzle-into-an-HTML-page)
 * [Unlock a puzzle for a team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Unlock-a-puzzle-for-a-team)
     * [Timed unlocks](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Timed-unlocks)
