@@ -29,8 +29,6 @@ This is technically optional, but is very highly recommended because it makes wo
 # Creating and using a branch
 Now that you have the files locally, let's assume you want to create a new puzzle. The proper way to do this is to create a new branch in git to do all your work in.
 1. Create a branch by clicking on the current branch name ("main") and then typing in a branch name. The branch name should be of the form `user/<your git account name>/your-puzzle-name`, and add something descriptive at the end if it's an edit to an existing puzzle (e.g. `user/tabascq/example-puzzle-beta-feedback`.<br/>
-<img width="104" alt="image" src="https://github.com/user-attachments/assets/07290a89-265e-4958-bc6e-187b1c3cdf34" />
-
 2. Make changes to all your files to create or edit your puzzle. See the [webification guide](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-webify-a-puzzle) for puzzle HTML tips.
 3. Using the Source Control tab in Visual Studio Code, make a commit by typing a description and pressing Commit. You can do your work in stages, making a commit at important milestones in your progress.
 4. Using the icons at the top of the pane, push the changes to the server. This gets your changes in the cloud and also prepares you for a code review (pull request). You can also do this more than once if you like the security of a cloud backup of your work.
