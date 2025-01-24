@@ -28,6 +28,8 @@
     * [Working with our webification repo](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Working-with-our-webification-repo)
     * [My First HTML Course](https://github.com/PuzzleServer/mainpuzzleserver/wiki/My-First-HTML-Course)
     * [How to convert a puzzle into an HTML page](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-convert-a-puzzle-into-an-HTML-page)
+    * [Going Beyond PuzzleJS](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Going-beyond-PuzzleJS)
+    * [Webification Repo Template Development](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification-repo-template-development)
 * [Unlock a puzzle for a team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Unlock-a-puzzle-for-a-team)
     * [Timed unlocks](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Timed-unlocks)
 * [Setting up hints](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Setting-up-hints)
