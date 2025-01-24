@@ -27,7 +27,7 @@
     * [Webification environment setup](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification-environment-setup)
     * [Working with our webification repo](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Working-with-our-webification-repo)
     * [My First HTML Course](https://github.com/PuzzleServer/mainpuzzleserver/wiki/My-First-HTML-Course)
-    * [How to convert a puzzle into an HTML page](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-convert-a-puzzle-into-an-HTML-page)
+    * [How to webify a puzzle](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-webify-a-puzzle)
     * [Going Beyond PuzzleJS](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Going-beyond-PuzzleJS)
     * [Webification Repo Template Development](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification-repo-template-development)
 * [Unlock a puzzle for a team](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Unlock-a-puzzle-for-a-team)
