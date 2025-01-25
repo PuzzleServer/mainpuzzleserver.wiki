@@ -1,6 +1,11 @@
-Never done anything with git in your life? New to web development? Don't worry about it!  Follow this step by step guide to get your environment set up and ready to make some puzzles.  This guide will cover software installation, git commands, and testing guidelines. If you need help turning your puzzle content into valid HTML, head over to [our webification guide](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-webify-a-puzzle).
+[Back to the Webification hub](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification)
 
-# Tools to download
+Never done anything with git in your life? New to web development? Don't worry about it!  Follow this step by step guide to get your environment set up and ready to make some puzzles.
+
+* [Install Software](#Install-Software)
+* [Get the Webification Repo](#Get-the-Webification-Repo)
+
+# Install Software
 ### **Download Git**
 Git is what we use to push all the files from your local machine into our Github repository (repo).  Github IS A COMPLETELY DIFFERENT THING than git.  Github is the website you're currently on and reading this.  Git is a program you will download from [this website](https://git-scm.com/download/win).  The default download should be fine, as well as all the default options during installation.<br>
 <br>
@@ -19,7 +24,8 @@ This is technically optional, but is very highly recommended because it makes wo
 4. On the settings page, change the "Open Preview Target" option to "External Browser":<br/>
     ![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/c4fa7594-2a7e-4fd8-9fe9-363b6d6aaf2e)<br>
 
-# Get the puzzle repo
+# Get the Webification Repo
+0. If you're new to GitHub, set up an account at https://github.com.
 1. Our 2025 webification repo is located at https://github.com/tabascq/pd2025-webification. You'll first need Kenny (aka tabascq) to add you as a contributor.  Once you're added as a contributor, you'll either get an email or you can just go directly to that repo in your browser, and it will ask you to confirm that you want to be a contributor.
 2. Once you're a contributor, you'll be allowed to clone the repo.  To do that, look for the green Code button, and click it to open the dropdown.  In the dropdown, the default clone method of HTTPS should already be selected, so look for a button to the right of the URL that says "Copy url to clipboard" when you hover over it.  Click it to copy the URL, which you'll need in the next step.  <br/>
     ![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/15992e2b-4776-467b-8b73-9c25dd6378e4)<br>
