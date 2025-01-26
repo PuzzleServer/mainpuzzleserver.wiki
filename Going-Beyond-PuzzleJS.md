@@ -1,3 +1,5 @@
+[Back to the Webification hub](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification)
+
 # Useful snippets
 
 PuzzleJS has been used extensively in Puzzleday 2023-4's puzzles, so there are many more examples there of how to use it.  And Puzzleday has been web-first since 2021, so there are many solutions for how to do something that you could likely copy and paste into your puzzle to get you 90% of the way there.  The entirety of the 2021-2024 events are stored in the `old-event-libraries` section of the pd2025-webification repo.  
