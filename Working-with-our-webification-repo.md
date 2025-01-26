@@ -1,3 +1,5 @@
+[Back to the Webification hub](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification)
+
 Now that you have the files locally, let's assume you want to create a new puzzle. The proper way to do this is to create a new branch in git to do all your work in.
 1. Create a branch by clicking on the current branch name ("main") and then typing in a branch name. The branch name should be of the form `user/<your git account name>/your-puzzle-name`, and add something descriptive at the end if it's an edit to an existing puzzle (e.g. `user/tabascq/example-puzzle-beta-feedback`.<br/>
 2. Make changes to all your files to create or edit your puzzle. See the [webification guide](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-webify-a-puzzle) for puzzle HTML tips.
