@@ -1,8 +1,21 @@
-Do you normally create your puzzles in Publisher and deliver as PDF?  Are you scared about the idea of turning your static puzzle into an interactive webpage?  Don't worry, it's a lot easier than you think!  If you're new to HTML, start with the basic overview below. Yes, there's some external reading, but the better you understand how webpages work on a fundamental level, the easier it is to know how to put what's in your head onto the screen.  Otherwise, skip down to some of the examples or resources available to make it easy to get past the basic structure and onto the specifics of your puzzle.
+[Back to the Webification hub](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification)
 
-IF YOU DON'T EVEN KNOW WHICH TOOLS TO USE, START WITH OUR [ENVIRONMENT SETUP GUIDE](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification-environment-setup) FIRST!!!
+Do you normally create your puzzles in Publisher and deliver as PDF?  Are you scared about the idea of turning your static puzzle into an interactive webpage?  Don't worry, it's a lot easier than you think!
 
 If you have never written HTML and are interested in an overview, take a look at [My First HTML Course](https://github.com/PuzzleServer/mainpuzzleserver/wiki/My-First-HTML-Course).
+
+* [Basic webification steps](#Basic-webification-steps)
+* [PuzzleJS](#PuzzleJS)
+
+# Basic webification steps
+1. Mark yourself on [the Sharepoint](https://microsoft.sharepoint.com/teams/pdplanning/Lists/2017%20Puzzles/AllItems.aspx) as a webifier for the puzzle (if your name isn't in the list, just use the !!self option)
+2. Copy the example puzzle folder in the `puzzles` folder and rename the copied folder for your puzzle (use your puzzle's full name, omit non-alphanumeric characters, and see Style Guide below) while leaving the index.html file inside as index.html
+3. Search the file for `CHANGE_ME` comments and make all the changes they call out.
+4. Everywhere possible, use [PuzzleJS](https://tabascq.github.io/PuzzleJS), which already does a large amount of the heavy lifting. The example puzzle is prewired to use PuzzleJS, and contains everything you need to get started. When using PuzzleJS, most puzzles can be webified with no additional JavaScript, and you can add as much CSS as you want to get the look you have in mind.
+5. Put any extra files your puzzle needs in your puzzle folder; subfolders are OK. Do not add or modify any files in the `resources` folder without talking to Kenny first.
+6. After committing to your branch, create a pull request for `main`, and add tabascq (Kenny) as a reviewer. You can put multiple puzzles in the same pull request if desired.
+7. To upload your puzzle to the alpha site, create a puzzle (if you haven't done that already) and then make a zip file of your puzzle's folder. Next, upload the zip to the Materials section of your puzzle, in the Files page. If you're replacing any files, delete the existing copies of those files first.
+8. When you're ready to write your solution, do steps 2+ again, except start with the example solution and put it in the `solutions` directory in a folder named `<name of your puzzle folder>-solution`, and upload it to the "Solution Materials and Tokens" section of the Files page (NOT Materials).
 
 # PuzzleJS
 
