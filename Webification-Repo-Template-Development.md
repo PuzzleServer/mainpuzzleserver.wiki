@@ -1,3 +1,5 @@
+[Back to the Webification hub](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification)
+
 To help with creating new events, here are some full-featured templates designed specifically to work with our website.  All of the places that need to be changed for each specific puzzle are marked with CHANGE_ME:
 
 ```html
