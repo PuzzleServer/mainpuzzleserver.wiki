@@ -1,3 +1,5 @@
+[Back to the Webification hub](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Webification)
+
 If you're the book-learning type and have never used HTML before, this page (first created by Josh Bodner) can help you get started! It covers the basic concepts of HTML, with a slight lean towards the way we create puzzles.
 
 If you're the get-your-hands-dirty type, you can also skip this guide, jump right in, and hack around, safe in the knowledge that someone will review your work and call out anything that looks out of place.
