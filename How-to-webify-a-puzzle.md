@@ -13,9 +13,13 @@ If you have never written HTML and are interested in an overview, take a look at
 3. Search the file for `CHANGE_ME` comments and make all the changes they call out.
 4. Everywhere possible, use [PuzzleJS](https://tabascq.github.io/PuzzleJS), which already does a large amount of the heavy lifting. The example puzzle is prewired to use PuzzleJS, and contains everything you need to get started. When using PuzzleJS, most puzzles can be webified with no additional JavaScript, and you can add as much CSS as you want to get the look you have in mind.
 5. Put any extra files your puzzle needs in your puzzle folder; subfolders are OK. Do not add or modify any files in the `resources` folder without talking to Kenny first.
-6. After committing to your branch, create a pull request for `main`, and add tabascq (Kenny) as a reviewer. You can put multiple puzzles in the same pull request if desired.
-7. To upload your puzzle to the alpha site, create a puzzle (if you haven't done that already) and then make a zip file of your puzzle's folder. Next, upload the zip to the Materials section of your puzzle, in the Files page. If you're replacing any files, delete the existing copies of those files first.
-8. When you're ready to write your solution, do steps 2+ again, except start with the example solution and put it in the `solutions` directory in a folder named `<name of your puzzle folder>-solution`, and upload it to the "Solution Materials and Tokens" section of the Files page (NOT Materials).
+6. Make a branch in Git (if you don't have one already) and commit your changes. After committing to your branch, create a pull request for `main`, and add tabascq (Kenny) as a reviewer. You can put multiple puzzles in the same pull request if desired. If this item is pure gibberish to you, visit [Working with our webification repo](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Working-with-our-webification-repo) for more details!
+7. Make a zip file of your puzzle's folder (the one you created in step 2).
+8. Log in to the [alpha site](https://aka.ms/pdalpha), and switch to author mode by clicking on the words "Puzzleday Alpha" in the top bar on the page. If you aren't offered a popup including a switch to Author mode, talk to Kenny and he will set you up.
+9. If you haven't created this puzzle yet, click on "Puzzles" on the top bar, and then click "Create new puzzle" on that page. Fill in the title and press Create.
+10. Click the Files button near the top of your puzzle's Properties page. Upload the zip to the Materials section of your puzzle. If you're replacing any files, delete the existing copies of those files first. Click on the link for index.html and make sure that it works.
+11. Go back to the Details page for your puzzle, set AlphaTestsNeeded (in the top right of the properties list) to equal the number of tests you want (usually 2), and click Save Properties. Your puzzle is ready to test!
+12. When you're ready to write your solution, do steps 2+ again, except start with the example solution and put it in the `solutions` directory in a folder named `<name of your puzzle folder>-solution`, and upload it to the "Solution Materials and Tokens" section of the Files page (NOT Materials).
 
 # PuzzleJS
 
