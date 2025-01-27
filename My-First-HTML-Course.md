@@ -29,7 +29,7 @@ If you're the get-your-hands-dirty type, you can also skip this guide, jump righ
 
 Everything on a webpage is a box.  Images are boxes.  Text is a box.  Even audio is a box, assuming it has playback controls visible somewhere on the page.  All these boxes are nested inside each other, sometimes quite deeply.  How big they are depends on the type of box, its contents, and any extra styling applied via CSS.  We'll cover CSS later, since while it affects how the individual elements on a page _look_, you'll usually start with just HTML to create the _structure_ and layout of your page.  
 
-Within your HTML code, the type of every box is called a "tag" or "element".  Elements are denoted by <angle brackets>, which means you'll need to do something special if you want to actually display an angle bracket on your page (those are called "escape characters", but you likely won't need to worry about them). The contents of a particular element starts with the <element name>, everything that it contains, and then a matching </element name> with a forward slash / preceding the tag's name. Remember: every <element> must have a matching closing </element>! 
+Within your HTML code, the type of every box is called a "tag" or "element".  Elements are denoted by \<angle brackets>, which means you'll need to do something special if you want to actually display an angle bracket on your page (those are called "escape characters", but you likely won't need to worry about them). The contents of a particular element starts with the \<element name>, everything that it contains, and then a matching </element name> with a forward slash / preceding the tag's name. Remember: every \<element> must have a matching closing \</element>! 
 
 ## Element list
 
@@ -41,7 +41,7 @@ Because each element displays a specific type of information in a specific way, 
 * [`<title>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title): The text that the browser puts in the tab for this page. This tag must be inside the head tag. 
 * [`<script>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script): Javascript code can be written directly in here instead of being linked from another file. This tag should be inside the head tag. 
 * [`<style>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style): CSS rules can be written directly in here instead of being linked from another file. This tag should be inside the head tag.
-* [`<link>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link): When using separate CSS files, you link to them using a link tag. You don't do this for Javascript though.  This element should be inside a head tag. This element doesn't need a closing </tag>. 
+* [`<link>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link): When using separate CSS files, you link to them using a link tag. You don't do this for Javascript though.  This element should be inside a head tag. This element doesn't need a closing \</tag>. 
 * [`<body>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/body): All the visible contents of your page lives here. Each page has only one body.
 
 Note that once you learn how to use these metadata elements, their use will generally be the same for every page. You'll see how to use them in the examples below, and you can just copy and paste them as a template for all new pages. 
@@ -49,7 +49,7 @@ Note that once you learn how to use these metadata elements, their use will gene
 ### Basic layout
 * [`<div>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div): A basic box.  On its own it's invisible, but style, contents, or both will fill it to make it as big as it needs to be, or as big as you specify.  By default, a div will take up an entire row of space on your page, so if an outer box contains two divs, one will appear on the next line below the other. This behavior can be changed with CSS.  
 * [`<span>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/span): Another basic box.  The main difference between this and a div is that a span will happily live inline with other inline elements like spans, so two spans will need to have line breaks manually put between them if you want them to live on separate lines.
-* [`<br>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br): A line break. Each one of these you put will add another line of vertical space to your page. This element doesn't need a closing </tag>. 
+* [`<br>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br): A line break. Each one of these you put will add another line of vertical space to your page. This element doesn't need a closing \</tag>. 
 
 ### Tables
 * [`<table>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table): A table is an easy way to set up a uniform series of boxes of a specific height and width, optionally with each cell's boundaries marked with a visible border. Tables contain specific elements for each row and column.
@@ -62,10 +62,10 @@ Note that once you learn how to use these metadata elements, their use will gene
 * [`<h1>,<h2>,...<h6>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements): Headers, which are bigger than the regular page text.  By default, there are 6 available levels of headers, with h1 being the biggest. 
 * [`<ul>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul): A bulleted list.  Each bullet point is specified by a [`<li>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li) element directly inside the ul element, and nested lists can be created by putting another ul element inside a li element.
 * [`<ol>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol): A numbered list. The numbers increment automatically, so you don't need to specify them as part of the list items.
-* [`<a>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a): A link to another webpage, or another part of the current page. Any text between the <a> tags is what's displayed on the page.  The location of the page, or "URL", is specified as an attribute inside the <brackets of the tag>. See more on attributes below.
+* [`<a>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a): A link to another webpage, or another part of the current page. Any text between the <a> tags is what's displayed on the page.  The location of the page, or "URL", is specified as an attribute inside the \<brackets of the tag>. See more on attributes below.
 
 ### Multimedia
-* [`<img>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img): An image, either supplied by your webpage, or linked from somewhere else on the web. The size can be controlled with CSS. This element doesn't need a closing </tag>. 
+* [`<img>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img): An image, either supplied by your webpage, or linked from somewhere else on the web. The size can be controlled with CSS. This element doesn't need a closing \</tag>. 
 * [`<audio>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio): Embeds audio on a page, typically from a supplied file like an MP3. Audio playback controls are usually shown, but can be customized.
 * [`<video>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video): Embeds video on a page, typically from a supplied file like an MP4. Video playback controls are usually shown, but can be customized. 
 * [`<canvas>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas): A drawing area that's usually populated by running some Javascript code, either once or many times every second to create an animation. This can also be interactive: users can draw in it in different ways, even changing the initial image supplied by the page.
@@ -73,7 +73,7 @@ Note that once you learn how to use these metadata elements, their use will gene
 
 ### Input
 * [`<button>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button): A clickable button that can have text displayed on it.  Usually Javascript is used to run some code when a button is clicked, so buttons should only be used if you plan on having some sort of interactivity. 
-* [`<input>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input): A generic way of getting user input, although the most common way is with a text box. Browsers often provide standardized controls for many specific types of input, like calendars for picking dates, checkboxes, buttons just like the button element above, file pickers for uploading files, and more. Usually, the data provided by the user is then operated on by Javascript code that's triggered by different user interactions like clicking the mouse or typing on the keyboard. The type of control is specified as an attribute inside the <brackets of the tag>. This element doesn't need a closing </tag>. 
+* [`<input>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input): A generic way of getting user input, although the most common way is with a text box. Browsers often provide standardized controls for many specific types of input, like calendars for picking dates, checkboxes, buttons just like the button element above, file pickers for uploading files, and more. Usually, the data provided by the user is then operated on by Javascript code that's triggered by different user interactions like clicking the mouse or typing on the keyboard. The type of control is specified as an attribute inside the \<brackets of the tag>. This element doesn't need a closing \</tag>. 
 * [`<select>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select): A dropdown list of items, where each item is specified by an [`<option>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/option) element inside the select element. 
 
 ## Page example
@@ -97,7 +97,7 @@ The border itself is just created on that div with CSS; any box can have its bor
 
 ## Attributes
 
-Clearly, there's a lot more that goes into defining a page than just what's between the tags. You can already see a lot of the tags have attributes inside the <brackets>. As mentioned in the list of tags, some elements require certain attributes in order to be useful.  For example, all of the link tags that are bringing in CSS files have the file location specified by an "href" attribute.  The script tag, on the other hand, uses a "src" attribute for the exact same thing.  The list of possible attributes for each tag can be found online in documentation.  
+Clearly, there's a lot more that goes into defining a page than just what's between the tags. You can already see a lot of the tags have attributes inside the \<brackets>. As mentioned in the list of tags, some elements require certain attributes in order to be useful.  For example, all of the link tags that are bringing in CSS files have the file location specified by an "href" attribute.  The script tag, on the other hand, uses a "src" attribute for the exact same thing.  The list of possible attributes for each tag can be found online in documentation.  
 
 Additionally, all elements support a set of "global" attributes. The one seen here is the "class" attribute.  On its own, class does nothing.  It's primary purpose is to provide a way for CSS to style multiple elements the same way with a single rule.  Each class is essentially a group.  Other useful global attributes include the "id" attribute, which needs to be unique for every element (unlike class), the "style" attribute, which lets you write CSS rules directly in your HTML tag that apply only to that element and all of its contents, and the "title" attribute, which lets you specify popup text when the mouse is hovered over that element. 
 
@@ -279,4 +279,3 @@ If you're still confused, don't worry; you will likely be able to do a lot witho
 * [Why is CSS So Weird?](https://www.youtube.com/watch?v=aHUtMbJw8iA)
 * [Javascript Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
 * [Another Javascript Introduction](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
-
