@@ -6,7 +6,7 @@ If you have never written HTML and are interested in an overview, take a look at
 
 * [Basic webification steps](#Basic-webification-steps)
 * [PuzzleJS](#PuzzleJS)
-    * [Intermediate topic: Extracting text from cells into a final answer](#intermediate-topic-extracting-text-from-cells-to-a-final-answer)
+    * [Intermediate topic: Extracting text from cells into a final answer](#intermediate-topic-extracting-text-from-cells-into-a-final-answer)
     * [Intermediate topic: Background images](#intermediate-topic-background-images)
 
 # Basic webification steps
