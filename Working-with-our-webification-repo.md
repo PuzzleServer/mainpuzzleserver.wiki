@@ -2,11 +2,11 @@
 
 Now that you have the files locally, let's assume you want to create a new puzzle. The proper way to do this is to create a new branch in git to do all your work in.
 1. Create a branch by clicking in VS Code on the current branch name ("main") and then typing in a branch name. The branch name should be of the form `user/<your git account name>/your-puzzle-name`, and add something descriptive at the end if it's an edit to an existing puzzle (e.g. `user/tabascq/example-puzzle-beta-feedback`.<br/>
-<img width="194" alt="image" src="https://github.com/user-attachments/assets/0eea8507-42ea-4aef-b542-7db78fc18150" />
+<img width="194" alt="image" src="https://github.com/user-attachments/assets/0eea8507-42ea-4aef-b542-7db78fc18150" /><br/>
 2. If you're creating a new puzzle or solution, start by copying the example folder that you'll find in the puzzles or solutions directory, and renaming the folder to match your puzzle name.
 3. Modify the files for your puzzle or solution. See the [webification guide](https://github.com/PuzzleServer/mainpuzzleserver/wiki/How-to-webify-a-puzzle) for full steps.
-4. Using the Source Control tab in Visual Studio Code, make a commit by typing a description and pressing Commit. You can do your work in stages, making a commit at important checkpoints in your progress. If something goes wrong, you can revert back to a previous commit at any time in the future.
-<img width="317" alt="image" src="https://github.com/user-attachments/assets/1ef58606-ae09-41f3-9cfc-4a8d4343307c" />
+4. Using the Source Control tab in Visual Studio Code, make a commit by typing a description and pressing Commit. You can do your work in stages, making a commit at important checkpoints in your progress. If something goes wrong, you can revert back to a previous commit at any time in the future.<br/>
+<img width="317" alt="image" src="https://github.com/user-attachments/assets/1ef58606-ae09-41f3-9cfc-4a8d4343307c" /><br/>
 5. Push the changes to the server by clicking the big blue button that says either "Publish branch" if it's the first time, or "Sync changes" if it's not. This gets your changes in the cloud and also prepares you for a code review (pull request). You can also do this more than once if you like the security of a cloud backup of your work.
 6. Once you're fully done, it's time to open a pull request so your changes can be merged into main.  [Note that this doesn't mean you CAN'T make any more changes though; pushing changes to a branch that has an open pull request will automatically add those changes to the pull request.]  Back on the repo website (e.g. [pd2025-webification](https://github.com/tabascq/pd2025-webification), Github will recognize that you've pushed changes to your branch and will offer a button to open a pull request:
 <br><br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/fcf7fa4f-ecee-4840-a075-c861ab34b975)<br>
