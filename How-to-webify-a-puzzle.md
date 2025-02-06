@@ -20,8 +20,9 @@ If you have never written HTML and are interested in an overview, you can option
 8. Log in to the [alpha site](https://aka.ms/pdalpha), and switch to author mode by clicking on the words "Puzzleday Alpha" in the top bar on the page. If you aren't offered a popup including a switch to Author mode, talk to Kenny and he will set you up.
 9. If you haven't created this puzzle yet, click on "Puzzles" on the top bar, and then click "Create new puzzle" on that page. Fill in the title and press Create.
 10. Click the Files button near the top of your puzzle's Properties page. Upload the zip to the Materials section of your puzzle. If you're replacing any files, delete the existing copies of those files first. Click on the link for index.html and make sure that it works.
-11. Go back to the Details page for your puzzle, set AlphaTestsNeeded (in the top right of the properties list) to equal the number of tests you want (usually 2), and click Save Properties. Your puzzle is ready to test!
-12. When you're ready to write your solution, do steps 2+ again, except start with the example solution and put it in the `solutions` directory in a folder named `<name of your puzzle folder>-solution`, and upload it to the "Solution Materials and Tokens" section of the Files page of your puzzle (NOT Materials).
+11. Go to the Responses page for your puzzle, and add one or more responses for correct or partial submissions. One of them should have IsSolution checked and have a response of "Correct!". Some events require one and only one solution, though Puzzleday usually permits multiple.
+12. Go back to the Details page for your puzzle, set AlphaTestsNeeded (in the top right of the properties list) to equal the number of tests you want (usually 2), and click Save Properties. Your puzzle is ready to test!
+13. When you're ready to write your solution, do steps 2-10 again, except start with the example solution and put it in the `solutions` directory in a folder named `<name of your puzzle folder>-solution`, and upload it to the "Solution Materials and Tokens" section of the Files page of your puzzle (NOT Materials).
 
 # PuzzleJS
 
@@ -31,11 +32,20 @@ The example puzzle shows how to use PuzzleJS, and also shows how to use the buil
 
 PuzzleJS does a lot of the heavy lifting for you: it has built-in undo/redo support, saves its state when the user leaves the page, offers a lot of accessibility, etc. You won't have to write any JavaScript unless you are doing something really advanced, and if you want to change how the puzzle looks you can do that with some basic CSS (see the [Styling Reference](https://tabascq.github.io/PuzzleJS/puzzlejs/reference/reference-styles.html)).
 
-When you're done editing a puzzle in the PuzzleJS designer, scroll down to the Import/Export section, copy the HTML you'll find there, and paste it into your source code at the appropriate spot (where the puzzle you were editing was found).
+# PuzzleJS Designer
+The designer can be accessed by pressing **Shift + Ctrl + Alt + F12** on one of our puzzle pages, and can be used to edit any puzzle grid.
+
+Once you have selected a puzzle, edit the properties of your puzzle using the categories and properties on the right. The name of each property is a hyperlink to the documentation for that property.
+
+Several properties have a record button, denoted by ⭕. To work with these properties, toggle record mode on to 🔴, draw or type directly within the puzzle, and then toggle record mode back off to ⭕. The property will update when recording stops.
+
+In recording mode for the `data-text` property, the `.` (editable blank cell), `#` (editable extract cell), and `@` (uneditable black cell) characters display literally, to facilitate editing. Also, `data-text-replacements` is turned off for the same reason.
+
+When you're done editing a puzzle in the PuzzleJS designer, scroll down to the Import/Export category, copy the HTML you'll find there, and paste it into your source code at the appropriate spot (where the puzzle you were editing was found).
 
 ### Intermediate topic: Extracting text from cells into a final answer
 
-One puzzle that does this is Scene It! This puzzle uses the text handling capabilities of PuzzleJS to automatically extract letters from certain boxes and put them down in a dedicated answer space:
+One puzzle that does this is Scene It!, which is located in the pd2025-webification repository in the old-event-libraries/pd2023-library/puzzles/scene-it folder and can be played from there. This puzzle uses the text handling capabilities of PuzzleJS to automatically extract letters from certain boxes and put them down in a dedicated answer space:
 <br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/aedf859c-1792-45a3-aa5f-95a0c1b2c6eb)
 
 Here's what the code to do that looks like:
@@ -78,53 +88,3 @@ Here's what the code to do that looks like:
 Structurally, you can see that each video-text pair is actually an HTML list, although there's no bullet point because it's been taken off via CSS.  The video files are included in the repository alongside the puzzle in a resources folder; if you wanted to use Youtube videos instead, you'd need an iframe instead of a video tag.  You can also see that each text input is its own puzzle-entry div, as is the answer extraction!  Finally, you can see that there are actually two content-div sections, one marked print-only, and one marked online-only.  CSS supports styling printed pages, so all those classes are doing is setting the display property to "none" when this puzzle isn't being viewed using the appropriate medium.  That way, a user doesn't try to print videos!  
 
 To define the puzzles, you see that the text attribute uses a combination of #,., and spaces, where a . is a blank box and a # is a yellow box whose letter will automatically be copied over to a corresponding answer box.  The specific answer box it's tied to is defined by a numbered index, as seen in the extracts attribute.  In fact, there's nothing special about the answer extraction lines; since they don't have user input disabled on them, a user could actually type into them and have it appear under the corresponding puzzle!
-
-### Intermediate topic: Background images
-One type of puzzle that uses background images is what we call a "Gridlook" puzzle, for example the puzzle "Picture This".  For that puzzle, clicking on squares will highlight them as a way of marking off which squares you've used:
-<br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/3e4b9387-9481-4d0c-b18b-989aec4de89c)
-
-Besides preparing the background image, the entire puzzle grid was generated by including a single div with the ".puzzle-entry" class.  The library then puts everything into that div.  For the background image, a separate div was used and a background-image CSS property was applied to it.  The rules for this puzzle are all applied as attributes on the puzzle-entry div.  In this case, the "show-commands" enables the undo-redo buttons, the "notext" mode turns off the ability to type into the grid, and the fill classes are what toggles the highlighting when the user clicks a square.  Here's what the relevant parts of the puzzle's code look like:
-
-```html
-<html lang="en-us">
-<head>
-    ...
-    <link rel="stylesheet" href="../../resources/puzzle.css"/>
-    <script type="text/javascript" src="../../resources/puzzle.js"></script>
-    <style>
-        .puzzle-entry .cell { height: 133px; width: 130px; }
-        .puzzle-entry .cell.used { background-color: #ff00ff40; }
-        ...
-        .puzzle { 
-            margin: 0px; 
-            width: 780px; 
-            height: 800px;
-            background-image: url(picture-this.png); 
-            background-size: contain; 
-            background-repeat: no-repeat;
-        }
-    </style>
-</head>
-<body>
-<div class="page-div">
-    ...
-    <div class="content-div">
-        ...
-        <div class="center">
-            <div class="wrapper">
-                <div class="puzzle">
-                    <div class="puzzle-entry" data-show-commands="true" data-mode="notext" data-text="6x6" data-fill-classes="unused used"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-</body>
-</html>
-```
-
-First, you can see that the PuzzleJS library is linked using relative links.  That means the file locations when uploaded to the server are the same as when being stored locally.  This is generally a good practice because it means you never have to change those links, and our admin wiki page on [event customization](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Event-Customization) goes over how to set up this structure in more detail.  You will also see that the highlight color is actually defined by the user!  The CSS class that defines the color is what's given to the fill-classes attribute.  
-
-Looking at the background image, you see a couple of properties that operate on the background besides just the image.  Those properties tell the page how much to stretch and repeat (or not to!) the image in order to fill its containing box if the image ends up being a different size than the box.  You also see that it's just a single image, despite being used in a 6x6 grid.  This is mainly done for convenience.  This puzzle could have been made using individual images that were added to the background of each cell in the puzzle grid, but doing it that way would have been more work.
-
-If desired, a puzzle like this can add the property data-drag-draw-spoke="true" to have a visible line drawn on the grid.
