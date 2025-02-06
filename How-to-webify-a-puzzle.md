@@ -6,9 +6,10 @@ If you have never written HTML and are interested in an overview, you can option
 
 * [Basic webification steps](#Basic-webification-steps)
 * [PuzzleJS](#PuzzleJS)
-    * [Intermediate topic: Extracting text from cells into a final answer](#intermediate-topic-extracting-text-from-cells-into-a-final-answer)
-    * [Intermediate topic: Background images](#intermediate-topic-background-images)
-
+* [PuzzleJS Designer](#PuzzleJS-designer)
+* [Helpful intermediate topics](#Helpful-intermediate-topics)
+    * [Extracting text from cells into a final answer](#extracting-text-from-cells-into-a-final-answer)
+    
 # Basic webification steps
 1. Mark yourself on [the Sharepoint](https://microsoft.sharepoint.com/teams/pdplanning/Lists/2017%20Puzzles/AllItems.aspx) as a webifier for the puzzle (if your name isn't in the list, just use the !!self option)
 2. Copy the example puzzle folder in the `puzzles` folder and rename the copied folder for your puzzle (use your puzzle's full name, omit non-alphanumeric characters, and see Style Guide below) while leaving the index.html file inside as index.html
@@ -39,11 +40,12 @@ Once you have selected a puzzle, edit the properties of your puzzle using the ca
 
 Several properties have a record button, denoted by ⭕. To work with these properties, toggle record mode on to 🔴, draw or type directly within the puzzle, and then toggle record mode back off to ⭕. The property will update when recording stops.
 
-In recording mode for the `data-text` property, the `.` (editable blank cell), `#` (editable extract cell), and `@` (uneditable black cell) characters display literally, to facilitate editing. Also, `data-text-replacements` is turned off for the same reason.
+In recording mode for the `data-text` property, the `.` (editable blank cell), `#` (editable extract cell - [see here](#extracting-text-from-cells-into-a-final-answer)), and `@` (uneditable black cell) characters display literally, to facilitate editing. Also, `data-text-replacements` is turned off for the same reason.
 
 When you're done editing a puzzle in the PuzzleJS designer, scroll down to the Import/Export category, copy the HTML you'll find there, and paste it into your source code at the appropriate spot (where the puzzle you were editing was found).
 
-### Intermediate topic: Extracting text from cells into a final answer
+# Helpful intermediate topics
+### Extracting text from cells into a final answer
 
 One puzzle that does this is Scene It!, which is located in the pd2025-webification repository in the old-event-libraries/pd2023-library/puzzles/scene-it folder and can be played from there. This puzzle uses the text handling capabilities of PuzzleJS to automatically extract letters from certain boxes and put them down in a dedicated answer space:
 <br>![image](https://github.com/PuzzleServer/mainpuzzleserver/assets/30329717/aedf859c-1792-45a3-aa5f-95a0c1b2c6eb)
