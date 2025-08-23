@@ -13,13 +13,14 @@ The Azure SignalR hub must be used when frontend is scaled out to make notificat
 1. Change to the Standard tier and click Save
 1. Wait for the scale to complete (watch the bell in the corner)
 1. Go to the "Scale Out" tab
-1. Choose a number of Units. Each Unit is good for 1000 connections, which is roughly the max number of players times pages you expect to have open and not sleeping at a time. Units cost about $1/day. 10 might be a good start for a big event.
+1. Choose a number of Units. Each Unit is good for 1000 connections, which is roughly the max number of players times pages you expect to have open and not sleeping at a time. Units cost about $1/day. 2025 Puzzlehunt had a max of 2004 connections and 2025 Puzzleday had a max of 666, so 3 units is plenty for most events. 
 1. Click Save
 1. Configure the frontend to use the AzureSignalRHub. NOTE: This will restart the frontend, causing brief downtime and forcing Blazor reloads, so do this before there are active players:
     1. Navigate to the "puzzlehunt Web App" resource on the Azure portal.
     1. Click the Configuration tab
     1. Edit the UseAzureSignalR setting to "true"
     1. Click Save
+Note: It's possible that the frontend will need to be restarted after the SignalR hub IP has settled down (the portal says that may take 30-60 minutes) in order for each server to have a reliable connection.
 
 ## Web Frontend
 Navigate to the "puzzlehunt Web App" resource on the Azure portal. Frontend instances can be scaled up (onto more powerful hardware) or out (onto more more instances. We typically only scale out (keeping the scale up value at Premium P2 or whatever else is cheapest in the Production tier for uptime). Navigate to the "Scale Out" tab. Historically, we have used "Rules-based" scaling. After selecting it, click "Manage rules-based scaling". On the rules page, you can set the scheduled times for your event. Ensure the automatic scaling starts before your event (checking the timezone) and ends once your players are likely to be done (including checking scoreboards). Ensure the minimum instance count is at least 2 (otherwise, uptime isn't guaranteed) and choose a maximum (usually only a few instances are needed, but setting maximum like 7-10 is pretty safe).
