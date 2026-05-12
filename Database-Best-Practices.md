@@ -17,3 +17,7 @@ A database stores its records in rows, and the rows are stored in some order. A 
 **How do I look at perf traces?**
 
 Just as a C# developer should be familiar with VS/VSCode, anyone working with SQL should be able to use its counterpart, SQL Server Management Studio (SSMS). Install this and use the connection string to connect to the puzzle database server. Expand the database tree node, then the folder "Query Store", and open the system view called Top Resource Consuming Queries. Due to the quirk that SSMS communicates with the server using SQL itself, this query is polluted with some SSMS chatter too, but you'll find the last few minutes of queries, which you can sort by CPU Time or Rows or Duration. You can click down the list of query text and see the query plan at the bottom. You will see (Non/)Clustered Index Seek when an index is being used, or Index Scan when it is not being used correctly. Seek is O(1), Scan is O(n) and generally requires obtaining locks too, which slow things down further. 
+
+**Pedantic etymology note**
+
+In the most commonly accepted database parlance, "indexes" is the proper plural of the thing that is a list/catalog of things. "Indices" are single numbers that summarize a dataset, such as stock market indices (the DJIA and SPX, etc.)
