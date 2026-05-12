@@ -15,6 +15,7 @@
 * [PageFilter and on page authorization check example](https://github.com/PuzzleServer/mainpuzzleserver/wiki/PageFilter-and-on-page-authorization-check-example)
 * [Updating the DataModel and or Database Schema](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Updating-the-DataModel-and-or-Database-Schema)
 * [Debugging the database locally](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Debugging-the-database)
+* [Database Best Practices](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Database-Best-Practices)
 * [FAQ](https://github.com/PuzzleServer/mainpuzzleserver/wiki/FAQ)
 
 ### [Authors: How to use the site](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Authors:-How-to-use-the-site)
