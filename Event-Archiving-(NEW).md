@@ -42,7 +42,7 @@ Even if the crawl finds most puzzle files, it is not guaranteed to find them all
 - In the pane on the left, expand the tree to "Emulator & Attached"/"puzzleserverteststore (Key)"/"Blob Containers".
 - The list of blob containers will probably not go all the way down to the event folder name you need; click on the "View all" link at the bottom, and then the main pane will fill in with the full list.
 - Find the blob container matching the event folder name and double-click to enter it.
-- In the toolbar at the topo, click the arroow next to "Download" and choose "Download All...".
+- In the toolbar at the top, click the arrow next to "Download" and choose "Download All...".
 - Select the `puzzleserverteststore.blob.core.windows.net` folder.
 - Press OK.
 - In the conflict dialog that comes up, choose "Do not download" and "Apply to all conflicts".
