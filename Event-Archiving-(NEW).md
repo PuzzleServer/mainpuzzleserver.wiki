@@ -21,17 +21,11 @@
 - Click "Include Links".
 - For a Criterion, pick "Links on this domain"; for a string, type "windows.net".
 - Press Add to add the rule.
+- Click the Links tab.
+- Uncheck "Attempt to detect all links" (some PuzzleJS constructs fool it).
 - Press OK to close the options dialog.
 - Press Next, and then Finish.
 At this point, the site is being copied to your computer, likely in a folder under `C:\My Web Sites`. Let it cook, it needs a few minutes.
-
-# Step 2.5: Fix Redirect links
-The server performs some of its security via link obfuscation and translation, and the links are translated via browser redirects. Unfortunately, HTTrack does not seem to be configurable to chase browser redirects, so the archive above does not actually have the puzzle files in it yet. This must be fixed in one of the following ways:
-
-- Figure out how to configure HTTrack to follow redirects.
-- Pick another website copier that does follow redirects and has no other regressions in functionality.
-- Write a script to supply all redirects post-download.
-- Change the server to pre-evaluate the redirects when generating the puzzle page (in the archive role only, of course); **if we can get this working then Step 2.5 vanishes entirely**.
 
 # Step 3: Recopy all puzzle files from Azure
 Even if the crawl finds most puzzle files, it is not guaranteed to find them all. Some puzzles will construct URLs in code, and the website copier does not know how to find these. PuzzleJS also constructs some URLs in code, and the same problem occurs.
@@ -53,4 +47,4 @@ You now have a complete archive! The archive homepage can be found in a link sim
 Do note that if you click this link, you will see the homepage briefly appear and then be replaced. This is because some of our site logic does not work properly with file:// links; it'll all work fine in a local web server or when published to our archive server.
 
 # Step 4: Publish the archive
-_TBD; waiting for Step 2.5 to be addressed._
+_TBD; waiting for full validation of an archive produced via the above steps._
