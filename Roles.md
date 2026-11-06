@@ -43,17 +43,17 @@ This role is used for generating a static archive of an event. By pointing a web
 One wrinkle with the crawl/copy process is that there is no need or desire to have any user logged in. This means that any archivable page needs to be anonymously accessible via the `[AllowAnonymous]` authorization attribute, rather than any of the `[Authorize()]` attributes described above. At this point we have to be very careful that no unwanted access leaks through. Best practice is to add the following check very early in any page handler such as `OnGetAsync()`:
 
 ```
-            // if we're not archiving, force users to identify themselves; [Authorize] attributes do this automatically but we didn't use them here
-            if (EventRole != EventRole.archive && LoggedInUser == null)
-            {
-                return Challenge();
-            }
+// if we're not archiving, force users to identify themselves; [Authorize] attributes do this automatically but we didn't use them here
+if (EventRole != EventRole.archive && LoggedInUser == null)
+{
+    return Challenge();
+}
 
-            // probably unnecessary given EventSpecificPageModel.OnPageHandlerExecutionAsync but let's be safe
-            if (EventRole == EventRole.archive && !Event.CanArchive)
-            {
-                return Forbid();
-            }
+// probably unnecessary given EventSpecificPageModel.OnPageHandlerExecutionAsync but let's be safe
+if (EventRole == EventRole.archive && !Event.CanArchive)
+{
+    return Forbid();
+}
 ```
 
 After this code, runtime checks must be added to support the proper authorization in non-archive scenarios (such as confirming that the player has the puzzle unlocked, etc.)
