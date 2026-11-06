@@ -27,4 +27,33 @@ This role represents an administrator in the event. Administrators have the foll
 - `UserEventHelper.IsAdminOfPuzzle()`: Checks for admin status at times post-authorization (necessary for complex scenarios, like FilesController)
 
 # Impersonation
-This role represents an author or admin temporarily impersonating a team for purposes of monitoring their progress. here will also be a player impersonation role someday, but this is not yet implemented.
+This role represents an author or admin temporarily impersonating a team for purposes of monitoring their progress. [There will also be a player impersonation role someday, but this is not yet implemented.]
+
+The team impersonation role looks like `impersonateteam-<teamid>` and can be checked with `EventRole.IsImpersonating`. The Team ID is located in `EventRole.ImpersonationId`.
+
+Most code does not need to know anything about impersonation roles; impersonation support is built into `EventSpecificPageModel.GetTeamAsync()` and `EventSpecificPageModel.GetTeamId()`. Those functions will get either the player's team or the team being impersonated.
+
+Impersonation support is also automatically baked into these authorization checks:
+- `[Authorize(Policy=IsEventAdminOrPlayerOnTeam)]`: looks at the team ID in the URL and makes sure the user is a member of that team, or is an admin of that event.
+- `[Authorize(Policy=PlayerCanSeePuzzle)]`: looks at the puzzle ID in the URL and verifies that the user has this puzzle unlocked.
+
+# Archive
+This role is used for generating a static archive of an event. By pointing a website copier at an event homepage in the archive role, all the web pages can be crawled and copied.
+
+One wrinkle with the crawl/copy process is that there is no need or desire to have any user logged in. This means that any archivable page needs to be anonymously accessible via the `[AllowAnonymous]` authorization attribute, rather than any of the `[Authorize()]` attributes described above. At this point we have to be very careful that no unwanted access leaks through. Best practice is to add the following check very early in any page handler such as `OnGetAsync()`:
+
+```
+            // if we're not archiving, force users to identify themselves; [Authorize] attributes do this automatically but we didn't use them here
+            if (EventRole != EventRole.archive && LoggedInUser == null)
+            {
+                return Challenge();
+            }
+
+            // probably unnecessary given EventSpecificPageModel.OnPageHandlerExecutionAsync but let's be safe
+            if (EventRole == EventRole.archive && !Event.CanArchive)
+            {
+                return Forbid();
+            }
+```
+
+After this code, runtime checks must be added to support the proper authorization in non-archive scenarios (such as confirming that the player has the puzzle unlocked, etc.)
