@@ -40,13 +40,18 @@ Impersonation support is also automatically baked into these authorization check
 # Archive
 This role is used for generating a static archive of an event. By pointing a website copier at an event homepage in the archive role, all the web pages can be crawled and copied.
 
-One wrinkle with the crawl/copy process is that there is no need or desire to have any user logged in. This means that any archivable page needs to be anonymously accessible via the `[AllowAnonymous]` authorization attribute, rather than any of the `[Authorize()]` attributes described above. At this point we have to be very careful that no unwanted access leaks through. Best practice is to add the following check very early in any page handler such as `OnGetAsync()`:
+One wrinkle with the crawl/copy process is that there is no need or desire to have any user logged in. This means that any archivable page needs to either:
+- Have its `[Authorize(Policy=...)]` checks evaluate archive scenarios before considering the logged-in user.
+- Be anonymously accessible via the `[AllowAnonymous]` authorization attribute.
+In particular, **a plain `[Authorize]` attribute without policy is unworkable for archivable pages**, since it performs a user check. If an archiving scenario requires that we change a page from a plain '[Authorize]` attribute to `[AllowAnonymous]`, we have to be very careful that no unwanted access leaks through. Best practice is to add the following check very early in any page handler such as `OnGetAsync()`:
 
 ```
-// if we're not archiving, force users to identify themselves; [Authorize] attributes do this automatically but we didn't use them here
+// if we're not archiving, force users to identify themselves; the [Authorize] attribute does this automatically but we didn't use it here
 if (EventRole != EventRole.archive && LoggedInUser == null)
 {
     return Challenge();
+
+    // don't forget to validate any other considerations for this user based on page needs
 }
 
 // probably unnecessary given EventSpecificPageModel.OnPageHandlerExecutionAsync but let's be safe
