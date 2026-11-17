@@ -1,4 +1,4 @@
-_(for the previous instructions, see [here](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Event-Archiving-(OLD))._
+_for the previous instructions, see [here](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Event-Archiving-(OLD))._
 
 # Prerequisites
 - Install [HTTrack](https://www.httrack.com/), a free website copier.
