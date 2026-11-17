@@ -1,3 +1,5 @@
+_(for the previous instructions, see [here](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Event-Archiving-(OLD))._
+
 # Prerequisites
 - Install [HTTrack](https://www.httrack.com/), a free website copier.
 - Get admin access to the event you wish to archive.
