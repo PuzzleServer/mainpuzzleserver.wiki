@@ -12,6 +12,7 @@
 * [Common Errors](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Common-Errors)
 * [Making a page Event aware](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Making-a-page-Event-aware)
 * [Making your page aware of the current user](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Making-your-page-aware-of-the-current-user)
+* [Using Roles: Functionality and Authorization](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Using-Roles:-Functionality-and-Authorization)
 * [PageFilter and on page authorization check example](https://github.com/PuzzleServer/mainpuzzleserver/wiki/PageFilter-and-on-page-authorization-check-example)
 * [Updating the DataModel and or Database Schema](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Updating-the-DataModel-and-or-Database-Schema)
 * [Debugging the database locally](https://github.com/PuzzleServer/mainpuzzleserver/wiki/Debugging-the-database)
