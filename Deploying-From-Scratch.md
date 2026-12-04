@@ -18,6 +18,8 @@ This will hold puzzles and site support files in Blob Storage and propagate sync
 1. Note the storage account name
 1. On the Security + Networking > Access Keys page, copy the storage connection string for later.
 
+# Entra ID App
+
 # Database
 1. Create a SQL Server
 1. Create a SQL Database on that server
