@@ -14,3 +14,18 @@ This will hold puzzles and site support files in Blob Storage and propagate sync
    1. Set the primary service to Blob Storage
    1. Choose Standard performance
    1. Choose Geo-redundant storage
+   1. Choose General purpose primary workload.
+1. Note the storage account name
+1. On the Security + Networking > Access Keys page, copy the storage connection string for later.
+
+# Database
+1. Create a SQL Server
+1. Create a SQL Database on that server
+
+# Azure SignalR Server
+
+# Web Service
+
+# Function App
+
+# Application Insights
