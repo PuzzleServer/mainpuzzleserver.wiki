@@ -24,11 +24,12 @@ Further customization is available:
 ### Level 2a: Displaying these pieces in plaintext directly on the puzzle list page
 
 This is a very easy thing to do, but its capability is quite limited and we no longer use it for general purposes.
-<describe SimpleMeta>
+
+A puzzle has a PieceMetaUsage property, which when set will add a link named "Meta Pieces" next to the puzzle title displaying a list of earned tokens. You can ask it to count puzzles whose Group value matches the meta, or all puzzles in the event. That's it, no frills.
 
 ## Level 3: Integrating tokens directly into the metapuzzle page
 
-This is only slightly complex, but it's more arcane.
+This is only slightly more complex, but it's more arcane.
 <describe SyncController>
 
 ## Level 4: Displaying puzzle progress directly in the puzzle list page
