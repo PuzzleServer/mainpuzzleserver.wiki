@@ -29,6 +29,6 @@ Once teams are locked for the event an admin can run the live event schedule gen
  
 Once the schedule has been created the players can see their team's schedule on the Team/LiveEventSchedule page, which is linked from the puzzles list for any events that have live event schedule entries in the database.
 
-There is currently no UI for these systems other than the button that regenerates the schedule and the one that creates a csv output. Standard CRUD pages are in the works.
+There is currently no UI for these systems other than the button that regenerates the schedule and the one that creates a csv output. These can be found by navigating to {eventId}/admin/Events/LiveEventManagement (not currently linked anywhere since it's not in shape for general usage). Standard CRUD pages are in the works.
 
  
