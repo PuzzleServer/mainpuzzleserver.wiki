@@ -56,7 +56,7 @@ The easiest way to use the system is to do the following:
 7. Add this to your puzzle's `head` block: `<base href="https://puzzleserverteststore.blob.core.windows.net/evt<your event's number>/Files/<literally any single-level directory name>/">` - this is the so that relative links to the files in `resources` will actually work as you expect, because the puzzle delivery mechanism is different than usual.
 8. Zip your puzzle and deploy it as you usually would.
 
-Note that after deploying the puzzle, its `CustomUrl` property will have a different format than usual. A puzzle using `SyncController` does not get routed through `Files` like a normal puzzle does, it goes through `<puzzle id>/api/Sync/client` instead, which locates the HML file and performs the `@SYNC` replacement. If you had previously deployed a version of your puzzle any time before Step 5, erase the `CustomUrl` property before performing Step 8.
+Note that after deploying the puzzle, its `CustomUrl` property will have a different format than usual. A puzzle using `SyncController` does not get routed through `Files` like a normal puzzle does, it goes through `<puzzle id>/api/Sync/client` instead, which locates the HTML file and performs the `@SYNC` replacement. If you had previously deployed a version of your puzzle any time before Step 5, erase the `CustomUrl` property before performing Step 8.
 
 Note as well that the `base` added in step 7 will make it impossible to access any other files in the puzzle's normal folder. It's best to move these to the event's global `resources` folder instead.
 
@@ -69,6 +69,7 @@ If you want to display event progress in some visual form on the puzzle list pag
 1. Create a metapuzzle using the technique described in the previous section.
 2. Remove the `header-div` from the metapuzzle's HTML - this will never be printed, and removing it removes a layout pop.
 3. Copy the `CustomUrl` property of the puzzle and paste it into the event's `PuzzleListCustomHeaderUrl` field, but replace `{puzzleId}` with the actual ID of the puzzle. Note that this means that when migrating from one event to another (e.g. from beta to final), this ID must be updated.
+4. Uncheck "IsPuzzle" for this puzzle so that it doesn't display in the puzzle list.
 
 This approach has only been used in one event so far, and the following other changes seemed to help wrangle layout quirks. They may or may not actually be necessary, so take them with a grain of salt.
 
