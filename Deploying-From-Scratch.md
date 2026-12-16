@@ -19,6 +19,13 @@ This will hold puzzles and site support files in Blob Storage and propagate sync
 1. On the Security + Networking > Access Keys page, copy the storage connection string for later.
 
 # Entra ID App
+1. Under Microsoft Entra ID > Add > App Registration
+1. Choose a name that users will see when they sign up such as "Microsoft Puzzlehunt"
+1. Supported account types "Any Entra Tenant + Personal Microsoft Accounts"
+1. Skip redirect for now
+1. Register
+1. Note the app id for later
+1. Note the password for later
 
 # Database
 1. Create a SQL Server
