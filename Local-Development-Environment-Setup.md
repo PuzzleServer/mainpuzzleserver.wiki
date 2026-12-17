@@ -1,4 +1,4 @@
-If you don't have Visual Studio 2022 installed, install it, making sure to include the following items during the install process:
+If you don't have Visual Studio 2026 installed, install it, making sure to include the following items during the install process:
   * ASP.Net and Web Development (under **Web & Cloud**)
   * Optional: Install Azure SDK (not currently required, but needed for file uploads)
 
